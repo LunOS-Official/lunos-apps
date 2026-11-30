@@ -29,10 +29,10 @@
       "permissions": [
         "network"
       ],
-      "sizeBytes": 2197,
-      "sha256": "0175817296217770af6979bc31b7c7845ad65fede785acfe52c1c892f7bbb7f5",
-      "package": "packages/BeamHTTP-1.0.0.ln",
-      "url": "packages/BeamHTTP-1.0.0.ln",
+      "sizeBytes": 2625,
+      "sha256": "b67a483087385e29be651684266f415abb784de076cc5b223e9a2e18718aa212",
+      "package": "packages/lunos-official/beam-http/1.0.0.ln",
+      "url": "packages/lunos-official/beam-http/1.0.0.ln",
       "manifestFormat": "LNPK",
       "manifestVersion": 1,
       "type": "cli",
@@ -57,10 +57,10 @@
           "permissions": [
             "network"
           ],
-          "sizeBytes": 2197,
-          "sha256": "0175817296217770af6979bc31b7c7845ad65fede785acfe52c1c892f7bbb7f5",
-          "package": "packages/BeamHTTP-1.0.0.ln",
-          "url": "packages/BeamHTTP-1.0.0.ln",
+          "sizeBytes": 2625,
+          "sha256": "b67a483087385e29be651684266f415abb784de076cc5b223e9a2e18718aa212",
+          "package": "packages/lunos-official/beam-http/1.0.0.ln",
+          "url": "packages/lunos-official/beam-http/1.0.0.ln",
           "manifestFormat": "LNPK",
           "manifestVersion": 1,
           "type": "cli"
@@ -89,8 +89,8 @@
       ],
       "sizeBytes": 1929,
       "sha256": "f415c0196e67696458b1aa5aa135604c7a42a929e0427d38913e39e4a5f42df3",
-      "package": "packages/BytesView-1.0.0.ln",
-      "url": "packages/BytesView-1.0.0.ln",
+      "package": "packages/lunos-official/bytes-view/1.0.0.ln",
+      "url": "packages/lunos-official/bytes-view/1.0.0.ln",
       "manifestFormat": "LNPK",
       "manifestVersion": 1,
       "type": "cli",
@@ -117,8 +117,8 @@
           ],
           "sizeBytes": 1929,
           "sha256": "f415c0196e67696458b1aa5aa135604c7a42a929e0427d38913e39e4a5f42df3",
-          "package": "packages/BytesView-1.0.0.ln",
-          "url": "packages/BytesView-1.0.0.ln",
+          "package": "packages/lunos-official/bytes-view/1.0.0.ln",
+          "url": "packages/lunos-official/bytes-view/1.0.0.ln",
           "manifestFormat": "LNPK",
           "manifestVersion": 1,
           "type": "cli"
@@ -147,8 +147,8 @@
       ],
       "sizeBytes": 2181,
       "sha256": "fbfe1ada36075fc3bf03237141b8b42a30f11e86413212abe3e275267be7d447",
-      "package": "packages/DeltaCompare-1.0.0.ln",
-      "url": "packages/DeltaCompare-1.0.0.ln",
+      "package": "packages/lunos-official/delta-compare/1.0.0.ln",
+      "url": "packages/lunos-official/delta-compare/1.0.0.ln",
       "manifestFormat": "LNPK",
       "manifestVersion": 1,
       "type": "cli",
@@ -175,199 +175,11 @@
           ],
           "sizeBytes": 2181,
           "sha256": "fbfe1ada36075fc3bf03237141b8b42a30f11e86413212abe3e275267be7d447",
-          "package": "packages/DeltaCompare-1.0.0.ln",
-          "url": "packages/DeltaCompare-1.0.0.ln",
+          "package": "packages/lunos-official/delta-compare/1.0.0.ln",
+          "url": "packages/lunos-official/delta-compare/1.0.0.ln",
           "manifestFormat": "LNPK",
           "manifestVersion": 1,
           "type": "cli"
-        }
-      ]
-    },
-    {
-      "id": "font-km1fug",
-      "name": "New Font",
-      "type": "font",
-      "version": "1.0.0",
-      "appVersion": "1.0.0",
-      "category": "other",
-      "publisher": {
-        "id": "developer",
-        "name": "LunOS Demo Lab"
-      },
-      "license": {
-        "id": "Bitstream-Vera",
-        "name": "DejaVu / Bitstream Vera license"
-      },
-      "sourceVisibility": "open-source",
-      "description": "A LunOS font made with Lunite.",
-      "sizeBytes": 374452,
-      "sha256": "b2fd1599a5a510a5c5a650b9ae86b4da2a6f0e8fa497ecf80446fdae5116fe78",
-      "package": "packs/acoz/font-km1fug/1.0.0.zip",
-      "url": "packs/acoz/font-km1fug/1.0.0.zip",
-      "manifestVersion": 1,
-      "versions": [
-        {
-          "id": "font-km1fug",
-          "name": "New Font",
-          "type": "font",
-          "version": "1.0.0",
-          "appVersion": "1.0.0",
-          "category": "other",
-          "publisher": {
-            "id": "developer",
-            "name": "LunOS Demo Lab"
-          },
-          "license": {
-            "id": "Bitstream-Vera",
-            "name": "DejaVu / Bitstream Vera license"
-          },
-          "sourceVisibility": "open-source",
-          "description": "A LunOS font made with Lunite.",
-          "sizeBytes": 374452,
-          "sha256": "b2fd1599a5a510a5c5a650b9ae86b4da2a6f0e8fa497ecf80446fdae5116fe78",
-          "package": "packs/acoz/font-km1fug/1.0.0.zip",
-          "url": "packs/acoz/font-km1fug/1.0.0.zip",
-          "manifestVersion": 1
-        }
-      ]
-    },
-    {
-      "id": "hello-test",
-      "name": "Hello Test",
-      "version": "5.0.0",
-      "category": "utility",
-      "publisher": {
-        "id": "LunOS-Official",
-        "name": "LunOS Official"
-      },
-      "license": {
-        "id": "MIT",
-        "name": "MIT License",
-        "url": "https://opensource.org/license/mit/"
-      },
-      "sourceVisibility": "open-source",
-      "description": "Hello Test v5 — a complete LN package and LN Store media compatibility test application.",
-      "shortDescription": "Tests HTML, CSS, JS, package assets and all supported Store image formats.",
-      "screenshots": [
-        "store/screenshots/01.png",
-        "store/screenshots/02.jpg",
-        "store/screenshots/03.webp",
-        "store/screenshots/04.gif",
-        "store/screenshots/05.svg",
-        "store/screenshots/06.avif",
-        "store/screenshots/07.bmp",
-        "store/screenshots/08.ico"
-      ],
-      "iconUrl": "store/icon.png",
-      "featureGraphic": "store/feature.webp",
-      "permissions": [
-        "storage"
-      ],
-      "keywords": [
-        "hello",
-        "test",
-        "ln",
-        "lnpk",
-        "media",
-        "store",
-        "images"
-      ],
-      "targets": [
-        "mobile",
-        "tablet",
-        "desktop"
-      ],
-      "minApiLevel": 1,
-      "features": [
-        "HTML entry",
-        "External CSS",
-        "External JavaScript",
-        "Package assets",
-        "LN Store media",
-        "All supported image formats"
-      ],
-      "homepage": "https://github.com/LunOS-Official/lunos-apps",
-      "repository": "https://github.com/LunOS-Official/lunos-apps",
-      "supportUrl": "https://github.com/LunOS-Official/lunos-apps/issues",
-      "privacyPolicy": "https://github.com/LunOS-Official/lunos-apps",
-      "sizeBytes": 536968,
-      "sha256": "7365af69435f02958618782a6514246ad758617392d9c9d748e31e75388b2bdd",
-      "package": "packages/5.0.0.ln",
-      "url": "packages/5.0.0.ln",
-      "manifestFormat": "LNPK",
-      "manifestVersion": 1,
-      "type": "gui",
-      "iconFile": "icon.png",
-      "featureFile": "feature.webp",
-      "versions": [
-        {
-          "id": "hello-test",
-          "name": "Hello Test",
-          "version": "5.0.0",
-          "category": "utility",
-          "publisher": {
-            "id": "LunOS-Official",
-            "name": "LunOS Official"
-          },
-          "license": {
-            "id": "MIT",
-            "name": "MIT License",
-            "url": "https://opensource.org/license/mit/"
-          },
-          "sourceVisibility": "open-source",
-          "description": "Hello Test v5 — a complete LN package and LN Store media compatibility test application.",
-          "shortDescription": "Tests HTML, CSS, JS, package assets and all supported Store image formats.",
-          "screenshots": [
-            "store/screenshots/01.png",
-            "store/screenshots/02.jpg",
-            "store/screenshots/03.webp",
-            "store/screenshots/04.gif",
-            "store/screenshots/05.svg",
-            "store/screenshots/06.avif",
-            "store/screenshots/07.bmp",
-            "store/screenshots/08.ico"
-          ],
-          "iconUrl": "store/icon.png",
-          "featureGraphic": "store/feature.webp",
-          "permissions": [
-            "storage"
-          ],
-          "keywords": [
-            "hello",
-            "test",
-            "ln",
-            "lnpk",
-            "media",
-            "store",
-            "images"
-          ],
-          "targets": [
-            "mobile",
-            "tablet",
-            "desktop"
-          ],
-          "minApiLevel": 1,
-          "features": [
-            "HTML entry",
-            "External CSS",
-            "External JavaScript",
-            "Package assets",
-            "LN Store media",
-            "All supported image formats"
-          ],
-          "homepage": "https://github.com/LunOS-Official/lunos-apps",
-          "repository": "https://github.com/LunOS-Official/lunos-apps",
-          "supportUrl": "https://github.com/LunOS-Official/lunos-apps/issues",
-          "privacyPolicy": "https://github.com/LunOS-Official/lunos-apps",
-          "sizeBytes": 536968,
-          "sha256": "7365af69435f02958618782a6514246ad758617392d9c9d748e31e75388b2bdd",
-          "package": "packages/5.0.0.ln",
-          "url": "packages/5.0.0.ln",
-          "manifestFormat": "LNPK",
-          "manifestVersion": 1,
-          "type": "gui",
-          "iconFile": "icon.png",
-          "featureFile": "feature.webp"
         }
       ]
     },
@@ -391,10 +203,10 @@
       "permissions": [
         "network"
       ],
-      "sizeBytes": 1976,
-      "sha256": "aaea7360ed6199d6d860366a9ac385422c6c2b2fea5da8ebdda73f593c69ee0a",
-      "package": "packages/acoz/knock-probe/1.0.0.ln",
-      "url": "packages/acoz/knock-probe/1.0.0.ln",
+      "sizeBytes": 2425,
+      "sha256": "83ed729fd9583b91df8804a83532a8c24e678c0b9179f7b727fb99f4a3419c79",
+      "package": "packages/lunos-official/knock-probe/1.0.0.ln",
+      "url": "packages/lunos-official/knock-probe/1.0.0.ln",
       "manifestFormat": "LNPK",
       "manifestVersion": 1,
       "type": "cli",
@@ -419,10 +231,10 @@
           "permissions": [
             "network"
           ],
-          "sizeBytes": 1976,
-          "sha256": "aaea7360ed6199d6d860366a9ac385422c6c2b2fea5da8ebdda73f593c69ee0a",
-          "package": "packages/acoz/knock-probe/1.0.0.ln",
-          "url": "packages/acoz/knock-probe/1.0.0.ln",
+          "sizeBytes": 2425,
+          "sha256": "83ed729fd9583b91df8804a83532a8c24e678c0b9179f7b727fb99f4a3419c79",
+          "package": "packages/lunos-official/knock-probe/1.0.0.ln",
+          "url": "packages/lunos-official/knock-probe/1.0.0.ln",
           "manifestFormat": "LNPK",
           "manifestVersion": 1,
           "type": "cli"
@@ -449,10 +261,10 @@
       "permissions": [
         "filesystem"
       ],
-      "sizeBytes": 8574,
-      "sha256": "bbf9d6b3f4f7d2a30e307586de21152dec49be83197d42d674cabc1325ff8c57",
-      "package": "packages/acoz/nano-editor/1.0.0.ln",
-      "url": "packages/acoz/nano-editor/1.0.0.ln",
+      "sizeBytes": 8599,
+      "sha256": "2ab7a965e742d149778f6a57151b09c6d49b6083914de316ed037ab74a5199f3",
+      "package": "packages/lunos-official/nano-editor/1.0.0.ln",
+      "url": "packages/lunos-official/nano-editor/1.0.0.ln",
       "manifestFormat": "LNPK",
       "manifestVersion": 1,
       "type": "cli",
@@ -477,506 +289,13 @@
           "permissions": [
             "filesystem"
           ],
-          "sizeBytes": 8574,
-          "sha256": "bbf9d6b3f4f7d2a30e307586de21152dec49be83197d42d674cabc1325ff8c57",
-          "package": "packages/acoz/nano-editor/1.0.0.ln",
-          "url": "packages/acoz/nano-editor/1.0.0.ln",
+          "sizeBytes": 8599,
+          "sha256": "2ab7a965e742d149778f6a57151b09c6d49b6083914de316ed037ab74a5199f3",
+          "package": "packages/lunos-official/nano-editor/1.0.0.ln",
+          "url": "packages/lunos-official/nano-editor/1.0.0.ln",
           "manifestFormat": "LNPK",
           "manifestVersion": 1,
           "type": "cli"
-        }
-      ]
-    },
-    {
-      "id": "org.lunos.demo.zipforge",
-      "name": "ZipForge File Archiver Demo",
-      "version": "1.0.6",
-      "category": "utilities",
-      "publisher": {
-        "id": "acoz",
-        "name": "LunOS Demo Lab"
-      },
-      "license": {
-        "id": "MIT",
-        "name": "MIT License",
-        "url": "https://opensource.org/license/mit/"
-      },
-      "sourceVisibility": "open-source",
-      "description": "An offline-first ZIP archiver demo built entirely in Lunite. Create Store-method ZIP archives, inspect/extract Store or Deflate entries, verify CRCs and reject unsafe paths. Files stay in the browser.",
-      "shortDescription": "Offline ZIP creation and safe extraction, built in Lunite.",
-      "screenshots": [
-        "store/screenshots/zipforge-create.svg",
-        "store/screenshots/zipforge-extract.svg"
-      ],
-      "iconUrl": "store/icon.svg",
-      "featureGraphic": "store/feature.svg",
-      "keywords": [
-        "zip",
-        "archive",
-        "extract",
-        "files",
-        "offline",
-        "lunite",
-        "demo"
-      ],
-      "targets": [
-        "desktop",
-        "tablet",
-        "mobile"
-      ],
-      "minApiLevel": 195,
-      "features": [
-        "Create ZIP archives (Store method)",
-        "Extract Store and Deflate ZIP entries",
-        "CRC-32 verification and safe path checks",
-        "Works offline; no network requests",
-        "Local file processing only"
-      ],
-      "orientation": "auto",
-      "updateChannel": "stable",
-      "sizeBytes": 40342,
-      "sha256": "3d489c95990ef07d971e26eecfb902dfa421b8189177e22644e7ea5c3395b51a",
-      "package": "packages/acoz/org.lunos.demo.zipforge/1.0.6.ln",
-      "url": "packages/acoz/org.lunos.demo.zipforge/1.0.6.ln",
-      "manifestFormat": "LNPK",
-      "manifestVersion": 1,
-      "type": "gui",
-      "iconFile": "icon.svg",
-      "featureFile": "feature.svg",
-      "versions": [
-        {
-          "id": "org.lunos.demo.zipforge",
-          "name": "ZipForge File Archiver Demo",
-          "version": "1.0.6",
-          "category": "utilities",
-          "publisher": {
-            "id": "acoz",
-            "name": "LunOS Demo Lab"
-          },
-          "license": {
-            "id": "MIT",
-            "name": "MIT License",
-            "url": "https://opensource.org/license/mit/"
-          },
-          "sourceVisibility": "open-source",
-          "description": "An offline-first ZIP archiver demo built entirely in Lunite. Create Store-method ZIP archives, inspect/extract Store or Deflate entries, verify CRCs and reject unsafe paths. Files stay in the browser.",
-          "shortDescription": "Offline ZIP creation and safe extraction, built in Lunite.",
-          "screenshots": [
-            "store/screenshots/zipforge-create.svg",
-            "store/screenshots/zipforge-extract.svg"
-          ],
-          "iconUrl": "store/icon.svg",
-          "featureGraphic": "store/feature.svg",
-          "keywords": [
-            "zip",
-            "archive",
-            "extract",
-            "files",
-            "offline",
-            "lunite",
-            "demo"
-          ],
-          "targets": [
-            "desktop",
-            "tablet",
-            "mobile"
-          ],
-          "minApiLevel": 195,
-          "features": [
-            "Create ZIP archives (Store method)",
-            "Extract Store and Deflate ZIP entries",
-            "CRC-32 verification and safe path checks",
-            "Works offline; no network requests",
-            "Local file processing only"
-          ],
-          "orientation": "auto",
-          "updateChannel": "stable",
-          "sizeBytes": 40342,
-          "sha256": "3d489c95990ef07d971e26eecfb902dfa421b8189177e22644e7ea5c3395b51a",
-          "package": "packages/acoz/org.lunos.demo.zipforge/1.0.6.ln",
-          "url": "packages/acoz/org.lunos.demo.zipforge/1.0.6.ln",
-          "manifestFormat": "LNPK",
-          "manifestVersion": 1,
-          "type": "gui",
-          "iconFile": "icon.svg",
-          "featureFile": "feature.svg"
-        },
-        {
-          "id": "org.lunos.demo.zipforge",
-          "name": "ZipForge File Archiver Demo",
-          "version": "1.0.5",
-          "category": "utilities",
-          "publisher": {
-            "id": "acoz",
-            "name": "LunOS Demo Lab"
-          },
-          "license": {
-            "id": "MIT",
-            "name": "MIT License",
-            "url": "https://opensource.org/license/mit/"
-          },
-          "sourceVisibility": "open-source",
-          "description": "An offline-first ZIP archiver demo built entirely in Lunite. Create Store-method ZIP archives, inspect/extract Store or Deflate entries, verify CRCs and reject unsafe paths. Files stay in the browser.",
-          "shortDescription": "Offline ZIP creation and safe extraction, built in Lunite.",
-          "screenshots": [
-            "store/screenshots/zipforge-create.svg",
-            "store/screenshots/zipforge-extract.svg"
-          ],
-          "iconUrl": "store/icon.svg",
-          "featureGraphic": "store/feature.svg",
-          "keywords": [
-            "zip",
-            "archive",
-            "extract",
-            "files",
-            "offline",
-            "lunite",
-            "demo"
-          ],
-          "targets": [
-            "desktop",
-            "tablet",
-            "mobile"
-          ],
-          "minApiLevel": 195,
-          "features": [
-            "Create ZIP archives (Store method)",
-            "Extract Store and Deflate ZIP entries",
-            "CRC-32 verification and safe path checks",
-            "Works offline; no network requests",
-            "Local file processing only"
-          ],
-          "orientation": "auto",
-          "updateChannel": "stable",
-          "sizeBytes": 40342,
-          "sha256": "3f09ce212265ffac4c564d61f2c0fc5fa8a85170a29b9d5f922d850e91c75897",
-          "package": "packages/acoz/org.lunos.demo.zipforge/1.0.5.ln",
-          "url": "packages/acoz/org.lunos.demo.zipforge/1.0.5.ln",
-          "manifestFormat": "LNPK",
-          "manifestVersion": 1,
-          "type": "gui",
-          "iconFile": "icon.svg",
-          "featureFile": "feature.svg"
-        },
-        {
-          "id": "org.lunos.demo.zipforge",
-          "name": "ZipForge File Archiver Demo",
-          "version": "1.0.3",
-          "category": "utilities",
-          "publisher": {
-            "id": "acoz",
-            "name": "LunOS Demo Lab"
-          },
-          "license": {
-            "id": "MIT",
-            "name": "MIT License",
-            "url": "https://opensource.org/license/mit/"
-          },
-          "sourceVisibility": "open-source",
-          "description": "An offline-first ZIP archiver demo built entirely in Lunite. Create Store-method ZIP archives, inspect/extract Store or Deflate entries, verify CRCs and reject unsafe paths. Files stay in the browser.",
-          "shortDescription": "Offline ZIP creation and safe extraction, built in Lunite.",
-          "screenshots": [
-            "store/screenshots/zipforge-create.svg",
-            "store/screenshots/zipforge-extract.svg"
-          ],
-          "iconUrl": "store/icon.svg",
-          "featureGraphic": "store/feature.svg",
-          "keywords": [
-            "zip",
-            "archive",
-            "extract",
-            "files",
-            "offline",
-            "lunite",
-            "demo"
-          ],
-          "targets": [
-            "desktop",
-            "tablet",
-            "mobile"
-          ],
-          "minApiLevel": 195,
-          "features": [
-            "Create ZIP archives (Store method)",
-            "Extract Store and Deflate ZIP entries",
-            "CRC-32 verification and safe path checks",
-            "Works offline; no network requests",
-            "Local file processing only"
-          ],
-          "orientation": "auto",
-          "updateChannel": "stable",
-          "sizeBytes": 40865,
-          "sha256": "29e23689ed97cce2cb2148513f7c57536143d9c52701eb5532f73b092ef03231",
-          "package": "packages/acoz/org.lunos.demo.zipforge/1.0.3.ln",
-          "url": "packages/acoz/org.lunos.demo.zipforge/1.0.3.ln",
-          "manifestFormat": "LNPK",
-          "manifestVersion": 1,
-          "type": "gui",
-          "iconFile": "icon.svg",
-          "featureFile": "feature.svg"
-        },
-        {
-          "id": "org.lunos.demo.zipforge",
-          "name": "ZipForge File Archiver Demo",
-          "version": "1.0.2",
-          "category": "utilities",
-          "publisher": {
-            "id": "acoz",
-            "name": "LunOS Demo Lab"
-          },
-          "license": {
-            "id": "MIT",
-            "name": "MIT License",
-            "url": "https://opensource.org/license/mit/"
-          },
-          "sourceVisibility": "open-source",
-          "description": "An offline-first ZIP archiver demo built entirely in Lunite. Create Store-method ZIP archives, inspect/extract Store or Deflate entries, verify CRCs and reject unsafe paths. Files stay in the browser.",
-          "shortDescription": "Offline ZIP creation and safe extraction, built in Lunite.",
-          "screenshots": [
-            "store/screenshots/zipforge-create.svg",
-            "store/screenshots/zipforge-extract.svg"
-          ],
-          "iconUrl": "store/icon.svg",
-          "featureGraphic": "store/feature.svg",
-          "keywords": [
-            "zip",
-            "archive",
-            "extract",
-            "files",
-            "offline",
-            "lunite",
-            "demo"
-          ],
-          "targets": [
-            "desktop",
-            "tablet",
-            "mobile"
-          ],
-          "minApiLevel": 195,
-          "features": [
-            "Create ZIP archives (Store method)",
-            "Extract Store and Deflate ZIP entries",
-            "CRC-32 verification and safe path checks",
-            "Works offline; no network requests",
-            "Local file processing only"
-          ],
-          "orientation": "auto",
-          "updateChannel": "stable",
-          "sizeBytes": 40865,
-          "sha256": "09b12ffa334d8d35d97a81a4ddc31c16fe10773eadb0fc5297eb4ec6325348cc",
-          "package": "packages/acoz/org.lunos.demo.zipforge/1.0.2.ln",
-          "url": "packages/acoz/org.lunos.demo.zipforge/1.0.2.ln",
-          "manifestFormat": "LNPK",
-          "manifestVersion": 1,
-          "type": "gui",
-          "iconFile": "icon.svg",
-          "featureFile": "feature.svg"
-        },
-        {
-          "id": "org.lunos.demo.zipforge",
-          "name": "ZipForge File Archiver Demo",
-          "version": "1.0.1",
-          "category": "utilities",
-          "publisher": {
-            "id": "acoz",
-            "name": "LunOS Demo Lab"
-          },
-          "license": {
-            "id": "MIT",
-            "name": "MIT License",
-            "url": "https://opensource.org/license/mit/"
-          },
-          "sourceVisibility": "open-source",
-          "description": "An offline-first ZIP archiver demo built entirely in Lunite. Create Store-method ZIP archives, inspect/extract Store or Deflate entries, verify CRCs and reject unsafe paths. Files stay in the browser.",
-          "shortDescription": "Offline ZIP creation and safe extraction, built in Lunite.",
-          "screenshots": [
-            "store/screenshots/zipforge-create.svg",
-            "store/screenshots/zipforge-extract.svg"
-          ],
-          "iconUrl": "store/icon.svg",
-          "featureGraphic": "store/feature.svg",
-          "keywords": [
-            "zip",
-            "archive",
-            "extract",
-            "files",
-            "offline",
-            "lunite",
-            "demo"
-          ],
-          "targets": [
-            "desktop",
-            "tablet",
-            "mobile"
-          ],
-          "minApiLevel": 195,
-          "features": [
-            "Create ZIP archives (Store method)",
-            "Extract Store and Deflate ZIP entries",
-            "CRC-32 verification and safe path checks",
-            "Works offline; no network requests",
-            "Local file processing only"
-          ],
-          "orientation": "auto",
-          "updateChannel": "stable",
-          "sizeBytes": 40785,
-          "sha256": "3910bca61eaafa8b8bc8e45f067f9f95e2f7168034e1bf4f789e7fa8373da574",
-          "package": "packages/acoz/org.lunos.demo.zipforge/1.0.1.ln",
-          "url": "packages/acoz/org.lunos.demo.zipforge/1.0.1.ln",
-          "manifestFormat": "LNPK",
-          "manifestVersion": 1,
-          "type": "gui",
-          "iconFile": "icon.svg",
-          "featureFile": "feature.svg"
-        },
-        {
-          "id": "org.lunos.demo.zipforge",
-          "name": "ZipForge File Archiver Demo",
-          "version": "1.0.0",
-          "category": "utilities",
-          "publisher": {
-            "id": "acoz",
-            "name": "LunOS Demo Lab"
-          },
-          "license": {
-            "id": "MIT",
-            "name": "MIT License",
-            "url": "https://opensource.org/license/mit/"
-          },
-          "sourceVisibility": "open-source",
-          "description": "An offline-first ZIP archiver demo built entirely in Lunite. Create Store-method ZIP archives, inspect/extract Store or Deflate entries, verify CRCs and reject unsafe paths. Files stay in the browser.",
-          "shortDescription": "Offline ZIP creation and safe extraction, built in Lunite.",
-          "screenshots": [
-            "store/screenshots/zipforge-create.svg",
-            "store/screenshots/zipforge-extract.svg"
-          ],
-          "iconUrl": "store/icon.svg",
-          "featureGraphic": "store/feature.svg",
-          "keywords": [
-            "zip",
-            "archive",
-            "extract",
-            "files",
-            "offline",
-            "lunite",
-            "demo"
-          ],
-          "targets": [
-            "desktop",
-            "tablet",
-            "mobile"
-          ],
-          "minApiLevel": 195,
-          "features": [
-            "Create ZIP archives (Store method)",
-            "Extract Store and Deflate ZIP entries",
-            "CRC-32 verification and safe path checks",
-            "Works offline; no network requests",
-            "Local file processing only"
-          ],
-          "orientation": "auto",
-          "updateChannel": "stable",
-          "sizeBytes": 38941,
-          "sha256": "8f41238442e1c050567e22ab8f02fafc7dd1443f1bf0e516ce134eadac4f4dbd",
-          "package": "packages/acoz/org.lunos.demo.zipforge/1.0.0.ln",
-          "url": "packages/acoz/org.lunos.demo.zipforge/1.0.0.ln",
-          "manifestFormat": "LNPK",
-          "manifestVersion": 1,
-          "type": "gui",
-          "iconFile": "icon.svg",
-          "featureFile": "feature.svg"
-        }
-      ]
-    },
-    {
-      "id": "org.lunos.developer-api-showcase",
-      "name": "LunOS Developer API Showcase",
-      "version": "1.2.0",
-      "category": "development",
-      "publisher": {
-        "id": "acoz",
-        "name": "LunOS Demo Lab"
-      },
-      "license": {
-        "id": "MIT",
-        "name": "MIT License",
-        "url": "https://opensource.org/license/mit/"
-      },
-      "sourceVisibility": "open-source",
-      "description": "Interactive reference for the LunOS Developer API SDK: every API group, practical examples, sandbox-safe checks and permission notes.",
-      "shortDescription": "Interactive reference for the LunOS Developer API SDK: every API group, practical examples, sandbox-safe checks and permission notes.",
-      "permissions": [
-        "filesystem",
-        "storage",
-        "network"
-      ],
-      "keywords": [
-        "developer",
-        "api",
-        "sdk",
-        "sandbox",
-        "examples"
-      ],
-      "targets": [
-        "mobile",
-        "tablet",
-        "desktop"
-      ],
-      "minApiLevel": 195,
-      "orientation": "auto",
-      "updateChannel": "stable",
-      "sizeBytes": 17494,
-      "sha256": "a679584092405f4bac08fb26943eb147521337b043e372514e15db1389cf16df",
-      "package": "packages/acoz/org.lunos.developer-api-showcase/1.2.0.ln",
-      "url": "packages/acoz/org.lunos.developer-api-showcase/1.2.0.ln",
-      "manifestFormat": "LNPK",
-      "manifestVersion": 1,
-      "type": "gui",
-      "versions": [
-        {
-          "id": "org.lunos.developer-api-showcase",
-          "name": "LunOS Developer API Showcase",
-          "version": "1.2.0",
-          "category": "development",
-          "publisher": {
-            "id": "acoz",
-            "name": "LunOS Demo Lab"
-          },
-          "license": {
-            "id": "MIT",
-            "name": "MIT License",
-            "url": "https://opensource.org/license/mit/"
-          },
-          "sourceVisibility": "open-source",
-          "description": "Interactive reference for the LunOS Developer API SDK: every API group, practical examples, sandbox-safe checks and permission notes.",
-          "shortDescription": "Interactive reference for the LunOS Developer API SDK: every API group, practical examples, sandbox-safe checks and permission notes.",
-          "permissions": [
-            "filesystem",
-            "storage",
-            "network"
-          ],
-          "keywords": [
-            "developer",
-            "api",
-            "sdk",
-            "sandbox",
-            "examples"
-          ],
-          "targets": [
-            "mobile",
-            "tablet",
-            "desktop"
-          ],
-          "minApiLevel": 195,
-          "orientation": "auto",
-          "updateChannel": "stable",
-          "sizeBytes": 17494,
-          "sha256": "a679584092405f4bac08fb26943eb147521337b043e372514e15db1389cf16df",
-          "package": "packages/acoz/org.lunos.developer-api-showcase/1.2.0.ln",
-          "url": "packages/acoz/org.lunos.developer-api-showcase/1.2.0.ln",
-          "manifestFormat": "LNPK",
-          "manifestVersion": 1,
-          "type": "gui"
         }
       ]
     },
@@ -1005,12 +324,12 @@
         "dark",
         "glass"
       ],
-      "sha256": "2711d8adad99cb7f88a6ba5dc0d8ee079179504ea1fa16b6b148029562f22d2c",
-      "sizeBytes": 169151,
-      "downloadUrl": "https://huggingface.co/buckets/lunos-official/lun-store/resolve/Pro-Hacker-Aura-Pack%20(3).zip",
-      "package": "https://huggingface.co/buckets/lunos-official/lun-store/resolve/Pro-Hacker-Aura-Pack%20(3).zip",
-      "url": "https://huggingface.co/buckets/lunos-official/lun-store/resolve/Pro-Hacker-Aura-Pack%20(3).zip",
+      "sha256": "af0a06ca28bad0a65a48c59913aff58d78c93ddd40cef0e7dcfa6fd151901cbf",
+      "sizeBytes": 169374,
+      "package": "packs/lunos-official/pro-hacker-aura/1.0.0.zip",
+      "url": "packs/lunos-official/pro-hacker-aura/1.0.0.zip",
       "publishedAt": "2026-10-13T01:39:59.689Z",
+      "manifestVersion": 1,
       "versions": [
         {
           "id": "pro-hacker-aura",
@@ -1037,12 +356,12 @@
             "dark",
             "glass"
           ],
-          "sha256": "2711d8adad99cb7f88a6ba5dc0d8ee079179504ea1fa16b6b148029562f22d2c",
-          "sizeBytes": 169151,
-          "downloadUrl": "https://huggingface.co/buckets/lunos-official/lun-store/resolve/Pro-Hacker-Aura-Pack%20(3).zip",
-          "package": "https://huggingface.co/buckets/lunos-official/lun-store/resolve/Pro-Hacker-Aura-Pack%20(3).zip",
-          "url": "https://huggingface.co/buckets/lunos-official/lun-store/resolve/Pro-Hacker-Aura-Pack%20(3).zip",
-          "publishedAt": "2026-10-13T01:39:59.689Z"
+          "sha256": "af0a06ca28bad0a65a48c59913aff58d78c93ddd40cef0e7dcfa6fd151901cbf",
+          "sizeBytes": 169374,
+          "package": "packs/lunos-official/pro-hacker-aura/1.0.0.zip",
+          "url": "packs/lunos-official/pro-hacker-aura/1.0.0.zip",
+          "publishedAt": "2026-10-13T01:39:59.689Z",
+          "manifestVersion": 1
         }
       ]
     },
@@ -1065,8 +384,8 @@
       "shortDescription": "System snapshot: windows, processes, memory, storage, battery, network.",
       "sizeBytes": 2594,
       "sha256": "d4c01683bcbac124c6847ce8402ef0141a274ddb4762c599e2e53e8bf66d9dc3",
-      "package": "packages/PulseMonitor-1.0.0.ln",
-      "url": "packages/PulseMonitor-1.0.0.ln",
+      "package": "packages/lunos-official/pulse-monitor/1.0.0.ln",
+      "url": "packages/lunos-official/pulse-monitor/1.0.0.ln",
       "manifestFormat": "LNPK",
       "manifestVersion": 1,
       "type": "cli",
@@ -1090,97 +409,11 @@
           "shortDescription": "System snapshot: windows, processes, memory, storage, battery, network.",
           "sizeBytes": 2594,
           "sha256": "d4c01683bcbac124c6847ce8402ef0141a274ddb4762c599e2e53e8bf66d9dc3",
-          "package": "packages/PulseMonitor-1.0.0.ln",
-          "url": "packages/PulseMonitor-1.0.0.ln",
+          "package": "packages/lunos-official/pulse-monitor/1.0.0.ln",
+          "url": "packages/lunos-official/pulse-monitor/1.0.0.ln",
           "manifestFormat": "LNPK",
           "manifestVersion": 1,
           "type": "cli"
-        }
-      ]
-    },
-    {
-      "id": "python-test",
-      "name": "Python Runtime Test",
-      "version": "1.0.1",
-      "category": "development",
-      "publisher": {
-        "id": "LunOS-Official",
-        "name": "LunOS Official"
-      },
-      "license": {
-        "id": "MIT",
-        "name": "MIT License",
-        "url": "https://opensource.org/license/mit/"
-      },
-      "sourceVisibility": "open-source",
-      "description": "Test app that requires the Python runtime: installing it triggers the runtime-requirement prompt (~11 MB Python download). The bundled app/main.py prints 'Python OK on LunOS' and a sum-of-squares check when run with python3.",
-      "shortDescription": "Requires the Python runtime; runs a bundled .py script.",
-      "permissions": [
-        "terminal"
-      ],
-      "sizeBytes": 4623,
-      "sha256": "8bd0a044f128d9ceebb267e12165d875912458e21070bcb2e2e7c6b9bf0b7e8a",
-      "package": "packages/acoz/python-test/1.0.1.ln",
-      "url": "packages/acoz/python-test/1.0.1.ln",
-      "manifestFormat": "LNPK",
-      "manifestVersion": 1,
-      "type": "gui",
-      "versions": [
-        {
-          "id": "python-test",
-          "name": "Python Runtime Test",
-          "version": "1.0.1",
-          "category": "development",
-          "publisher": {
-            "id": "LunOS-Official",
-            "name": "LunOS Official"
-          },
-          "license": {
-            "id": "MIT",
-            "name": "MIT License",
-            "url": "https://opensource.org/license/mit/"
-          },
-          "sourceVisibility": "open-source",
-          "description": "Test app that requires the Python runtime: installing it triggers the runtime-requirement prompt (~11 MB Python download). The bundled app/main.py prints 'Python OK on LunOS' and a sum-of-squares check when run with python3.",
-          "shortDescription": "Requires the Python runtime; runs a bundled .py script.",
-          "permissions": [
-            "terminal"
-          ],
-          "sizeBytes": 4623,
-          "sha256": "8bd0a044f128d9ceebb267e12165d875912458e21070bcb2e2e7c6b9bf0b7e8a",
-          "package": "packages/acoz/python-test/1.0.1.ln",
-          "url": "packages/acoz/python-test/1.0.1.ln",
-          "manifestFormat": "LNPK",
-          "manifestVersion": 1,
-          "type": "gui"
-        },
-        {
-          "id": "python-test",
-          "name": "Python Runtime Test",
-          "version": "1.0.0",
-          "category": "development",
-          "publisher": {
-            "id": "LunOS-Official",
-            "name": "LunOS Official"
-          },
-          "license": {
-            "id": "MIT",
-            "name": "MIT License",
-            "url": "https://opensource.org/license/mit/"
-          },
-          "sourceVisibility": "open-source",
-          "description": "Test app that requires the Python runtime: installing it triggers the runtime-requirement prompt (~11 MB Python download). The bundled app/main.py prints 'Python OK on LunOS' and a sum-of-squares check when run with python3.",
-          "shortDescription": "Requires the Python runtime; runs a bundled .py script.",
-          "permissions": [
-            "terminal"
-          ],
-          "sizeBytes": 4383,
-          "sha256": "09ca2619d8f0031dc677dc4d49edda4c7df77d6b407ae61a28d44ec9c9b0042f",
-          "package": "packages/acoz/python-test/1.0.0.ln",
-          "url": "packages/acoz/python-test/1.0.0.ln",
-          "manifestFormat": "LNPK",
-          "manifestVersion": 1,
-          "type": "gui"
         }
       ]
     },
@@ -1206,8 +439,8 @@
       ],
       "sizeBytes": 1787,
       "sha256": "15c54cc6278fd38ed076dc5496518f98bf2ed31f7146a550cbd3d08dbea5bde1",
-      "package": "packages/SealCodec-1.0.0.ln",
-      "url": "packages/SealCodec-1.0.0.ln",
+      "package": "packages/lunos-official/seal-codec/1.0.0.ln",
+      "url": "packages/lunos-official/seal-codec/1.0.0.ln",
       "manifestFormat": "LNPK",
       "manifestVersion": 1,
       "type": "cli",
@@ -1234,8 +467,8 @@
           ],
           "sizeBytes": 1787,
           "sha256": "15c54cc6278fd38ed076dc5496518f98bf2ed31f7146a550cbd3d08dbea5bde1",
-          "package": "packages/SealCodec-1.0.0.ln",
-          "url": "packages/SealCodec-1.0.0.ln",
+          "package": "packages/lunos-official/seal-codec/1.0.0.ln",
+          "url": "packages/lunos-official/seal-codec/1.0.0.ln",
           "manifestFormat": "LNPK",
           "manifestVersion": 1,
           "type": "cli"
@@ -1264,8 +497,8 @@
       ],
       "sizeBytes": 1783,
       "sha256": "7139c7676aa338efaec0fe7d6eca9743ea0835f556fc1b59459d36defac353f3",
-      "package": "packages/SiftJSON-1.0.0.ln",
-      "url": "packages/SiftJSON-1.0.0.ln",
+      "package": "packages/lunos-official/sift-json/1.0.0.ln",
+      "url": "packages/lunos-official/sift-json/1.0.0.ln",
       "manifestFormat": "LNPK",
       "manifestVersion": 1,
       "type": "cli",
@@ -1292,8 +525,8 @@
           ],
           "sizeBytes": 1783,
           "sha256": "7139c7676aa338efaec0fe7d6eca9743ea0835f556fc1b59459d36defac353f3",
-          "package": "packages/SiftJSON-1.0.0.ln",
-          "url": "packages/SiftJSON-1.0.0.ln",
+          "package": "packages/lunos-official/sift-json/1.0.0.ln",
+          "url": "packages/lunos-official/sift-json/1.0.0.ln",
           "manifestFormat": "LNPK",
           "manifestVersion": 1,
           "type": "cli"
@@ -1303,7 +536,7 @@
     {
       "id": "tide-editor",
       "name": "Tide Editor",
-      "version": "2.3.4",
+      "version": "1.0.0",
       "category": "development",
       "publisher": {
         "id": "LunOS-Official",
@@ -1320,10 +553,10 @@
       "permissions": [
         "filesystem"
       ],
-      "sizeBytes": 13306,
-      "sha256": "0dc16c5bbf2195f6850236df7e867d20b2767be344f78e482b681e423b1300fa",
-      "package": "packages/acoz/tide-editor/2.3.4.ln",
-      "url": "packages/acoz/tide-editor/2.3.4.ln",
+      "sizeBytes": 13398,
+      "sha256": "1f2954b4aa5a3965581c1f39d8b5df3c81eb95c7fb5f65330fbccfe60e6f9aa8",
+      "package": "packages/lunos-official/tide-editor/1.0.0.ln",
+      "url": "packages/lunos-official/tide-editor/1.0.0.ln",
       "manifestFormat": "LNPK",
       "manifestVersion": 1,
       "type": "cli",
@@ -1331,7 +564,7 @@
         {
           "id": "tide-editor",
           "name": "Tide Editor",
-          "version": "2.3.4",
+          "version": "1.0.0",
           "category": "development",
           "publisher": {
             "id": "LunOS-Official",
@@ -1348,65 +581,13 @@
           "permissions": [
             "filesystem"
           ],
-          "sizeBytes": 13306,
-          "sha256": "0dc16c5bbf2195f6850236df7e867d20b2767be344f78e482b681e423b1300fa",
-          "package": "packages/acoz/tide-editor/2.3.4.ln",
-          "url": "packages/acoz/tide-editor/2.3.4.ln",
+          "sizeBytes": 13398,
+          "sha256": "1f2954b4aa5a3965581c1f39d8b5df3c81eb95c7fb5f65330fbccfe60e6f9aa8",
+          "package": "packages/lunos-official/tide-editor/1.0.0.ln",
+          "url": "packages/lunos-official/tide-editor/1.0.0.ln",
           "manifestFormat": "LNPK",
           "manifestVersion": 1,
           "type": "cli"
-        }
-      ]
-    },
-    {
-      "id": "widget-demo",
-      "name": "Widget Demo Pack",
-      "version": "1.0.0",
-      "category": "widget",
-      "publisher": {
-        "id": "LunOS-Official",
-        "name": "LunOS Official"
-      },
-      "license": {
-        "id": "MIT",
-        "name": "MIT License",
-        "url": "https://opensource.org/license/mit/"
-      },
-      "sourceVisibility": "open-source",
-      "description": "Demonstration widget package for LunOS Widget API v1: one declarative clock widget bound to DataEngines, plus one fully custom-code tap counter widget (sandboxed iframe + host RPC).",
-      "shortDescription": "Two example desktop widgets: engine-bound clock + custom-code counter.",
-      "sizeBytes": 4223,
-      "sha256": "ae3a8d81679ef7e8fac5f4419d0b1bca5ea07e802a2e6ac55a11557fff05a09c",
-      "package": "packages/acoz/widget-demo/1.0.0.ln",
-      "url": "packages/acoz/widget-demo/1.0.0.ln",
-      "manifestFormat": "LNPK",
-      "manifestVersion": 1,
-      "type": "widget",
-      "versions": [
-        {
-          "id": "widget-demo",
-          "name": "Widget Demo Pack",
-          "version": "1.0.0",
-          "category": "widget",
-          "publisher": {
-            "id": "LunOS-Official",
-            "name": "LunOS Official"
-          },
-          "license": {
-            "id": "MIT",
-            "name": "MIT License",
-            "url": "https://opensource.org/license/mit/"
-          },
-          "sourceVisibility": "open-source",
-          "description": "Demonstration widget package for LunOS Widget API v1: one declarative clock widget bound to DataEngines, plus one fully custom-code tap counter widget (sandboxed iframe + host RPC).",
-          "shortDescription": "Two example desktop widgets: engine-bound clock + custom-code counter.",
-          "sizeBytes": 4223,
-          "sha256": "ae3a8d81679ef7e8fac5f4419d0b1bca5ea07e802a2e6ac55a11557fff05a09c",
-          "package": "packages/acoz/widget-demo/1.0.0.ln",
-          "url": "packages/acoz/widget-demo/1.0.0.ln",
-          "manifestFormat": "LNPK",
-          "manifestVersion": 1,
-          "type": "widget"
         }
       ]
     }
