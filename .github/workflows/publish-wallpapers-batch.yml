@@ -244,11 +244,11 @@ jobs:
 
       - name: Build wallpaper packs (dry-run)
         if: inputs.dry_run == 'true'
-        run: python tools/build_wallpapers.py --batches "$(ls incoming/*.zip | paste -sd, -)" --version "${{ inputs.version }}"
+        run: python tools/build_wallpapers.py --batches "$(ls incoming/*.zip | paste -sd, -)" --version "${{ inputs.version }}" --csv tools/wallpaper-names.csv
 
       - name: Build wallpaper packs
         if: inputs.dry_run != 'true'
-        run: python tools/build_wallpapers.py --batches "$(ls incoming/*.zip | paste -sd, -)" --version "${{ inputs.version }}" --apply
+        run: python tools/build_wallpapers.py --batches "$(ls incoming/*.zip | paste -sd, -)" --version "${{ inputs.version }}" --csv tools/wallpaper-names.csv --apply
 
       - name: Commit packs + catalog and open PR
         if: inputs.dry_run != 'true'
@@ -258,7 +258,7 @@ jobs:
           set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          BRANCH="wallpapers-bulk-$(date +%Y%m%d)"
+          BRANCH="wallpapers-bulk-$(date +%Y%m%d)-${GITHUB_RUN_NUMBER}"
           git checkout -b "$BRANCH"
           git rm -q incoming/*.zip
           git add packs/lunos-official repository/index.json
@@ -266,7 +266,7 @@ jobs:
             echo "nothing to publish (already up to date)"
             exit 0
           fi
-          git commit -m "Add 129 Lun Wallpapers to the Store"
+          git commit -m "Add wallpaper packs to the Store"
           git push -u origin "$BRANCH"
-          BODY="Bulk publish of the 129 wallpaper packs built from incoming/ (batches removed in this PR). Packs are type=wallpaper (WebP, quality-first, dimensions preserved), sha256-verified. repository/index.json was rebuilt by tools/validate_packages.py; verify_catalog.py --no-net passes. Merge to publish all 129 wallpapers to the Store in one go."
-          gh pr create --title "Add 129 Lun Wallpapers (bulk)" --body "$BODY" --base main || gh pr view --json url --jq .url
+          BODY="Bulk publish of the wallpaper packs built from incoming/ (batches removed in this PR). Packs are type=wallpaper (WebP, quality-first, dimensions preserved), sha256-verified. repository/index.json was rebuilt by tools/validate_packages.py; verify_catalog.py --no-net passes. Merge to publish all wallpapers to the Store in one go."
+          gh pr create --title "Add wallpapers (bulk)" --body "$BODY" --base main || gh pr view --json url --jq .url
