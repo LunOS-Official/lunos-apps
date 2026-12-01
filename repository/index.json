@@ -10,6 +10,98 @@
   "hfBaseUrl": "https://huggingface.co/buckets/lunos-official/lun-store/resolve/",
   "packages": [
     {
+      "format": "LUNOS-RESOURCE",
+      "version": "1.0.0",
+      "id": "abyss-neon-silk",
+      "name": "Abyss Neon Silk",
+      "type": "wallpaper",
+      "appVersion": "1.0.0",
+      "description": "Abyss Neon Silk — original LunOS desktop wallpaper.",
+      "shortDescription": "Abyss Neon Silk — original LunOS desktop wallpaper.",
+      "keywords": [
+        "wallpaper"
+      ],
+      "category": "wallpapers",
+      "publisher": {
+        "id": "lunos-official",
+        "name": "LunOS Official",
+        "ownerKey": "38c84a9c533ea246ace60ce2"
+      },
+      "license": {
+        "id": "CC0-1.0",
+        "name": "CC0-1.0"
+      },
+      "sourceVisibility": "private-source",
+      "wallpaper": "wallpaper.webp",
+      "wallpaperMode": "fit",
+      "screenshots": [],
+      "iconUrl": null,
+      "iconFile": null,
+      "featureGraphic": null,
+      "permissions": [],
+      "dependencies": [],
+      "targets": [],
+      "features": [],
+      "sizeBytes": 189397,
+      "sha256": "c4906782e07d617587f0459d496b19d0e07511c3a9c0da3e77632b28e25d8477",
+      "package": "packs/lunos-official/abyss-neon-silk/1.0.0.zip",
+      "url": "packs/lunos-official/abyss-neon-silk/1.0.0.zip",
+      "manifestFormat": "LUNOS-RESOURCE",
+      "manifestVersion": "wallpaper",
+      "firstPublishedAt": "2026-12-01T21:33:51.182Z",
+      "publishedAt": "2026-12-01T21:33:51.182Z",
+      "versionReleaseDate": "2026-12-01T21:33:51.182Z",
+      "releaseDate": "2026-12-01T21:33:51.182Z",
+      "uploadedAt": "2026-12-01T21:33:51.182Z",
+      "versions": [
+        {
+          "format": "LUNOS-RESOURCE",
+          "version": "1.0.0",
+          "id": "abyss-neon-silk",
+          "name": "Abyss Neon Silk",
+          "type": "wallpaper",
+          "appVersion": "1.0.0",
+          "description": "Abyss Neon Silk — original LunOS desktop wallpaper.",
+          "shortDescription": "Abyss Neon Silk — original LunOS desktop wallpaper.",
+          "keywords": [
+            "wallpaper"
+          ],
+          "category": "wallpapers",
+          "publisher": {
+            "id": "lunos-official",
+            "name": "LunOS Official",
+            "ownerKey": "38c84a9c533ea246ace60ce2"
+          },
+          "license": {
+            "id": "CC0-1.0",
+            "name": "CC0-1.0"
+          },
+          "sourceVisibility": "private-source",
+          "wallpaper": "wallpaper.webp",
+          "wallpaperMode": "fit",
+          "screenshots": [],
+          "iconUrl": null,
+          "iconFile": null,
+          "featureGraphic": null,
+          "permissions": [],
+          "dependencies": [],
+          "targets": [],
+          "features": [],
+          "sizeBytes": 189397,
+          "sha256": "c4906782e07d617587f0459d496b19d0e07511c3a9c0da3e77632b28e25d8477",
+          "package": "packs/lunos-official/abyss-neon-silk/1.0.0.zip",
+          "url": "packs/lunos-official/abyss-neon-silk/1.0.0.zip",
+          "manifestFormat": "LUNOS-RESOURCE",
+          "manifestVersion": "wallpaper",
+          "firstPublishedAt": "2026-12-01T21:33:51.182Z",
+          "publishedAt": "2026-12-01T21:33:51.182Z",
+          "versionReleaseDate": "2026-12-01T21:33:51.182Z",
+          "releaseDate": "2026-12-01T21:33:51.182Z",
+          "uploadedAt": "2026-12-01T21:33:51.182Z"
+        }
+      ]
+    },
+    {
       "id": "beam-http",
       "name": "Beam HTTP",
       "version": "1.0.0",
