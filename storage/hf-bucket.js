@@ -7,6 +7,9 @@ const failure = (message, code = "HF_UPLOAD_FAILED", status = 502) => Object.ass
 export function requireHfSecret(env) {
   const token = typeof env.HF_VAULT_SECRET === "string" ? env.HF_VAULT_SECRET.trim() : "";
   if (!token) throw failure("HF storage is not configured. Set the HF_VAULT_SECRET Worker secret; media will not be uploaded to GitHub.", "HF_NOT_CONFIGURED", 503);
+  if (!token.startsWith("hf_")) {
+    throw failure("Invalid HF_VAULT_SECRET format: must be a Hugging Face User Access Token starting with 'hf_' (with Write role), not S3 credentials. Obtain one at https://huggingface.co/settings/tokens", "HF_INVALID_TOKEN", 400);
+  }
   return token;
 }
 
@@ -26,8 +29,10 @@ async function bucketOperation(env, operations) {
       if (event.state === "error") throw failure("Hugging Face rejected a bucket file operation.");
     }
   } catch (error) {
-    if (error.code === "HF_UPLOAD_FAILED") throw error;
-    throw failure("HF bucket operation failed. Check HF_VAULT_SECRET write access to lunos-official/lun-store and retry. No GitHub media fallback was used.");
+    if (error.code === "HF_UPLOAD_FAILED" || error.code === "HF_INVALID_TOKEN") throw error;
+    let detail = String(error?.message || error || "");
+    if (accessToken) detail = detail.split(accessToken).join("[REDACTED]");
+    throw failure(`HF bucket operation failed: ${detail}. Check HF_VAULT_SECRET write access to lunos-official/lun-store.`);
   }
 }
 
