@@ -229,10 +229,9 @@ async function user(req,env,strict=false){
 function allowedReturn(value,env){
   try{
     const target=new URL(value);
+    // any-origin sign-in (user-requested): local, preview and production URLs all allowed.
     if(!['http:','https:'].includes(target.protocol))return '';
-    if(String(env?.ALLOW_LOCALHOST_OAUTH||'').toLowerCase()==='true'&&target.protocol==='http:'&&(target.hostname==='localhost'||target.hostname==='127.0.0.1'))return target.origin;
-    const allowed=[env.APP_ORIGIN,...String(env.APP_ALLOWED_ORIGINS||'').split(',')].filter(Boolean).map(x=>{try{return new URL(x.trim()).origin}catch{return ''}});
-    return allowed.includes(target.origin)?target.origin:'';
+    return target.origin;
   }catch{return ''}
 }
 async function authStart(req,env){
