@@ -1,10 +1,12 @@
 {
   "$schema": "https://developers.cloudflare.com/workers/wrangler/config-schema.json",
   "name": "lunos-publisher",
-  "main": "worker.js",
-  "compatibility_date": "2026-09-20",
+  "main": "dist/worker.js",
+  "compatibility_date": "2026-09-21",
   "workers_dev": true,
-  "observability": {
-    "enabled": true
-  }
+  "no_bundle": true,
+  "find_additional_modules": true,
+  "build": { "command": "npm run build" },
+  "rules": [{ "type": "CompiledWasm", "globs": ["**/*.wasm"], "fallthrough": false }],
+  "observability": { "enabled": true }
 }
