@@ -1,9 +1,8 @@
 import hashlib
 import json
-import urllib.error
-import urllib.request
 import zipfile
 from pathlib import Path
+from catalog_remote import preserve_remote_versions, version_rows, version_id
 
 ROOT = Path(__file__).resolve().parents[1]
 PACKAGES = ROOT / "packages"
@@ -27,7 +26,7 @@ def version_key(value):
 # this list existed, a rebuild silently dropped `type` and `downloadUrl`, which
 # is exactly how the first theme listing disappeared from the Store.
 PRESERVED_KEYS = (
-    "type", "downloadUrl", "hfBaseUrl", "hfPath",
+    "type", "downloadUrl", "hfBaseUrl", "hfPath", "storage", "hfBucket", "hfAssets",
     "storeIcon", "storeFeature", "storeScreenshots",
     "publishedAt", "updatedAt", "luniteFont", "ownerKey",
     "rating", "downloads", "likes", "verified",
@@ -35,26 +34,6 @@ PRESERVED_KEYS = (
 
 # Pack kinds whose paylaod is a ZIP under packs/.
 PACK_TYPES = {"theme", "wallpaper", "live-wallpaper", "icon", "font", "cursor", "sound"}
-
-# Remote-only rows (file lives in the HF bucket) used to be deleted on every
-# rebuild. A HEAD request decides whether the link is still alive.
-REMOTE_TIMEOUT = 25
-
-
-def keep_remote_download_url(url: str) -> bool:
-    u = str(url or "").strip()
-    if not u.startswith(("https://", "http://")):
-        return False
-    try:
-        req = urllib.request.Request(u, method="HEAD", headers={"User-Agent": "lunos-catalog/1"})
-        with urllib.request.urlopen(req, timeout=REMOTE_TIMEOUT) as r:
-            return 200 <= r.status < 400
-    except urllib.error.HTTPError as exc:
-        return 300 <= exc.code < 400
-    except Exception:
-        # Network trouble during CI must never delete a live listing.
-        return True
-
 
 def carry_forward(previous, fresh):
     """Keep publisher/type/bucket metadata from the previous catalog row."""
@@ -126,21 +105,19 @@ try:
 except (OSError, ValueError, TypeError):
     previous_rows = []
 
-previous_by_id = {}
+previous_by_version = {}
 previous_by_path = {}
 for _item in previous_rows:
-    for _version in [_item, *(_item.get("versions") or [])]:
+    for _version in version_rows(_item):
         _path = str(_version.get("package") or _version.get("url") or "")
         if _path.startswith("lunos-apps/"):
             _path = _path[len("lunos-apps/"):]
         if _path:
-            previous_by_path[_path] = {k: v for k, v in _version.items() if k != "versions"}
-        _id = str(_version.get("id") or "")
-        if _id:
-            previous_by_id.setdefault(_id, _item)
+            previous_by_path[_path] = _version
+        previous_by_version[version_id(_version)] = _version
 
-def previous_for(relative, app_id):
-    return previous_by_path.get(relative) or previous_by_id.get(app_id) or {}
+def previous_for(relative, app_id, version=None):
+    return previous_by_path.get(relative) or previous_by_version.get((app_id, version)) or {}
 
 for package in sorted(PACKAGES.rglob("*.ln")):
     try:
@@ -238,7 +215,7 @@ for package in sorted(PACKAGES.rglob("*.ln")):
         "manifestFormat": manifest.get("format"),
         "manifestVersion": manifest.get("version")
     })
-    rows.append(carry_forward(previous_for(relative, manifest.get("id")), row))
+    rows.append(carry_forward(previous_for(relative, manifest.get("id"), manifest.get("appVersion")), row))
 
 # Theme and resource packs are ZIPs published under packs/. Keep them when a
 # later LNPK build regenerates the catalog. Publisher-owned metadata (notably
@@ -287,30 +264,7 @@ for package in sorted(PACKS.rglob("*.zip")):
     })
     rows.append(row)
 
-# Rows that live only in the Hugging Face bucket (downloadUrl, no file in this
-# repo) used to be deleted by every rebuild - that is how the first published
-# theme vanished from the Store. Keep them while the bucket link still answers.
-local_paths = {str(r.get("package") or "") for r in rows}
-kept_remote = 0
-for item in previous_rows:
-    for version in [item, *([])]:
-        url = str(version.get("downloadUrl") or "")
-        app_id = str(version.get("id") or "")
-        if not url or app_id in {str(r.get("id") or "") for r in rows}:
-            continue
-        local = str(version.get("package") or version.get("url") or "")
-        if local and local.startswith("packs/") and local in local_paths:
-            continue
-        if not version.get("type"):
-            continue
-        if keep_remote_download_url(url):
-            row = {k: v for k, v in version.items() if k != "versions"}
-            row.setdefault("package", url)
-            row.setdefault("url", url)
-            rows.append(compact(row))
-            kept_remote += 1
-        else:
-            print(f"warning: dropping dead remote listing {app_id} ({url})")
+rows, kept_remote = preserve_remote_versions(previous_rows, rows)
 
 groups = {}
 for row in rows:
@@ -318,7 +272,7 @@ for row in rows:
 
 packages = []
 for app_id, versions in groups.items():
-    versions.sort(key=lambda item: version_key(item.get("version")), reverse=True)
+    versions.sort(key=lambda item: version_key(item.get("version") or item.get("appVersion")), reverse=True)
     latest = dict(versions[0])
     latest["versions"] = versions
     packages.append(latest)
