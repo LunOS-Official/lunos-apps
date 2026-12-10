@@ -12,104 +12,12 @@
     {
       "format": "LUNOS-RESOURCE",
       "version": "1.0.0",
-      "id": "abyss-neon-silk",
-      "name": "Abyss Neon Silk",
-      "type": "wallpaper",
-      "appVersion": "1.0.0",
-      "description": "Abyss Neon Silk — original LunOS desktop wallpaper.",
-      "shortDescription": "Abyss Neon Silk — original LunOS desktop wallpaper.",
-      "keywords": [
-        "wallpaper"
-      ],
-      "category": "wallpapers",
-      "publisher": {
-        "id": "lunos-official",
-        "name": "LunOS Official",
-        "ownerKey": "38c84a9c533ea246ace60ce2"
-      },
-      "license": {
-        "id": "CC0-1.0",
-        "name": "CC0-1.0"
-      },
-      "sourceVisibility": "private-source",
-      "wallpaper": "wallpaper.webp",
-      "wallpaperMode": "fit",
-      "screenshots": [],
-      "iconUrl": null,
-      "iconFile": null,
-      "featureGraphic": null,
-      "permissions": [],
-      "dependencies": [],
-      "targets": [],
-      "features": [],
-      "sizeBytes": 189397,
-      "sha256": "c4906782e07d617587f0459d496b19d0e07511c3a9c0da3e77632b28e25d8477",
-      "package": "packs/lunos-official/abyss-neon-silk/1.0.0.zip",
-      "url": "packs/lunos-official/abyss-neon-silk/1.0.0.zip",
-      "manifestFormat": "LUNOS-RESOURCE",
-      "manifestVersion": "wallpaper",
-      "firstPublishedAt": "2026-12-01T21:33:51.182Z",
-      "publishedAt": "2026-12-01T21:33:51.182Z",
-      "versionReleaseDate": "2026-12-01T21:33:51.182Z",
-      "releaseDate": "2026-12-01T21:33:51.182Z",
-      "uploadedAt": "2026-12-01T21:33:51.182Z",
-      "versions": [
-        {
-          "format": "LUNOS-RESOURCE",
-          "version": "1.0.0",
-          "id": "abyss-neon-silk",
-          "name": "Abyss Neon Silk",
-          "type": "wallpaper",
-          "appVersion": "1.0.0",
-          "description": "Abyss Neon Silk — original LunOS desktop wallpaper.",
-          "shortDescription": "Abyss Neon Silk — original LunOS desktop wallpaper.",
-          "keywords": [
-            "wallpaper"
-          ],
-          "category": "wallpapers",
-          "publisher": {
-            "id": "lunos-official",
-            "name": "LunOS Official",
-            "ownerKey": "38c84a9c533ea246ace60ce2"
-          },
-          "license": {
-            "id": "CC0-1.0",
-            "name": "CC0-1.0"
-          },
-          "sourceVisibility": "private-source",
-          "wallpaper": "wallpaper.webp",
-          "wallpaperMode": "fit",
-          "screenshots": [],
-          "iconUrl": null,
-          "iconFile": null,
-          "featureGraphic": null,
-          "permissions": [],
-          "dependencies": [],
-          "targets": [],
-          "features": [],
-          "sizeBytes": 189397,
-          "sha256": "c4906782e07d617587f0459d496b19d0e07511c3a9c0da3e77632b28e25d8477",
-          "package": "packs/lunos-official/abyss-neon-silk/1.0.0.zip",
-          "url": "packs/lunos-official/abyss-neon-silk/1.0.0.zip",
-          "manifestFormat": "LUNOS-RESOURCE",
-          "manifestVersion": "wallpaper",
-          "firstPublishedAt": "2026-12-01T21:33:51.182Z",
-          "publishedAt": "2026-12-01T21:33:51.182Z",
-          "versionReleaseDate": "2026-12-01T21:33:51.182Z",
-          "releaseDate": "2026-12-01T21:33:51.182Z",
-          "uploadedAt": "2026-12-01T21:33:51.182Z"
-        }
-      ]
-    },
-    {
-      "format": "LUNOS-RESOURCE",
-      "version": "1.0.0",
       "id": "agate-marble-texture",
       "name": "Agate Marble Texture",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Agate Marble Texture — original LunOS desktop wallpaper.",
-      "shortDescription": "Agate Marble Texture — original LunOS desktop wallpaper.",
+      "description": "Agate Marble Texture \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Agate Marble Texture \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -159,8 +67,8 @@
           "name": "Agate Marble Texture",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Agate Marble Texture — original LunOS desktop wallpaper.",
-          "shortDescription": "Agate Marble Texture — original LunOS desktop wallpaper.",
+          "description": "Agate Marble Texture \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Agate Marble Texture \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -212,8 +120,8 @@
       "name": "Alpine Lake with Lupines",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Alpine Lake with Lupines — original LunOS desktop wallpaper.",
-      "shortDescription": "Alpine Lake with Lupines — original LunOS desktop wallpaper.",
+      "description": "Alpine Lake with Lupines \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Alpine Lake with Lupines \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -263,8 +171,8 @@
           "name": "Alpine Lake with Lupines",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Alpine Lake with Lupines — original LunOS desktop wallpaper.",
-          "shortDescription": "Alpine Lake with Lupines — original LunOS desktop wallpaper.",
+          "description": "Alpine Lake with Lupines \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Alpine Lake with Lupines \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -316,8 +224,8 @@
       "name": "Alpine Sailboat Lake",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Alpine Sailboat Lake — original LunOS desktop wallpaper.",
-      "shortDescription": "Alpine Sailboat Lake — original LunOS desktop wallpaper.",
+      "description": "Alpine Sailboat Lake \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Alpine Sailboat Lake \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -367,8 +275,8 @@
           "name": "Alpine Sailboat Lake",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Alpine Sailboat Lake — original LunOS desktop wallpaper.",
-          "shortDescription": "Alpine Sailboat Lake — original LunOS desktop wallpaper.",
+          "description": "Alpine Sailboat Lake \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Alpine Sailboat Lake \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -420,8 +328,8 @@
       "name": "Alpine Turquoise Lake",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Alpine Turquoise Lake — original LunOS desktop wallpaper.",
-      "shortDescription": "Alpine Turquoise Lake — original LunOS desktop wallpaper.",
+      "description": "Alpine Turquoise Lake \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Alpine Turquoise Lake \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -471,8 +379,8 @@
           "name": "Alpine Turquoise Lake",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Alpine Turquoise Lake — original LunOS desktop wallpaper.",
-          "shortDescription": "Alpine Turquoise Lake — original LunOS desktop wallpaper.",
+          "description": "Alpine Turquoise Lake \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Alpine Turquoise Lake \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -524,8 +432,8 @@
       "name": "Alpine Village Lake",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Alpine Village Lake — original LunOS desktop wallpaper.",
-      "shortDescription": "Alpine Village Lake — original LunOS desktop wallpaper.",
+      "description": "Alpine Village Lake \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Alpine Village Lake \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -575,8 +483,8 @@
           "name": "Alpine Village Lake",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Alpine Village Lake — original LunOS desktop wallpaper.",
-          "shortDescription": "Alpine Village Lake — original LunOS desktop wallpaper.",
+          "description": "Alpine Village Lake \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Alpine Village Lake \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -628,8 +536,8 @@
       "name": "Anime Boy in Flower Field",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Anime Boy in Flower Field — original LunOS desktop wallpaper.",
-      "shortDescription": "Anime Boy in Flower Field — original LunOS desktop wallpaper.",
+      "description": "Anime Boy in Flower Field \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Anime Boy in Flower Field \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -679,8 +587,8 @@
           "name": "Anime Boy in Flower Field",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Anime Boy in Flower Field — original LunOS desktop wallpaper.",
-          "shortDescription": "Anime Boy in Flower Field — original LunOS desktop wallpaper.",
+          "description": "Anime Boy in Flower Field \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Anime Boy in Flower Field \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -732,8 +640,8 @@
       "name": "Anime Picnic Girls",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Anime Picnic Girls — original LunOS desktop wallpaper.",
-      "shortDescription": "Anime Picnic Girls — original LunOS desktop wallpaper.",
+      "description": "Anime Picnic Girls \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Anime Picnic Girls \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -783,8 +691,8 @@
           "name": "Anime Picnic Girls",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Anime Picnic Girls — original LunOS desktop wallpaper.",
-          "shortDescription": "Anime Picnic Girls — original LunOS desktop wallpaper.",
+          "description": "Anime Picnic Girls \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Anime Picnic Girls \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -836,8 +744,8 @@
       "name": "Aurora Log Cabin",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Aurora Log Cabin — original LunOS desktop wallpaper.",
-      "shortDescription": "Aurora Log Cabin — original LunOS desktop wallpaper.",
+      "description": "Aurora Log Cabin \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Aurora Log Cabin \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -887,8 +795,8 @@
           "name": "Aurora Log Cabin",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Aurora Log Cabin — original LunOS desktop wallpaper.",
-          "shortDescription": "Aurora Log Cabin — original LunOS desktop wallpaper.",
+          "description": "Aurora Log Cabin \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Aurora Log Cabin \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -940,8 +848,8 @@
       "name": "Autumn Falls",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Autumn Falls — original LunOS desktop wallpaper.",
-      "shortDescription": "Autumn Falls — original LunOS desktop wallpaper.",
+      "description": "Autumn Falls \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Autumn Falls \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -991,8 +899,8 @@
           "name": "Autumn Falls",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Autumn Falls — original LunOS desktop wallpaper.",
-          "shortDescription": "Autumn Falls — original LunOS desktop wallpaper.",
+          "description": "Autumn Falls \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Autumn Falls \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -1044,8 +952,8 @@
       "name": "Autumn Hedgehog",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Autumn Hedgehog — original LunOS desktop wallpaper.",
-      "shortDescription": "Autumn Hedgehog — original LunOS desktop wallpaper.",
+      "description": "Autumn Hedgehog \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Autumn Hedgehog \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -1095,8 +1003,8 @@
           "name": "Autumn Hedgehog",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Autumn Hedgehog — original LunOS desktop wallpaper.",
-          "shortDescription": "Autumn Hedgehog — original LunOS desktop wallpaper.",
+          "description": "Autumn Hedgehog \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Autumn Hedgehog \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -1148,8 +1056,8 @@
       "name": "Autumn Swans",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Autumn Swans — original LunOS desktop wallpaper.",
-      "shortDescription": "Autumn Swans — original LunOS desktop wallpaper.",
+      "description": "Autumn Swans \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Autumn Swans \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -1199,8 +1107,8 @@
           "name": "Autumn Swans",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Autumn Swans — original LunOS desktop wallpaper.",
-          "shortDescription": "Autumn Swans — original LunOS desktop wallpaper.",
+          "description": "Autumn Swans \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Autumn Swans \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -1252,8 +1160,8 @@
       "name": "Bamboo Pandas at Rest",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Bamboo Pandas at Rest — original LunOS desktop wallpaper.",
-      "shortDescription": "Bamboo Pandas at Rest — original LunOS desktop wallpaper.",
+      "description": "Bamboo Pandas at Rest \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Bamboo Pandas at Rest \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -1303,8 +1211,8 @@
           "name": "Bamboo Pandas at Rest",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Bamboo Pandas at Rest — original LunOS desktop wallpaper.",
-          "shortDescription": "Bamboo Pandas at Rest — original LunOS desktop wallpaper.",
+          "description": "Bamboo Pandas at Rest \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Bamboo Pandas at Rest \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -1356,8 +1264,8 @@
       "name": "Bamboo Spirit Panda",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Bamboo Spirit Panda — original LunOS desktop wallpaper.",
-      "shortDescription": "Bamboo Spirit Panda — original LunOS desktop wallpaper.",
+      "description": "Bamboo Spirit Panda \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Bamboo Spirit Panda \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -1407,8 +1315,8 @@
           "name": "Bamboo Spirit Panda",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Bamboo Spirit Panda — original LunOS desktop wallpaper.",
-          "shortDescription": "Bamboo Spirit Panda — original LunOS desktop wallpaper.",
+          "description": "Bamboo Spirit Panda \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Bamboo Spirit Panda \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -1518,8 +1426,8 @@
       "name": "Blooming Lake Shore",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Blooming Lake Shore — original LunOS desktop wallpaper.",
-      "shortDescription": "Blooming Lake Shore — original LunOS desktop wallpaper.",
+      "description": "Blooming Lake Shore \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Blooming Lake Shore \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -1569,8 +1477,8 @@
           "name": "Blooming Lake Shore",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Blooming Lake Shore — original LunOS desktop wallpaper.",
-          "shortDescription": "Blooming Lake Shore — original LunOS desktop wallpaper.",
+          "description": "Blooming Lake Shore \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Blooming Lake Shore \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -1622,8 +1530,8 @@
       "name": "Blue Chibi Catgirl",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Blue Chibi Catgirl — original LunOS desktop wallpaper.",
-      "shortDescription": "Blue Chibi Catgirl — original LunOS desktop wallpaper.",
+      "description": "Blue Chibi Catgirl \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Blue Chibi Catgirl \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -1673,8 +1581,8 @@
           "name": "Blue Chibi Catgirl",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Blue Chibi Catgirl — original LunOS desktop wallpaper.",
-          "shortDescription": "Blue Chibi Catgirl — original LunOS desktop wallpaper.",
+          "description": "Blue Chibi Catgirl \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Blue Chibi Catgirl \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -1726,8 +1634,8 @@
       "name": "Blue-Eyed Leopard",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Blue-Eyed Leopard — original LunOS desktop wallpaper.",
-      "shortDescription": "Blue-Eyed Leopard — original LunOS desktop wallpaper.",
+      "description": "Blue-Eyed Leopard \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Blue-Eyed Leopard \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -1777,8 +1685,8 @@
           "name": "Blue-Eyed Leopard",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Blue-Eyed Leopard — original LunOS desktop wallpaper.",
-          "shortDescription": "Blue-Eyed Leopard — original LunOS desktop wallpaper.",
+          "description": "Blue-Eyed Leopard \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Blue-Eyed Leopard \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -1830,8 +1738,8 @@
       "name": "Blue Moon Silk",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Blue Moon Silk — original LunOS desktop wallpaper.",
-      "shortDescription": "Blue Moon Silk — original LunOS desktop wallpaper.",
+      "description": "Blue Moon Silk \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Blue Moon Silk \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -1881,8 +1789,8 @@
           "name": "Blue Moon Silk",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Blue Moon Silk — original LunOS desktop wallpaper.",
-          "shortDescription": "Blue Moon Silk — original LunOS desktop wallpaper.",
+          "description": "Blue Moon Silk \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Blue Moon Silk \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -1934,8 +1842,8 @@
       "name": "Blue Sapphire Silk",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Blue Sapphire Silk — original LunOS desktop wallpaper.",
-      "shortDescription": "Blue Sapphire Silk — original LunOS desktop wallpaper.",
+      "description": "Blue Sapphire Silk \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Blue Sapphire Silk \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -1985,8 +1893,8 @@
           "name": "Blue Sapphire Silk",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Blue Sapphire Silk — original LunOS desktop wallpaper.",
-          "shortDescription": "Blue Sapphire Silk — original LunOS desktop wallpaper.",
+          "description": "Blue Sapphire Silk \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Blue Sapphire Silk \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -2038,8 +1946,8 @@
       "name": "Blush Silk Waves",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Blush Silk Waves — original LunOS desktop wallpaper.",
-      "shortDescription": "Blush Silk Waves — original LunOS desktop wallpaper.",
+      "description": "Blush Silk Waves \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Blush Silk Waves \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -2089,8 +1997,8 @@
           "name": "Blush Silk Waves",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Blush Silk Waves — original LunOS desktop wallpaper.",
-          "shortDescription": "Blush Silk Waves — original LunOS desktop wallpaper.",
+          "description": "Blush Silk Waves \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Blush Silk Waves \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -2200,8 +2108,8 @@
       "name": "Candy Prism Silk",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Candy Prism Silk — original LunOS desktop wallpaper.",
-      "shortDescription": "Candy Prism Silk — original LunOS desktop wallpaper.",
+      "description": "Candy Prism Silk \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Candy Prism Silk \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -2251,8 +2159,8 @@
           "name": "Candy Prism Silk",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Candy Prism Silk — original LunOS desktop wallpaper.",
-          "shortDescription": "Candy Prism Silk — original LunOS desktop wallpaper.",
+          "description": "Candy Prism Silk \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Candy Prism Silk \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -2304,8 +2212,8 @@
       "name": "Candy Swirl Spheres",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Candy Swirl Spheres — original LunOS desktop wallpaper.",
-      "shortDescription": "Candy Swirl Spheres — original LunOS desktop wallpaper.",
+      "description": "Candy Swirl Spheres \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Candy Swirl Spheres \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -2355,8 +2263,8 @@
           "name": "Candy Swirl Spheres",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Candy Swirl Spheres — original LunOS desktop wallpaper.",
-          "shortDescription": "Candy Swirl Spheres — original LunOS desktop wallpaper.",
+          "description": "Candy Swirl Spheres \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Candy Swirl Spheres \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -2408,8 +2316,8 @@
       "name": "Catgirl in Lavender",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Catgirl in Lavender — original LunOS desktop wallpaper.",
-      "shortDescription": "Catgirl in Lavender — original LunOS desktop wallpaper.",
+      "description": "Catgirl in Lavender \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Catgirl in Lavender \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -2459,8 +2367,8 @@
           "name": "Catgirl in Lavender",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Catgirl in Lavender — original LunOS desktop wallpaper.",
-          "shortDescription": "Catgirl in Lavender — original LunOS desktop wallpaper.",
+          "description": "Catgirl in Lavender \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Catgirl in Lavender \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -2512,8 +2420,8 @@
       "name": "Celestial Tree Island",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Celestial Tree Island — original LunOS desktop wallpaper.",
-      "shortDescription": "Celestial Tree Island — original LunOS desktop wallpaper.",
+      "description": "Celestial Tree Island \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Celestial Tree Island \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -2563,8 +2471,8 @@
           "name": "Celestial Tree Island",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Celestial Tree Island — original LunOS desktop wallpaper.",
-          "shortDescription": "Celestial Tree Island — original LunOS desktop wallpaper.",
+          "description": "Celestial Tree Island \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Celestial Tree Island \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -2616,8 +2524,8 @@
       "name": "Chicks and Bunny",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Chicks and Bunny — original LunOS desktop wallpaper.",
-      "shortDescription": "Chicks and Bunny — original LunOS desktop wallpaper.",
+      "description": "Chicks and Bunny \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Chicks and Bunny \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -2667,8 +2575,8 @@
           "name": "Chicks and Bunny",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Chicks and Bunny — original LunOS desktop wallpaper.",
-          "shortDescription": "Chicks and Bunny — original LunOS desktop wallpaper.",
+          "description": "Chicks and Bunny \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Chicks and Bunny \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -2720,8 +2628,8 @@
       "name": "Chrome Candy Swirl",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Chrome Candy Swirl — original LunOS desktop wallpaper.",
-      "shortDescription": "Chrome Candy Swirl — original LunOS desktop wallpaper.",
+      "description": "Chrome Candy Swirl \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Chrome Candy Swirl \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -2771,8 +2679,8 @@
           "name": "Chrome Candy Swirl",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Chrome Candy Swirl — original LunOS desktop wallpaper.",
-          "shortDescription": "Chrome Candy Swirl — original LunOS desktop wallpaper.",
+          "description": "Chrome Candy Swirl \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Chrome Candy Swirl \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -2824,8 +2732,8 @@
       "name": "Circuit Panther",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Circuit Panther — original LunOS desktop wallpaper.",
-      "shortDescription": "Circuit Panther — original LunOS desktop wallpaper.",
+      "description": "Circuit Panther \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Circuit Panther \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -2875,8 +2783,8 @@
           "name": "Circuit Panther",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Circuit Panther — original LunOS desktop wallpaper.",
-          "shortDescription": "Circuit Panther — original LunOS desktop wallpaper.",
+          "description": "Circuit Panther \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Circuit Panther \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -2928,8 +2836,8 @@
       "name": "Clifftop Waterfall House",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Clifftop Waterfall House — original LunOS desktop wallpaper.",
-      "shortDescription": "Clifftop Waterfall House — original LunOS desktop wallpaper.",
+      "description": "Clifftop Waterfall House \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Clifftop Waterfall House \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -2979,8 +2887,8 @@
           "name": "Clifftop Waterfall House",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Clifftop Waterfall House — original LunOS desktop wallpaper.",
-          "shortDescription": "Clifftop Waterfall House — original LunOS desktop wallpaper.",
+          "description": "Clifftop Waterfall House \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Clifftop Waterfall House \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -3032,8 +2940,8 @@
       "name": "Coastal Sea Stacks",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Coastal Sea Stacks — original LunOS desktop wallpaper.",
-      "shortDescription": "Coastal Sea Stacks — original LunOS desktop wallpaper.",
+      "description": "Coastal Sea Stacks \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Coastal Sea Stacks \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -3083,8 +2991,8 @@
           "name": "Coastal Sea Stacks",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Coastal Sea Stacks — original LunOS desktop wallpaper.",
-          "shortDescription": "Coastal Sea Stacks — original LunOS desktop wallpaper.",
+          "description": "Coastal Sea Stacks \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Coastal Sea Stacks \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -3136,8 +3044,8 @@
       "name": "Cosmic Neon Swirl",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Cosmic Neon Swirl — original LunOS desktop wallpaper.",
-      "shortDescription": "Cosmic Neon Swirl — original LunOS desktop wallpaper.",
+      "description": "Cosmic Neon Swirl \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Cosmic Neon Swirl \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -3187,8 +3095,8 @@
           "name": "Cosmic Neon Swirl",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Cosmic Neon Swirl — original LunOS desktop wallpaper.",
-          "shortDescription": "Cosmic Neon Swirl — original LunOS desktop wallpaper.",
+          "description": "Cosmic Neon Swirl \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Cosmic Neon Swirl \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -3240,8 +3148,8 @@
       "name": "Cottage Spring Path",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Cottage Spring Path — original LunOS desktop wallpaper.",
-      "shortDescription": "Cottage Spring Path — original LunOS desktop wallpaper.",
+      "description": "Cottage Spring Path \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Cottage Spring Path \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -3291,8 +3199,8 @@
           "name": "Cottage Spring Path",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Cottage Spring Path — original LunOS desktop wallpaper.",
-          "shortDescription": "Cottage Spring Path — original LunOS desktop wallpaper.",
+          "description": "Cottage Spring Path \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Cottage Spring Path \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -3344,8 +3252,8 @@
       "name": "Cotton Candy Silk",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Cotton Candy Silk — original LunOS desktop wallpaper.",
-      "shortDescription": "Cotton Candy Silk — original LunOS desktop wallpaper.",
+      "description": "Cotton Candy Silk \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Cotton Candy Silk \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -3395,8 +3303,8 @@
           "name": "Cotton Candy Silk",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Cotton Candy Silk — original LunOS desktop wallpaper.",
-          "shortDescription": "Cotton Candy Silk — original LunOS desktop wallpaper.",
+          "description": "Cotton Candy Silk \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Cotton Candy Silk \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -3448,8 +3356,8 @@
       "name": "Cotton Puff on Leaf",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Cotton Puff on Leaf — original LunOS desktop wallpaper.",
-      "shortDescription": "Cotton Puff on Leaf — original LunOS desktop wallpaper.",
+      "description": "Cotton Puff on Leaf \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Cotton Puff on Leaf \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -3499,8 +3407,8 @@
           "name": "Cotton Puff on Leaf",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Cotton Puff on Leaf — original LunOS desktop wallpaper.",
-          "shortDescription": "Cotton Puff on Leaf — original LunOS desktop wallpaper.",
+          "description": "Cotton Puff on Leaf \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Cotton Puff on Leaf \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -3552,8 +3460,8 @@
       "name": "Cozy Lavender Cat",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Cozy Lavender Cat — original LunOS desktop wallpaper.",
-      "shortDescription": "Cozy Lavender Cat — original LunOS desktop wallpaper.",
+      "description": "Cozy Lavender Cat \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Cozy Lavender Cat \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -3603,8 +3511,8 @@
           "name": "Cozy Lavender Cat",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Cozy Lavender Cat — original LunOS desktop wallpaper.",
-          "shortDescription": "Cozy Lavender Cat — original LunOS desktop wallpaper.",
+          "description": "Cozy Lavender Cat \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Cozy Lavender Cat \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -3656,8 +3564,8 @@
       "name": "Crimson Dunes",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Crimson Dunes — original LunOS desktop wallpaper.",
-      "shortDescription": "Crimson Dunes — original LunOS desktop wallpaper.",
+      "description": "Crimson Dunes \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Crimson Dunes \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -3707,8 +3615,8 @@
           "name": "Crimson Dunes",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Crimson Dunes — original LunOS desktop wallpaper.",
-          "shortDescription": "Crimson Dunes — original LunOS desktop wallpaper.",
+          "description": "Crimson Dunes \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Crimson Dunes \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -3760,8 +3668,8 @@
       "name": "Crystal Mountain Lake",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Crystal Mountain Lake — original LunOS desktop wallpaper.",
-      "shortDescription": "Crystal Mountain Lake — original LunOS desktop wallpaper.",
+      "description": "Crystal Mountain Lake \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Crystal Mountain Lake \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -3811,8 +3719,8 @@
           "name": "Crystal Mountain Lake",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Crystal Mountain Lake — original LunOS desktop wallpaper.",
-          "shortDescription": "Crystal Mountain Lake — original LunOS desktop wallpaper.",
+          "description": "Crystal Mountain Lake \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Crystal Mountain Lake \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -3864,8 +3772,8 @@
       "name": "Cup Noodle Buddies",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Cup Noodle Buddies — original LunOS desktop wallpaper.",
-      "shortDescription": "Cup Noodle Buddies — original LunOS desktop wallpaper.",
+      "description": "Cup Noodle Buddies \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Cup Noodle Buddies \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -3915,8 +3823,8 @@
           "name": "Cup Noodle Buddies",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Cup Noodle Buddies — original LunOS desktop wallpaper.",
-          "shortDescription": "Cup Noodle Buddies — original LunOS desktop wallpaper.",
+          "description": "Cup Noodle Buddies \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Cup Noodle Buddies \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -3968,8 +3876,8 @@
       "name": "Daisy Meadow Lake",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Daisy Meadow Lake — original LunOS desktop wallpaper.",
-      "shortDescription": "Daisy Meadow Lake — original LunOS desktop wallpaper.",
+      "description": "Daisy Meadow Lake \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Daisy Meadow Lake \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -4019,8 +3927,8 @@
           "name": "Daisy Meadow Lake",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Daisy Meadow Lake — original LunOS desktop wallpaper.",
-          "shortDescription": "Daisy Meadow Lake — original LunOS desktop wallpaper.",
+          "description": "Daisy Meadow Lake \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Daisy Meadow Lake \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -4072,8 +3980,8 @@
       "name": "Daisy Meadow Puppy",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Daisy Meadow Puppy — original LunOS desktop wallpaper.",
-      "shortDescription": "Daisy Meadow Puppy — original LunOS desktop wallpaper.",
+      "description": "Daisy Meadow Puppy \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Daisy Meadow Puppy \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -4123,8 +4031,8 @@
           "name": "Daisy Meadow Puppy",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Daisy Meadow Puppy — original LunOS desktop wallpaper.",
-          "shortDescription": "Daisy Meadow Puppy — original LunOS desktop wallpaper.",
+          "description": "Daisy Meadow Puppy \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Daisy Meadow Puppy \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -4176,8 +4084,8 @@
       "name": "Dark Aurora Waves",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Dark Aurora Waves — original LunOS desktop wallpaper.",
-      "shortDescription": "Dark Aurora Waves — original LunOS desktop wallpaper.",
+      "description": "Dark Aurora Waves \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Dark Aurora Waves \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -4227,8 +4135,8 @@
           "name": "Dark Aurora Waves",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Dark Aurora Waves — original LunOS desktop wallpaper.",
-          "shortDescription": "Dark Aurora Waves — original LunOS desktop wallpaper.",
+          "description": "Dark Aurora Waves \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Dark Aurora Waves \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -4338,8 +4246,8 @@
       "name": "Draco Bubble Tea",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Draco — LunOS mascot, draco bubble tea vibe. Original desktop wallpaper.",
-      "shortDescription": "Draco — LunOS mascot, draco bubble tea vibe. Original desktop wallpaper.",
+      "description": "Draco \u2014 LunOS mascot, draco bubble tea vibe. Original desktop wallpaper.",
+      "shortDescription": "Draco \u2014 LunOS mascot, draco bubble tea vibe. Original desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -4389,8 +4297,8 @@
           "name": "Draco Bubble Tea",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Draco — LunOS mascot, draco bubble tea vibe. Original desktop wallpaper.",
-          "shortDescription": "Draco — LunOS mascot, draco bubble tea vibe. Original desktop wallpaper.",
+          "description": "Draco \u2014 LunOS mascot, draco bubble tea vibe. Original desktop wallpaper.",
+          "shortDescription": "Draco \u2014 LunOS mascot, draco bubble tea vibe. Original desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -4442,8 +4350,8 @@
       "name": "Draco Cloud Coder",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Draco — LunOS mascot, draco cloud coder vibe. Original desktop wallpaper.",
-      "shortDescription": "Draco — LunOS mascot, draco cloud coder vibe. Original desktop wallpaper.",
+      "description": "Draco \u2014 LunOS mascot, draco cloud coder vibe. Original desktop wallpaper.",
+      "shortDescription": "Draco \u2014 LunOS mascot, draco cloud coder vibe. Original desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -4493,8 +4401,8 @@
           "name": "Draco Cloud Coder",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Draco — LunOS mascot, draco cloud coder vibe. Original desktop wallpaper.",
-          "shortDescription": "Draco — LunOS mascot, draco cloud coder vibe. Original desktop wallpaper.",
+          "description": "Draco \u2014 LunOS mascot, draco cloud coder vibe. Original desktop wallpaper.",
+          "shortDescription": "Draco \u2014 LunOS mascot, draco cloud coder vibe. Original desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -4546,8 +4454,8 @@
       "name": "Draco Cloud Concert",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Draco — LunOS mascot, draco cloud concert vibe. Original desktop wallpaper.",
-      "shortDescription": "Draco — LunOS mascot, draco cloud concert vibe. Original desktop wallpaper.",
+      "description": "Draco \u2014 LunOS mascot, draco cloud concert vibe. Original desktop wallpaper.",
+      "shortDescription": "Draco \u2014 LunOS mascot, draco cloud concert vibe. Original desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -4597,8 +4505,8 @@
           "name": "Draco Cloud Concert",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Draco — LunOS mascot, draco cloud concert vibe. Original desktop wallpaper.",
-          "shortDescription": "Draco — LunOS mascot, draco cloud concert vibe. Original desktop wallpaper.",
+          "description": "Draco \u2014 LunOS mascot, draco cloud concert vibe. Original desktop wallpaper.",
+          "shortDescription": "Draco \u2014 LunOS mascot, draco cloud concert vibe. Original desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -4650,8 +4558,8 @@
       "name": "Draco Cloud Gamer",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Draco — LunOS mascot, draco cloud gamer vibe. Original desktop wallpaper.",
-      "shortDescription": "Draco — LunOS mascot, draco cloud gamer vibe. Original desktop wallpaper.",
+      "description": "Draco \u2014 LunOS mascot, draco cloud gamer vibe. Original desktop wallpaper.",
+      "shortDescription": "Draco \u2014 LunOS mascot, draco cloud gamer vibe. Original desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -4701,8 +4609,8 @@
           "name": "Draco Cloud Gamer",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Draco — LunOS mascot, draco cloud gamer vibe. Original desktop wallpaper.",
-          "shortDescription": "Draco — LunOS mascot, draco cloud gamer vibe. Original desktop wallpaper.",
+          "description": "Draco \u2014 LunOS mascot, draco cloud gamer vibe. Original desktop wallpaper.",
+          "shortDescription": "Draco \u2014 LunOS mascot, draco cloud gamer vibe. Original desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -4754,8 +4662,8 @@
       "name": "Draco Cloud Nap",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Draco — LunOS mascot, draco cloud nap vibe. Original desktop wallpaper.",
-      "shortDescription": "Draco — LunOS mascot, draco cloud nap vibe. Original desktop wallpaper.",
+      "description": "Draco \u2014 LunOS mascot, draco cloud nap vibe. Original desktop wallpaper.",
+      "shortDescription": "Draco \u2014 LunOS mascot, draco cloud nap vibe. Original desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -4805,8 +4713,8 @@
           "name": "Draco Cloud Nap",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Draco — LunOS mascot, draco cloud nap vibe. Original desktop wallpaper.",
-          "shortDescription": "Draco — LunOS mascot, draco cloud nap vibe. Original desktop wallpaper.",
+          "description": "Draco \u2014 LunOS mascot, draco cloud nap vibe. Original desktop wallpaper.",
+          "shortDescription": "Draco \u2014 LunOS mascot, draco cloud nap vibe. Original desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -4858,8 +4766,8 @@
       "name": "Draco Coding Setup",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Draco — LunOS mascot, draco coding setup vibe. Original desktop wallpaper.",
-      "shortDescription": "Draco — LunOS mascot, draco coding setup vibe. Original desktop wallpaper.",
+      "description": "Draco \u2014 LunOS mascot, draco coding setup vibe. Original desktop wallpaper.",
+      "shortDescription": "Draco \u2014 LunOS mascot, draco coding setup vibe. Original desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -4909,8 +4817,8 @@
           "name": "Draco Coding Setup",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Draco — LunOS mascot, draco coding setup vibe. Original desktop wallpaper.",
-          "shortDescription": "Draco — LunOS mascot, draco coding setup vibe. Original desktop wallpaper.",
+          "description": "Draco \u2014 LunOS mascot, draco coding setup vibe. Original desktop wallpaper.",
+          "shortDescription": "Draco \u2014 LunOS mascot, draco coding setup vibe. Original desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -4962,8 +4870,8 @@
       "name": "Draco Goggles Portrait",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Draco — LunOS mascot, draco goggles portrait vibe. Original desktop wallpaper.",
-      "shortDescription": "Draco — LunOS mascot, draco goggles portrait vibe. Original desktop wallpaper.",
+      "description": "Draco \u2014 LunOS mascot, draco goggles portrait vibe. Original desktop wallpaper.",
+      "shortDescription": "Draco \u2014 LunOS mascot, draco goggles portrait vibe. Original desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -5013,8 +4921,8 @@
           "name": "Draco Goggles Portrait",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Draco — LunOS mascot, draco goggles portrait vibe. Original desktop wallpaper.",
-          "shortDescription": "Draco — LunOS mascot, draco goggles portrait vibe. Original desktop wallpaper.",
+          "description": "Draco \u2014 LunOS mascot, draco goggles portrait vibe. Original desktop wallpaper.",
+          "shortDescription": "Draco \u2014 LunOS mascot, draco goggles portrait vibe. Original desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -5066,8 +4974,8 @@
       "name": "Draco Midnight Reader",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Draco — LunOS mascot, draco midnight reader vibe. Original desktop wallpaper.",
-      "shortDescription": "Draco — LunOS mascot, draco midnight reader vibe. Original desktop wallpaper.",
+      "description": "Draco \u2014 LunOS mascot, draco midnight reader vibe. Original desktop wallpaper.",
+      "shortDescription": "Draco \u2014 LunOS mascot, draco midnight reader vibe. Original desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -5117,8 +5025,8 @@
           "name": "Draco Midnight Reader",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Draco — LunOS mascot, draco midnight reader vibe. Original desktop wallpaper.",
-          "shortDescription": "Draco — LunOS mascot, draco midnight reader vibe. Original desktop wallpaper.",
+          "description": "Draco \u2014 LunOS mascot, draco midnight reader vibe. Original desktop wallpaper.",
+          "shortDescription": "Draco \u2014 LunOS mascot, draco midnight reader vibe. Original desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -5170,8 +5078,8 @@
       "name": "Draco Moon Orb",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Draco — LunOS mascot, draco moon orb vibe. Original desktop wallpaper.",
-      "shortDescription": "Draco — LunOS mascot, draco moon orb vibe. Original desktop wallpaper.",
+      "description": "Draco \u2014 LunOS mascot, draco moon orb vibe. Original desktop wallpaper.",
+      "shortDescription": "Draco \u2014 LunOS mascot, draco moon orb vibe. Original desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -5221,8 +5129,8 @@
           "name": "Draco Moon Orb",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Draco — LunOS mascot, draco moon orb vibe. Original desktop wallpaper.",
-          "shortDescription": "Draco — LunOS mascot, draco moon orb vibe. Original desktop wallpaper.",
+          "description": "Draco \u2014 LunOS mascot, draco moon orb vibe. Original desktop wallpaper.",
+          "shortDescription": "Draco \u2014 LunOS mascot, draco moon orb vibe. Original desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -5274,8 +5182,8 @@
       "name": "Draco Moon Slumber",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Draco — LunOS mascot, draco moon slumber vibe. Original desktop wallpaper.",
-      "shortDescription": "Draco — LunOS mascot, draco moon slumber vibe. Original desktop wallpaper.",
+      "description": "Draco \u2014 LunOS mascot, draco moon slumber vibe. Original desktop wallpaper.",
+      "shortDescription": "Draco \u2014 LunOS mascot, draco moon slumber vibe. Original desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -5325,8 +5233,8 @@
           "name": "Draco Moon Slumber",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Draco — LunOS mascot, draco moon slumber vibe. Original desktop wallpaper.",
-          "shortDescription": "Draco — LunOS mascot, draco moon slumber vibe. Original desktop wallpaper.",
+          "description": "Draco \u2014 LunOS mascot, draco moon slumber vibe. Original desktop wallpaper.",
+          "shortDescription": "Draco \u2014 LunOS mascot, draco moon slumber vibe. Original desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -5378,8 +5286,8 @@
       "name": "Draco Moonhug",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Draco — LunOS mascot, draco moonhug vibe. Original desktop wallpaper.",
-      "shortDescription": "Draco — LunOS mascot, draco moonhug vibe. Original desktop wallpaper.",
+      "description": "Draco \u2014 LunOS mascot, draco moonhug vibe. Original desktop wallpaper.",
+      "shortDescription": "Draco \u2014 LunOS mascot, draco moonhug vibe. Original desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -5429,8 +5337,8 @@
           "name": "Draco Moonhug",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Draco — LunOS mascot, draco moonhug vibe. Original desktop wallpaper.",
-          "shortDescription": "Draco — LunOS mascot, draco moonhug vibe. Original desktop wallpaper.",
+          "description": "Draco \u2014 LunOS mascot, draco moonhug vibe. Original desktop wallpaper.",
+          "shortDescription": "Draco \u2014 LunOS mascot, draco moonhug vibe. Original desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -5482,8 +5390,8 @@
       "name": "Draco Sprite Sheet",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Draco — LunOS mascot, draco sprite sheet vibe. Original desktop wallpaper.",
-      "shortDescription": "Draco — LunOS mascot, draco sprite sheet vibe. Original desktop wallpaper.",
+      "description": "Draco \u2014 LunOS mascot, draco sprite sheet vibe. Original desktop wallpaper.",
+      "shortDescription": "Draco \u2014 LunOS mascot, draco sprite sheet vibe. Original desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -5533,8 +5441,8 @@
           "name": "Draco Sprite Sheet",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Draco — LunOS mascot, draco sprite sheet vibe. Original desktop wallpaper.",
-          "shortDescription": "Draco — LunOS mascot, draco sprite sheet vibe. Original desktop wallpaper.",
+          "description": "Draco \u2014 LunOS mascot, draco sprite sheet vibe. Original desktop wallpaper.",
+          "shortDescription": "Draco \u2014 LunOS mascot, draco sprite sheet vibe. Original desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -5586,8 +5494,8 @@
       "name": "Draco Starry Flight",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Draco — LunOS mascot, draco starry flight vibe. Original desktop wallpaper.",
-      "shortDescription": "Draco — LunOS mascot, draco starry flight vibe. Original desktop wallpaper.",
+      "description": "Draco \u2014 LunOS mascot, draco starry flight vibe. Original desktop wallpaper.",
+      "shortDescription": "Draco \u2014 LunOS mascot, draco starry flight vibe. Original desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -5637,8 +5545,8 @@
           "name": "Draco Starry Flight",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Draco — LunOS mascot, draco starry flight vibe. Original desktop wallpaper.",
-          "shortDescription": "Draco — LunOS mascot, draco starry flight vibe. Original desktop wallpaper.",
+          "description": "Draco \u2014 LunOS mascot, draco starry flight vibe. Original desktop wallpaper.",
+          "shortDescription": "Draco \u2014 LunOS mascot, draco starry flight vibe. Original desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -5690,8 +5598,8 @@
       "name": "Emerald Crimson Silk",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Emerald Crimson Silk — original LunOS desktop wallpaper.",
-      "shortDescription": "Emerald Crimson Silk — original LunOS desktop wallpaper.",
+      "description": "Emerald Crimson Silk \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Emerald Crimson Silk \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -5741,8 +5649,8 @@
           "name": "Emerald Crimson Silk",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Emerald Crimson Silk — original LunOS desktop wallpaper.",
-          "shortDescription": "Emerald Crimson Silk — original LunOS desktop wallpaper.",
+          "description": "Emerald Crimson Silk \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Emerald Crimson Silk \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -5794,8 +5702,8 @@
       "name": "Emerald Lake Valley",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Emerald Lake Valley — original LunOS desktop wallpaper.",
-      "shortDescription": "Emerald Lake Valley — original LunOS desktop wallpaper.",
+      "description": "Emerald Lake Valley \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Emerald Lake Valley \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -5845,8 +5753,8 @@
           "name": "Emerald Lake Valley",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Emerald Lake Valley — original LunOS desktop wallpaper.",
-          "shortDescription": "Emerald Lake Valley — original LunOS desktop wallpaper.",
+          "description": "Emerald Lake Valley \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Emerald Lake Valley \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -5898,8 +5806,8 @@
       "name": "Fluffy Cubs in Stream",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Fluffy Cubs in Stream — original LunOS desktop wallpaper.",
-      "shortDescription": "Fluffy Cubs in Stream — original LunOS desktop wallpaper.",
+      "description": "Fluffy Cubs in Stream \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Fluffy Cubs in Stream \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -5949,8 +5857,8 @@
           "name": "Fluffy Cubs in Stream",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Fluffy Cubs in Stream — original LunOS desktop wallpaper.",
-          "shortDescription": "Fluffy Cubs in Stream — original LunOS desktop wallpaper.",
+          "description": "Fluffy Cubs in Stream \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Fluffy Cubs in Stream \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -6002,8 +5910,8 @@
       "name": "Golden Meadow Oak",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Golden Meadow Oak — original LunOS desktop wallpaper.",
-      "shortDescription": "Golden Meadow Oak — original LunOS desktop wallpaper.",
+      "description": "Golden Meadow Oak \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Golden Meadow Oak \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -6053,8 +5961,8 @@
           "name": "Golden Meadow Oak",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Golden Meadow Oak — original LunOS desktop wallpaper.",
-          "shortDescription": "Golden Meadow Oak — original LunOS desktop wallpaper.",
+          "description": "Golden Meadow Oak \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Golden Meadow Oak \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -6106,8 +6014,8 @@
       "name": "Golden Retriever Puppies",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Golden Retriever Puppies — original LunOS desktop wallpaper.",
-      "shortDescription": "Golden Retriever Puppies — original LunOS desktop wallpaper.",
+      "description": "Golden Retriever Puppies \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Golden Retriever Puppies \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -6157,8 +6065,8 @@
           "name": "Golden Retriever Puppies",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Golden Retriever Puppies — original LunOS desktop wallpaper.",
-          "shortDescription": "Golden Retriever Puppies — original LunOS desktop wallpaper.",
+          "description": "Golden Retriever Puppies \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Golden Retriever Puppies \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -6210,8 +6118,8 @@
       "name": "Gothic Catroom Girl",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Gothic Catroom Girl — original LunOS desktop wallpaper.",
-      "shortDescription": "Gothic Catroom Girl — original LunOS desktop wallpaper.",
+      "description": "Gothic Catroom Girl \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Gothic Catroom Girl \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -6261,8 +6169,8 @@
           "name": "Gothic Catroom Girl",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Gothic Catroom Girl — original LunOS desktop wallpaper.",
-          "shortDescription": "Gothic Catroom Girl — original LunOS desktop wallpaper.",
+          "description": "Gothic Catroom Girl \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Gothic Catroom Girl \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -6314,8 +6222,8 @@
       "name": "Hanging Vine Panda",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Hanging Vine Panda — original LunOS desktop wallpaper.",
-      "shortDescription": "Hanging Vine Panda — original LunOS desktop wallpaper.",
+      "description": "Hanging Vine Panda \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Hanging Vine Panda \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -6365,8 +6273,8 @@
           "name": "Hanging Vine Panda",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Hanging Vine Panda — original LunOS desktop wallpaper.",
-          "shortDescription": "Hanging Vine Panda — original LunOS desktop wallpaper.",
+          "description": "Hanging Vine Panda \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Hanging Vine Panda \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -6418,8 +6326,8 @@
       "name": "Happy Chibi Girl",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Happy Chibi Girl — original LunOS desktop wallpaper.",
-      "shortDescription": "Happy Chibi Girl — original LunOS desktop wallpaper.",
+      "description": "Happy Chibi Girl \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Happy Chibi Girl \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -6469,8 +6377,8 @@
           "name": "Happy Chibi Girl",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Happy Chibi Girl — original LunOS desktop wallpaper.",
-          "shortDescription": "Happy Chibi Girl — original LunOS desktop wallpaper.",
+          "description": "Happy Chibi Girl \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Happy Chibi Girl \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -6522,8 +6430,8 @@
       "name": "Hidden Jungle Waterfall",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Hidden Jungle Waterfall — original LunOS desktop wallpaper.",
-      "shortDescription": "Hidden Jungle Waterfall — original LunOS desktop wallpaper.",
+      "description": "Hidden Jungle Waterfall \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Hidden Jungle Waterfall \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -6573,8 +6481,8 @@
           "name": "Hidden Jungle Waterfall",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Hidden Jungle Waterfall — original LunOS desktop wallpaper.",
-          "shortDescription": "Hidden Jungle Waterfall — original LunOS desktop wallpaper.",
+          "description": "Hidden Jungle Waterfall \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Hidden Jungle Waterfall \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -6626,8 +6534,8 @@
       "name": "Hilltop Campfire",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Hilltop Campfire — original LunOS desktop wallpaper.",
-      "shortDescription": "Hilltop Campfire — original LunOS desktop wallpaper.",
+      "description": "Hilltop Campfire \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Hilltop Campfire \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -6677,8 +6585,8 @@
           "name": "Hilltop Campfire",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Hilltop Campfire — original LunOS desktop wallpaper.",
-          "shortDescription": "Hilltop Campfire — original LunOS desktop wallpaper.",
+          "description": "Hilltop Campfire \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Hilltop Campfire \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -6730,8 +6638,8 @@
       "name": "Holographic Coil",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Holographic Coil — original LunOS desktop wallpaper.",
-      "shortDescription": "Holographic Coil — original LunOS desktop wallpaper.",
+      "description": "Holographic Coil \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Holographic Coil \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -6781,8 +6689,8 @@
           "name": "Holographic Coil",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Holographic Coil — original LunOS desktop wallpaper.",
-          "shortDescription": "Holographic Coil — original LunOS desktop wallpaper.",
+          "description": "Holographic Coil \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Holographic Coil \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -6834,8 +6742,8 @@
       "name": "Jungle Waterfall Pool",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Jungle Waterfall Pool — original LunOS desktop wallpaper.",
-      "shortDescription": "Jungle Waterfall Pool — original LunOS desktop wallpaper.",
+      "description": "Jungle Waterfall Pool \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Jungle Waterfall Pool \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -6885,8 +6793,8 @@
           "name": "Jungle Waterfall Pool",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Jungle Waterfall Pool — original LunOS desktop wallpaper.",
-          "shortDescription": "Jungle Waterfall Pool — original LunOS desktop wallpaper.",
+          "description": "Jungle Waterfall Pool \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Jungle Waterfall Pool \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -6938,8 +6846,8 @@
       "name": "Kawaii Cat Pattern",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Kawaii Cat Pattern — original LunOS desktop wallpaper.",
-      "shortDescription": "Kawaii Cat Pattern — original LunOS desktop wallpaper.",
+      "description": "Kawaii Cat Pattern \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Kawaii Cat Pattern \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -6989,8 +6897,8 @@
           "name": "Kawaii Cat Pattern",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Kawaii Cat Pattern — original LunOS desktop wallpaper.",
-          "shortDescription": "Kawaii Cat Pattern — original LunOS desktop wallpaper.",
+          "description": "Kawaii Cat Pattern \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Kawaii Cat Pattern \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -7042,8 +6950,8 @@
       "name": "Kawaii Cat Squad",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Kawaii Cat Squad — original LunOS desktop wallpaper.",
-      "shortDescription": "Kawaii Cat Squad — original LunOS desktop wallpaper.",
+      "description": "Kawaii Cat Squad \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Kawaii Cat Squad \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -7093,8 +7001,8 @@
           "name": "Kawaii Cat Squad",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Kawaii Cat Squad — original LunOS desktop wallpaper.",
-          "shortDescription": "Kawaii Cat Squad — original LunOS desktop wallpaper.",
+          "description": "Kawaii Cat Squad \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Kawaii Cat Squad \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -7146,8 +7054,8 @@
       "name": "Kawaii Gray Cat",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Kawaii Gray Cat — original LunOS desktop wallpaper.",
-      "shortDescription": "Kawaii Gray Cat — original LunOS desktop wallpaper.",
+      "description": "Kawaii Gray Cat \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Kawaii Gray Cat \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -7197,8 +7105,8 @@
           "name": "Kawaii Gray Cat",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Kawaii Gray Cat — original LunOS desktop wallpaper.",
-          "shortDescription": "Kawaii Gray Cat — original LunOS desktop wallpaper.",
+          "description": "Kawaii Gray Cat \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Kawaii Gray Cat \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -7250,8 +7158,8 @@
       "name": "Kitten Flower Basket",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Kitten Flower Basket — original LunOS desktop wallpaper.",
-      "shortDescription": "Kitten Flower Basket — original LunOS desktop wallpaper.",
+      "description": "Kitten Flower Basket \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Kitten Flower Basket \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -7301,8 +7209,8 @@
           "name": "Kitten Flower Basket",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Kitten Flower Basket — original LunOS desktop wallpaper.",
-          "shortDescription": "Kitten Flower Basket — original LunOS desktop wallpaper.",
+          "description": "Kitten Flower Basket \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Kitten Flower Basket \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -7412,8 +7320,8 @@
       "name": "Lakeside Cabin Reflection",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Lakeside Cabin Reflection — original LunOS desktop wallpaper.",
-      "shortDescription": "Lakeside Cabin Reflection — original LunOS desktop wallpaper.",
+      "description": "Lakeside Cabin Reflection \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Lakeside Cabin Reflection \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -7463,8 +7371,8 @@
           "name": "Lakeside Cabin Reflection",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Lakeside Cabin Reflection — original LunOS desktop wallpaper.",
-          "shortDescription": "Lakeside Cabin Reflection — original LunOS desktop wallpaper.",
+          "description": "Lakeside Cabin Reflection \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Lakeside Cabin Reflection \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -7516,8 +7424,8 @@
       "name": "Lavender Mist Silk",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Lavender Mist Silk — original LunOS desktop wallpaper.",
-      "shortDescription": "Lavender Mist Silk — original LunOS desktop wallpaper.",
+      "description": "Lavender Mist Silk \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Lavender Mist Silk \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -7567,8 +7475,8 @@
           "name": "Lavender Mist Silk",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Lavender Mist Silk — original LunOS desktop wallpaper.",
-          "shortDescription": "Lavender Mist Silk — original LunOS desktop wallpaper.",
+          "description": "Lavender Mist Silk \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Lavender Mist Silk \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -7620,8 +7528,8 @@
       "name": "Light & Darkness",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Light & Darkness — original LunOS desktop wallpaper.",
-      "shortDescription": "Light & Darkness — original LunOS desktop wallpaper.",
+      "description": "Light & Darkness \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Light & Darkness \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -7671,8 +7579,8 @@
           "name": "Light & Darkness",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Light & Darkness — original LunOS desktop wallpaper.",
-          "shortDescription": "Light & Darkness — original LunOS desktop wallpaper.",
+          "description": "Light & Darkness \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Light & Darkness \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -7724,8 +7632,8 @@
       "name": "Longtail Boat Beach",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Longtail Boat Beach — original LunOS desktop wallpaper.",
-      "shortDescription": "Longtail Boat Beach — original LunOS desktop wallpaper.",
+      "description": "Longtail Boat Beach \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Longtail Boat Beach \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -7775,8 +7683,8 @@
           "name": "Longtail Boat Beach",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Longtail Boat Beach — original LunOS desktop wallpaper.",
-          "shortDescription": "Longtail Boat Beach — original LunOS desktop wallpaper.",
+          "description": "Longtail Boat Beach \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Longtail Boat Beach \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -7828,8 +7736,8 @@
       "name": "Low Poly River Map",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Low Poly River Map — original LunOS desktop wallpaper.",
-      "shortDescription": "Low Poly River Map — original LunOS desktop wallpaper.",
+      "description": "Low Poly River Map \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Low Poly River Map \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -7879,8 +7787,8 @@
           "name": "Low Poly River Map",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Low Poly River Map — original LunOS desktop wallpaper.",
-          "shortDescription": "Low Poly River Map — original LunOS desktop wallpaper.",
+          "description": "Low Poly River Map \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Low Poly River Map \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -7932,8 +7840,8 @@
       "name": "Magenta Velvet Silk",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Magenta Velvet Silk — original LunOS desktop wallpaper.",
-      "shortDescription": "Magenta Velvet Silk — original LunOS desktop wallpaper.",
+      "description": "Magenta Velvet Silk \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Magenta Velvet Silk \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -7983,8 +7891,8 @@
           "name": "Magenta Velvet Silk",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Magenta Velvet Silk — original LunOS desktop wallpaper.",
-          "shortDescription": "Magenta Velvet Silk — original LunOS desktop wallpaper.",
+          "description": "Magenta Velvet Silk \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Magenta Velvet Silk \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -8036,8 +7944,8 @@
       "name": "Magic Unicorn Forest",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Magic Unicorn Forest — original LunOS desktop wallpaper.",
-      "shortDescription": "Magic Unicorn Forest — original LunOS desktop wallpaper.",
+      "description": "Magic Unicorn Forest \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Magic Unicorn Forest \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -8087,8 +7995,8 @@
           "name": "Magic Unicorn Forest",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Magic Unicorn Forest — original LunOS desktop wallpaper.",
-          "shortDescription": "Magic Unicorn Forest — original LunOS desktop wallpaper.",
+          "description": "Magic Unicorn Forest \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Magic Unicorn Forest \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -8140,8 +8048,8 @@
       "name": "Matterhorn Aurora",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Matterhorn Aurora — original LunOS desktop wallpaper.",
-      "shortDescription": "Matterhorn Aurora — original LunOS desktop wallpaper.",
+      "description": "Matterhorn Aurora \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Matterhorn Aurora \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -8191,8 +8099,8 @@
           "name": "Matterhorn Aurora",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Matterhorn Aurora — original LunOS desktop wallpaper.",
-          "shortDescription": "Matterhorn Aurora — original LunOS desktop wallpaper.",
+          "description": "Matterhorn Aurora \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Matterhorn Aurora \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -8244,8 +8152,8 @@
       "name": "Mermaid Silk Waves",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Mermaid Silk Waves — original LunOS desktop wallpaper.",
-      "shortDescription": "Mermaid Silk Waves — original LunOS desktop wallpaper.",
+      "description": "Mermaid Silk Waves \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Mermaid Silk Waves \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -8295,8 +8203,8 @@
           "name": "Mermaid Silk Waves",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Mermaid Silk Waves — original LunOS desktop wallpaper.",
-          "shortDescription": "Mermaid Silk Waves — original LunOS desktop wallpaper.",
+          "description": "Mermaid Silk Waves \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Mermaid Silk Waves \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -8348,8 +8256,8 @@
       "name": "Mint Lilac Silk",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Mint Lilac Silk — original LunOS desktop wallpaper.",
-      "shortDescription": "Mint Lilac Silk — original LunOS desktop wallpaper.",
+      "description": "Mint Lilac Silk \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Mint Lilac Silk \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -8399,8 +8307,8 @@
           "name": "Mint Lilac Silk",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Mint Lilac Silk — original LunOS desktop wallpaper.",
-          "shortDescription": "Mint Lilac Silk — original LunOS desktop wallpaper.",
+          "description": "Mint Lilac Silk \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Mint Lilac Silk \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -8452,8 +8360,8 @@
       "name": "Misty Lake Kitten",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Misty Lake Kitten — original LunOS desktop wallpaper.",
-      "shortDescription": "Misty Lake Kitten — original LunOS desktop wallpaper.",
+      "description": "Misty Lake Kitten \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Misty Lake Kitten \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -8503,8 +8411,8 @@
           "name": "Misty Lake Kitten",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Misty Lake Kitten — original LunOS desktop wallpaper.",
-          "shortDescription": "Misty Lake Kitten — original LunOS desktop wallpaper.",
+          "description": "Misty Lake Kitten \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Misty Lake Kitten \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -8556,8 +8464,8 @@
       "name": "Molten Paint Splash",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Molten Paint Splash — original LunOS desktop wallpaper.",
-      "shortDescription": "Molten Paint Splash — original LunOS desktop wallpaper.",
+      "description": "Molten Paint Splash \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Molten Paint Splash \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -8607,8 +8515,8 @@
           "name": "Molten Paint Splash",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Molten Paint Splash — original LunOS desktop wallpaper.",
-          "shortDescription": "Molten Paint Splash — original LunOS desktop wallpaper.",
+          "description": "Molten Paint Splash \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Molten Paint Splash \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -8660,8 +8568,8 @@
       "name": "Moon Over Still Lake",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Moon Over Still Lake — original LunOS desktop wallpaper.",
-      "shortDescription": "Moon Over Still Lake — original LunOS desktop wallpaper.",
+      "description": "Moon Over Still Lake \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Moon Over Still Lake \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -8711,8 +8619,8 @@
           "name": "Moon Over Still Lake",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Moon Over Still Lake — original LunOS desktop wallpaper.",
-          "shortDescription": "Moon Over Still Lake — original LunOS desktop wallpaper.",
+          "description": "Moon Over Still Lake \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Moon Over Still Lake \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -8764,8 +8672,8 @@
       "name": "Moonlit Pagoda Peaks",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Moonlit Pagoda Peaks — original LunOS desktop wallpaper.",
-      "shortDescription": "Moonlit Pagoda Peaks — original LunOS desktop wallpaper.",
+      "description": "Moonlit Pagoda Peaks \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Moonlit Pagoda Peaks \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -8815,8 +8723,8 @@
           "name": "Moonlit Pagoda Peaks",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Moonlit Pagoda Peaks — original LunOS desktop wallpaper.",
-          "shortDescription": "Moonlit Pagoda Peaks — original LunOS desktop wallpaper.",
+          "description": "Moonlit Pagoda Peaks \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Moonlit Pagoda Peaks \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -8868,8 +8776,8 @@
       "name": "Mossy Forest Falls",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Mossy Forest Falls — original LunOS desktop wallpaper.",
-      "shortDescription": "Mossy Forest Falls — original LunOS desktop wallpaper.",
+      "description": "Mossy Forest Falls \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Mossy Forest Falls \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -8919,8 +8827,8 @@
           "name": "Mossy Forest Falls",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Mossy Forest Falls — original LunOS desktop wallpaper.",
-          "shortDescription": "Mossy Forest Falls — original LunOS desktop wallpaper.",
+          "description": "Mossy Forest Falls \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Mossy Forest Falls \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -9030,8 +8938,8 @@
       "name": "Nebula Powder Burst",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Nebula Powder Burst — original LunOS desktop wallpaper.",
-      "shortDescription": "Nebula Powder Burst — original LunOS desktop wallpaper.",
+      "description": "Nebula Powder Burst \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Nebula Powder Burst \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -9081,8 +8989,8 @@
           "name": "Nebula Powder Burst",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Nebula Powder Burst — original LunOS desktop wallpaper.",
-          "shortDescription": "Nebula Powder Burst — original LunOS desktop wallpaper.",
+          "description": "Nebula Powder Burst \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Nebula Powder Burst \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -9134,8 +9042,8 @@
       "name": "Neon Amber Cat",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Neon Amber Cat — original LunOS desktop wallpaper.",
-      "shortDescription": "Neon Amber Cat — original LunOS desktop wallpaper.",
+      "description": "Neon Amber Cat \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Neon Amber Cat \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -9185,8 +9093,8 @@
           "name": "Neon Amber Cat",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Neon Amber Cat — original LunOS desktop wallpaper.",
-          "shortDescription": "Neon Amber Cat — original LunOS desktop wallpaper.",
+          "description": "Neon Amber Cat \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Neon Amber Cat \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -9238,8 +9146,8 @@
       "name": "Neon Lotus Bloom",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Neon Lotus Bloom — original LunOS desktop wallpaper.",
-      "shortDescription": "Neon Lotus Bloom — original LunOS desktop wallpaper.",
+      "description": "Neon Lotus Bloom \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Neon Lotus Bloom \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -9289,8 +9197,8 @@
           "name": "Neon Lotus Bloom",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Neon Lotus Bloom — original LunOS desktop wallpaper.",
-          "shortDescription": "Neon Lotus Bloom — original LunOS desktop wallpaper.",
+          "description": "Neon Lotus Bloom \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Neon Lotus Bloom \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -9342,8 +9250,8 @@
       "name": "Neon Smoke Silk",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Neon Smoke Silk — original LunOS desktop wallpaper.",
-      "shortDescription": "Neon Smoke Silk — original LunOS desktop wallpaper.",
+      "description": "Neon Smoke Silk \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Neon Smoke Silk \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -9393,8 +9301,8 @@
           "name": "Neon Smoke Silk",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Neon Smoke Silk — original LunOS desktop wallpaper.",
-          "shortDescription": "Neon Smoke Silk — original LunOS desktop wallpaper.",
+          "description": "Neon Smoke Silk \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Neon Smoke Silk \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -9446,8 +9354,8 @@
       "name": "Neon Spectrum Swirl",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Neon Spectrum Swirl — original LunOS desktop wallpaper.",
-      "shortDescription": "Neon Spectrum Swirl — original LunOS desktop wallpaper.",
+      "description": "Neon Spectrum Swirl \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Neon Spectrum Swirl \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -9497,8 +9405,8 @@
           "name": "Neon Spectrum Swirl",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Neon Spectrum Swirl — original LunOS desktop wallpaper.",
-          "shortDescription": "Neon Spectrum Swirl — original LunOS desktop wallpaper.",
+          "description": "Neon Spectrum Swirl \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Neon Spectrum Swirl \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -9550,8 +9458,8 @@
       "name": "Palm Sunset Lagoon",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Palm Sunset Lagoon — original LunOS desktop wallpaper.",
-      "shortDescription": "Palm Sunset Lagoon — original LunOS desktop wallpaper.",
+      "description": "Palm Sunset Lagoon \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Palm Sunset Lagoon \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -9601,8 +9509,8 @@
           "name": "Palm Sunset Lagoon",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Palm Sunset Lagoon — original LunOS desktop wallpaper.",
-          "shortDescription": "Palm Sunset Lagoon — original LunOS desktop wallpaper.",
+          "description": "Palm Sunset Lagoon \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Palm Sunset Lagoon \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -9654,8 +9562,8 @@
       "name": "Particle Leopard",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Particle Leopard — original LunOS desktop wallpaper.",
-      "shortDescription": "Particle Leopard — original LunOS desktop wallpaper.",
+      "description": "Particle Leopard \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Particle Leopard \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -9705,8 +9613,8 @@
           "name": "Particle Leopard",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Particle Leopard — original LunOS desktop wallpaper.",
-          "shortDescription": "Particle Leopard — original LunOS desktop wallpaper.",
+          "description": "Particle Leopard \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Particle Leopard \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -9758,8 +9666,8 @@
       "name": "Pastel Silk Swirl",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Pastel Silk Swirl — original LunOS desktop wallpaper.",
-      "shortDescription": "Pastel Silk Swirl — original LunOS desktop wallpaper.",
+      "description": "Pastel Silk Swirl \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Pastel Silk Swirl \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -9809,8 +9717,8 @@
           "name": "Pastel Silk Swirl",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Pastel Silk Swirl — original LunOS desktop wallpaper.",
-          "shortDescription": "Pastel Silk Swirl — original LunOS desktop wallpaper.",
+          "description": "Pastel Silk Swirl \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Pastel Silk Swirl \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -9862,8 +9770,8 @@
       "name": "Peach Silk Waves",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Peach Silk Waves — original LunOS desktop wallpaper.",
-      "shortDescription": "Peach Silk Waves — original LunOS desktop wallpaper.",
+      "description": "Peach Silk Waves \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Peach Silk Waves \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -9913,8 +9821,8 @@
           "name": "Peach Silk Waves",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Peach Silk Waves — original LunOS desktop wallpaper.",
-          "shortDescription": "Peach Silk Waves — original LunOS desktop wallpaper.",
+          "description": "Peach Silk Waves \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Peach Silk Waves \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -9966,8 +9874,8 @@
       "name": "Persian Tea Table",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Persian Tea Table — original LunOS desktop wallpaper.",
-      "shortDescription": "Persian Tea Table — original LunOS desktop wallpaper.",
+      "description": "Persian Tea Table \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Persian Tea Table \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -10017,8 +9925,8 @@
           "name": "Persian Tea Table",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Persian Tea Table — original LunOS desktop wallpaper.",
-          "shortDescription": "Persian Tea Table — original LunOS desktop wallpaper.",
+          "description": "Persian Tea Table \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Persian Tea Table \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -10070,8 +9978,8 @@
       "name": "Pillow Dash Kids",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Pillow Dash Kids — original LunOS desktop wallpaper.",
-      "shortDescription": "Pillow Dash Kids — original LunOS desktop wallpaper.",
+      "description": "Pillow Dash Kids \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Pillow Dash Kids \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -10121,8 +10029,8 @@
           "name": "Pillow Dash Kids",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Pillow Dash Kids — original LunOS desktop wallpaper.",
-          "shortDescription": "Pillow Dash Kids — original LunOS desktop wallpaper.",
+          "description": "Pillow Dash Kids \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Pillow Dash Kids \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -10174,8 +10082,8 @@
       "name": "Polka Dot Silk",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Polka Dot Silk — original LunOS desktop wallpaper.",
-      "shortDescription": "Polka Dot Silk — original LunOS desktop wallpaper.",
+      "description": "Polka Dot Silk \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Polka Dot Silk \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -10225,8 +10133,8 @@
           "name": "Polka Dot Silk",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Polka Dot Silk — original LunOS desktop wallpaper.",
-          "shortDescription": "Polka Dot Silk — original LunOS desktop wallpaper.",
+          "description": "Polka Dot Silk \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Polka Dot Silk \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -10278,8 +10186,8 @@
       "name": "Prism Ribbon Storm",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Prism Ribbon Storm — original LunOS desktop wallpaper.",
-      "shortDescription": "Prism Ribbon Storm — original LunOS desktop wallpaper.",
+      "description": "Prism Ribbon Storm \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Prism Ribbon Storm \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -10329,8 +10237,8 @@
           "name": "Prism Ribbon Storm",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Prism Ribbon Storm — original LunOS desktop wallpaper.",
-          "shortDescription": "Prism Ribbon Storm — original LunOS desktop wallpaper.",
+          "description": "Prism Ribbon Storm \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Prism Ribbon Storm \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -10382,8 +10290,8 @@
       "name": "Prism Silk Waves",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Prism Silk Waves — original LunOS desktop wallpaper.",
-      "shortDescription": "Prism Silk Waves — original LunOS desktop wallpaper.",
+      "description": "Prism Silk Waves \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Prism Silk Waves \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -10433,8 +10341,8 @@
           "name": "Prism Silk Waves",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Prism Silk Waves — original LunOS desktop wallpaper.",
-          "shortDescription": "Prism Silk Waves — original LunOS desktop wallpaper.",
+          "description": "Prism Silk Waves \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Prism Silk Waves \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -10476,74 +10384,6 @@
           "versionReleaseDate": "2026-12-02T21:00:00.000Z",
           "releaseDate": "2026-12-02T21:00:00.000Z",
           "uploadedAt": "2026-12-02T21:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "pro-hacker-aura",
-      "type": "theme",
-      "name": "Pro Hacker Aura",
-      "version": "1.0.0",
-      "appVersion": "1.0.0",
-      "category": "themes",
-      "publisher": {
-        "id": "LunOS-Official",
-        "name": "LunOS Official",
-        "ownerKey": "38c84a9c533ea246ace60ce2"
-      },
-      "license": {
-        "id": "MIT",
-        "name": "MIT License"
-      },
-      "sourceVisibility": "open-source",
-      "description": "Original neon hacker-glass theme for LunOS: floating dock, terminal launcher, animated windows and full-system dark glass.",
-      "shortDescription": "Neon hacker glass theme with floating dock and animated windows.",
-      "keywords": [
-        "theme",
-        "hacker",
-        "neon",
-        "dark",
-        "glass"
-      ],
-      "sha256": "af0a06ca28bad0a65a48c59913aff58d78c93ddd40cef0e7dcfa6fd151901cbf",
-      "sizeBytes": 169374,
-      "package": "packs/lunos-official/pro-hacker-aura/1.0.0.zip",
-      "url": "packs/lunos-official/pro-hacker-aura/1.0.0.zip",
-      "publishedAt": "2026-10-13T01:39:59.689Z",
-      "manifestVersion": 1,
-      "versions": [
-        {
-          "id": "pro-hacker-aura",
-          "type": "theme",
-          "name": "Pro Hacker Aura",
-          "version": "1.0.0",
-          "appVersion": "1.0.0",
-          "category": "themes",
-          "publisher": {
-            "id": "LunOS-Official",
-            "name": "LunOS Official",
-            "ownerKey": "38c84a9c533ea246ace60ce2"
-          },
-          "license": {
-            "id": "MIT",
-            "name": "MIT License"
-          },
-          "sourceVisibility": "open-source",
-          "description": "Original neon hacker-glass theme for LunOS: floating dock, terminal launcher, animated windows and full-system dark glass.",
-          "shortDescription": "Neon hacker glass theme with floating dock and animated windows.",
-          "keywords": [
-            "theme",
-            "hacker",
-            "neon",
-            "dark",
-            "glass"
-          ],
-          "sha256": "af0a06ca28bad0a65a48c59913aff58d78c93ddd40cef0e7dcfa6fd151901cbf",
-          "sizeBytes": 169374,
-          "package": "packs/lunos-official/pro-hacker-aura/1.0.0.zip",
-          "url": "packs/lunos-official/pro-hacker-aura/1.0.0.zip",
-          "publishedAt": "2026-10-13T01:39:59.689Z",
-          "manifestVersion": 1
         }
       ]
     },
@@ -10606,8 +10446,8 @@
       "name": "Puppy in a Teacup",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Puppy in a Teacup — original LunOS desktop wallpaper.",
-      "shortDescription": "Puppy in a Teacup — original LunOS desktop wallpaper.",
+      "description": "Puppy in a Teacup \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Puppy in a Teacup \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -10657,8 +10497,8 @@
           "name": "Puppy in a Teacup",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Puppy in a Teacup — original LunOS desktop wallpaper.",
-          "shortDescription": "Puppy in a Teacup — original LunOS desktop wallpaper.",
+          "description": "Puppy in a Teacup \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Puppy in a Teacup \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -10710,8 +10550,8 @@
       "name": "Purple Orb Waves",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Purple Orb Waves — original LunOS desktop wallpaper.",
-      "shortDescription": "Purple Orb Waves — original LunOS desktop wallpaper.",
+      "description": "Purple Orb Waves \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Purple Orb Waves \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -10761,8 +10601,8 @@
           "name": "Purple Orb Waves",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Purple Orb Waves — original LunOS desktop wallpaper.",
-          "shortDescription": "Purple Orb Waves — original LunOS desktop wallpaper.",
+          "description": "Purple Orb Waves \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Purple Orb Waves \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -10814,8 +10654,8 @@
       "name": "Rainbow Panda",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Rainbow Panda — original LunOS desktop wallpaper.",
-      "shortDescription": "Rainbow Panda — original LunOS desktop wallpaper.",
+      "description": "Rainbow Panda \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Rainbow Panda \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -10865,8 +10705,8 @@
           "name": "Rainbow Panda",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Rainbow Panda — original LunOS desktop wallpaper.",
-          "shortDescription": "Rainbow Panda — original LunOS desktop wallpaper.",
+          "description": "Rainbow Panda \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Rainbow Panda \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -10918,8 +10758,8 @@
       "name": "Rained Red Leaves",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Rained Red Leaves — original LunOS desktop wallpaper.",
-      "shortDescription": "Rained Red Leaves — original LunOS desktop wallpaper.",
+      "description": "Rained Red Leaves \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Rained Red Leaves \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -10969,8 +10809,8 @@
           "name": "Rained Red Leaves",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Rained Red Leaves — original LunOS desktop wallpaper.",
-          "shortDescription": "Rained Red Leaves — original LunOS desktop wallpaper.",
+          "description": "Rained Red Leaves \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Rained Red Leaves \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -11022,8 +10862,8 @@
       "name": "Rose Quartz Silk",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Rose Quartz Silk — original LunOS desktop wallpaper.",
-      "shortDescription": "Rose Quartz Silk — original LunOS desktop wallpaper.",
+      "description": "Rose Quartz Silk \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Rose Quartz Silk \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -11073,8 +10913,8 @@
           "name": "Rose Quartz Silk",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Rose Quartz Silk — original LunOS desktop wallpaper.",
-          "shortDescription": "Rose Quartz Silk — original LunOS desktop wallpaper.",
+          "description": "Rose Quartz Silk \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Rose Quartz Silk \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -11126,8 +10966,8 @@
       "name": "Sakura Farm Meadow",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Sakura Farm Meadow — original LunOS desktop wallpaper.",
-      "shortDescription": "Sakura Farm Meadow — original LunOS desktop wallpaper.",
+      "description": "Sakura Farm Meadow \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Sakura Farm Meadow \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -11177,8 +11017,8 @@
           "name": "Sakura Farm Meadow",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Sakura Farm Meadow — original LunOS desktop wallpaper.",
-          "shortDescription": "Sakura Farm Meadow — original LunOS desktop wallpaper.",
+          "description": "Sakura Farm Meadow \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Sakura Farm Meadow \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -11230,8 +11070,8 @@
       "name": "Sakura River Walk",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Sakura River Walk — original LunOS desktop wallpaper.",
-      "shortDescription": "Sakura River Walk — original LunOS desktop wallpaper.",
+      "description": "Sakura River Walk \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Sakura River Walk \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -11281,8 +11121,8 @@
           "name": "Sakura River Walk",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Sakura River Walk — original LunOS desktop wallpaper.",
-          "shortDescription": "Sakura River Walk — original LunOS desktop wallpaper.",
+          "description": "Sakura River Walk \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Sakura River Walk \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -11334,8 +11174,8 @@
       "name": "Savanna Lion",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Savanna Lion — original LunOS desktop wallpaper.",
-      "shortDescription": "Savanna Lion — original LunOS desktop wallpaper.",
+      "description": "Savanna Lion \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Savanna Lion \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -11385,8 +11225,8 @@
           "name": "Savanna Lion",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Savanna Lion — original LunOS desktop wallpaper.",
-          "shortDescription": "Savanna Lion — original LunOS desktop wallpaper.",
+          "description": "Savanna Lion \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Savanna Lion \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -11496,8 +11336,8 @@
       "name": "Shadow Circuit Leopard",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Shadow Circuit Leopard — original LunOS desktop wallpaper.",
-      "shortDescription": "Shadow Circuit Leopard — original LunOS desktop wallpaper.",
+      "description": "Shadow Circuit Leopard \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Shadow Circuit Leopard \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -11547,8 +11387,8 @@
           "name": "Shadow Circuit Leopard",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Shadow Circuit Leopard — original LunOS desktop wallpaper.",
-          "shortDescription": "Shadow Circuit Leopard — original LunOS desktop wallpaper.",
+          "description": "Shadow Circuit Leopard \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Shadow Circuit Leopard \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -11658,8 +11498,8 @@
       "name": "Snowed Red Panda",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Snowed Red Panda — original LunOS desktop wallpaper.",
-      "shortDescription": "Snowed Red Panda — original LunOS desktop wallpaper.",
+      "description": "Snowed Red Panda \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Snowed Red Panda \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -11709,8 +11549,8 @@
           "name": "Snowed Red Panda",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Snowed Red Panda — original LunOS desktop wallpaper.",
-          "shortDescription": "Snowed Red Panda — original LunOS desktop wallpaper.",
+          "description": "Snowed Red Panda \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Snowed Red Panda \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -11762,8 +11602,8 @@
       "name": "Star Pillow Girl",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Chibi girl hugging a star pillow on moonlit clouds — original LunOS desktop wallpaper.",
-      "shortDescription": "Chibi girl hugging a star pillow on moonlit clouds — original LunOS desktop wallpaper.",
+      "description": "Chibi girl hugging a star pillow on moonlit clouds \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Chibi girl hugging a star pillow on moonlit clouds \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -11813,8 +11653,8 @@
           "name": "Star Pillow Girl",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Chibi girl hugging a star pillow on moonlit clouds — original LunOS desktop wallpaper.",
-          "shortDescription": "Chibi girl hugging a star pillow on moonlit clouds — original LunOS desktop wallpaper.",
+          "description": "Chibi girl hugging a star pillow on moonlit clouds \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Chibi girl hugging a star pillow on moonlit clouds \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -11866,8 +11706,8 @@
       "name": "Storm Moon Lagoon",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Storm Moon Lagoon — original LunOS desktop wallpaper.",
-      "shortDescription": "Storm Moon Lagoon — original LunOS desktop wallpaper.",
+      "description": "Storm Moon Lagoon \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Storm Moon Lagoon \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -11917,8 +11757,8 @@
           "name": "Storm Moon Lagoon",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Storm Moon Lagoon — original LunOS desktop wallpaper.",
-          "shortDescription": "Storm Moon Lagoon — original LunOS desktop wallpaper.",
+          "description": "Storm Moon Lagoon \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Storm Moon Lagoon \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -11970,8 +11810,8 @@
       "name": "Storybook Pasture",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Storybook Pasture — original LunOS desktop wallpaper.",
-      "shortDescription": "Storybook Pasture — original LunOS desktop wallpaper.",
+      "description": "Storybook Pasture \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Storybook Pasture \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -12021,8 +11861,8 @@
           "name": "Storybook Pasture",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Storybook Pasture — original LunOS desktop wallpaper.",
-          "shortDescription": "Storybook Pasture — original LunOS desktop wallpaper.",
+          "description": "Storybook Pasture \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Storybook Pasture \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -12074,8 +11914,8 @@
       "name": "Sunset River Bridge",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Sunset River Bridge — original LunOS desktop wallpaper.",
-      "shortDescription": "Sunset River Bridge — original LunOS desktop wallpaper.",
+      "description": "Sunset River Bridge \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Sunset River Bridge \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -12125,8 +11965,8 @@
           "name": "Sunset River Bridge",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Sunset River Bridge — original LunOS desktop wallpaper.",
-          "shortDescription": "Sunset River Bridge — original LunOS desktop wallpaper.",
+          "description": "Sunset River Bridge \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Sunset River Bridge \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -12178,8 +12018,8 @@
       "name": "Tabby Trio in Bloom",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Tabby Trio in Bloom — original LunOS desktop wallpaper.",
-      "shortDescription": "Tabby Trio in Bloom — original LunOS desktop wallpaper.",
+      "description": "Tabby Trio in Bloom \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Tabby Trio in Bloom \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -12229,8 +12069,8 @@
           "name": "Tabby Trio in Bloom",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Tabby Trio in Bloom — original LunOS desktop wallpaper.",
-          "shortDescription": "Tabby Trio in Bloom — original LunOS desktop wallpaper.",
+          "description": "Tabby Trio in Bloom \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Tabby Trio in Bloom \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -12282,8 +12122,8 @@
       "name": "Teal Smoke Waves",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Teal Smoke Waves — original LunOS desktop wallpaper.",
-      "shortDescription": "Teal Smoke Waves — original LunOS desktop wallpaper.",
+      "description": "Teal Smoke Waves \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Teal Smoke Waves \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -12333,8 +12173,8 @@
           "name": "Teal Smoke Waves",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Teal Smoke Waves — original LunOS desktop wallpaper.",
-          "shortDescription": "Teal Smoke Waves — original LunOS desktop wallpaper.",
+          "description": "Teal Smoke Waves \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Teal Smoke Waves \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -12386,8 +12226,8 @@
       "name": "Three Hoodie Cats",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Three Hoodie Cats — original LunOS desktop wallpaper.",
-      "shortDescription": "Three Hoodie Cats — original LunOS desktop wallpaper.",
+      "description": "Three Hoodie Cats \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Three Hoodie Cats \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -12437,8 +12277,8 @@
           "name": "Three Hoodie Cats",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Three Hoodie Cats — original LunOS desktop wallpaper.",
-          "shortDescription": "Three Hoodie Cats — original LunOS desktop wallpaper.",
+          "description": "Three Hoodie Cats \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Three Hoodie Cats \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -12490,8 +12330,8 @@
       "name": "Three Pups at Window",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Three Pups at Window — original LunOS desktop wallpaper.",
-      "shortDescription": "Three Pups at Window — original LunOS desktop wallpaper.",
+      "description": "Three Pups at Window \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Three Pups at Window \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -12541,8 +12381,8 @@
           "name": "Three Pups at Window",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Three Pups at Window — original LunOS desktop wallpaper.",
-          "shortDescription": "Three Pups at Window — original LunOS desktop wallpaper.",
+          "description": "Three Pups at Window \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Three Pups at Window \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -12652,8 +12492,8 @@
       "name": "Topographic Sea",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Topographic Sea — original LunOS desktop wallpaper.",
-      "shortDescription": "Topographic Sea — original LunOS desktop wallpaper.",
+      "description": "Topographic Sea \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Topographic Sea \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -12703,8 +12543,8 @@
           "name": "Topographic Sea",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Topographic Sea — original LunOS desktop wallpaper.",
-          "shortDescription": "Topographic Sea — original LunOS desktop wallpaper.",
+          "description": "Topographic Sea \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Topographic Sea \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -12756,8 +12596,8 @@
       "name": "Tropical Palm Sunset",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Tropical Palm Sunset — original LunOS desktop wallpaper.",
-      "shortDescription": "Tropical Palm Sunset — original LunOS desktop wallpaper.",
+      "description": "Tropical Palm Sunset \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Tropical Palm Sunset \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -12807,8 +12647,8 @@
           "name": "Tropical Palm Sunset",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Tropical Palm Sunset — original LunOS desktop wallpaper.",
-          "shortDescription": "Tropical Palm Sunset — original LunOS desktop wallpaper.",
+          "description": "Tropical Palm Sunset \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Tropical Palm Sunset \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -12860,8 +12700,8 @@
       "name": "Turquoise Cove Cliffs",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Turquoise Cove Cliffs — original LunOS desktop wallpaper.",
-      "shortDescription": "Turquoise Cove Cliffs — original LunOS desktop wallpaper.",
+      "description": "Turquoise Cove Cliffs \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Turquoise Cove Cliffs \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -12911,8 +12751,8 @@
           "name": "Turquoise Cove Cliffs",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Turquoise Cove Cliffs — original LunOS desktop wallpaper.",
-          "shortDescription": "Turquoise Cove Cliffs — original LunOS desktop wallpaper.",
+          "description": "Turquoise Cove Cliffs \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Turquoise Cove Cliffs \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -12964,8 +12804,8 @@
       "name": "Turquoise Palm Water",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Turquoise Palm Water — original LunOS desktop wallpaper.",
-      "shortDescription": "Turquoise Palm Water — original LunOS desktop wallpaper.",
+      "description": "Turquoise Palm Water \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Turquoise Palm Water \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -13015,8 +12855,8 @@
           "name": "Turquoise Palm Water",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Turquoise Palm Water — original LunOS desktop wallpaper.",
-          "shortDescription": "Turquoise Palm Water — original LunOS desktop wallpaper.",
+          "description": "Turquoise Palm Water \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Turquoise Palm Water \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -13068,8 +12908,8 @@
       "name": "Twilight Ember Silk",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Twilight Ember Silk — original LunOS desktop wallpaper.",
-      "shortDescription": "Twilight Ember Silk — original LunOS desktop wallpaper.",
+      "description": "Twilight Ember Silk \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Twilight Ember Silk \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -13119,8 +12959,8 @@
           "name": "Twilight Ember Silk",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Twilight Ember Silk — original LunOS desktop wallpaper.",
-          "shortDescription": "Twilight Ember Silk — original LunOS desktop wallpaper.",
+          "description": "Twilight Ember Silk \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Twilight Ember Silk \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -13172,8 +13012,8 @@
       "name": "Twin Palms Sunset Beach",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Twin Palms Sunset Beach — original LunOS desktop wallpaper.",
-      "shortDescription": "Twin Palms Sunset Beach — original LunOS desktop wallpaper.",
+      "description": "Twin Palms Sunset Beach \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Twin Palms Sunset Beach \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -13223,8 +13063,8 @@
           "name": "Twin Palms Sunset Beach",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Twin Palms Sunset Beach — original LunOS desktop wallpaper.",
-          "shortDescription": "Twin Palms Sunset Beach — original LunOS desktop wallpaper.",
+          "description": "Twin Palms Sunset Beach \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Twin Palms Sunset Beach \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -13276,8 +13116,8 @@
       "name": "Verdigris Silk",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Verdigris Silk — original LunOS desktop wallpaper.",
-      "shortDescription": "Verdigris Silk — original LunOS desktop wallpaper.",
+      "description": "Verdigris Silk \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Verdigris Silk \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -13327,8 +13167,8 @@
           "name": "Verdigris Silk",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Verdigris Silk — original LunOS desktop wallpaper.",
-          "shortDescription": "Verdigris Silk — original LunOS desktop wallpaper.",
+          "description": "Verdigris Silk \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Verdigris Silk \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -13380,8 +13220,8 @@
       "name": "Violet Dusk Mountains",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Violet Dusk Mountains — original LunOS desktop wallpaper.",
-      "shortDescription": "Violet Dusk Mountains — original LunOS desktop wallpaper.",
+      "description": "Violet Dusk Mountains \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Violet Dusk Mountains \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -13431,8 +13271,8 @@
           "name": "Violet Dusk Mountains",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Violet Dusk Mountains — original LunOS desktop wallpaper.",
-          "shortDescription": "Violet Dusk Mountains — original LunOS desktop wallpaper.",
+          "description": "Violet Dusk Mountains \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Violet Dusk Mountains \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -13484,8 +13324,8 @@
       "name": "Violet Paper Waves",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Violet Paper Waves — original LunOS desktop wallpaper.",
-      "shortDescription": "Violet Paper Waves — original LunOS desktop wallpaper.",
+      "description": "Violet Paper Waves \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Violet Paper Waves \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -13535,8 +13375,8 @@
           "name": "Violet Paper Waves",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Violet Paper Waves — original LunOS desktop wallpaper.",
-          "shortDescription": "Violet Paper Waves — original LunOS desktop wallpaper.",
+          "description": "Violet Paper Waves \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Violet Paper Waves \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -13588,8 +13428,8 @@
       "name": "Voxel River Valley",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "Voxel River Valley — original LunOS desktop wallpaper.",
-      "shortDescription": "Voxel River Valley — original LunOS desktop wallpaper.",
+      "description": "Voxel River Valley \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "Voxel River Valley \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -13639,8 +13479,8 @@
           "name": "Voxel River Valley",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "Voxel River Valley — original LunOS desktop wallpaper.",
-          "shortDescription": "Voxel River Valley — original LunOS desktop wallpaper.",
+          "description": "Voxel River Valley \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "Voxel River Valley \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
@@ -13692,8 +13532,8 @@
       "name": "White Temple Reflection",
       "type": "wallpaper",
       "appVersion": "1.0.0",
-      "description": "White Temple Reflection — original LunOS desktop wallpaper.",
-      "shortDescription": "White Temple Reflection — original LunOS desktop wallpaper.",
+      "description": "White Temple Reflection \u2014 original LunOS desktop wallpaper.",
+      "shortDescription": "White Temple Reflection \u2014 original LunOS desktop wallpaper.",
       "keywords": [
         "wallpaper"
       ],
@@ -13743,8 +13583,8 @@
           "name": "White Temple Reflection",
           "type": "wallpaper",
           "appVersion": "1.0.0",
-          "description": "White Temple Reflection — original LunOS desktop wallpaper.",
-          "shortDescription": "White Temple Reflection — original LunOS desktop wallpaper.",
+          "description": "White Temple Reflection \u2014 original LunOS desktop wallpaper.",
+          "shortDescription": "White Temple Reflection \u2014 original LunOS desktop wallpaper.",
           "keywords": [
             "wallpaper"
           ],
