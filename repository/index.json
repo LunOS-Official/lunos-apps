@@ -10492,6 +10492,316 @@
       ]
     },
     {
+      "name": "Pro Hacker Aura",
+      "type": "theme",
+      "version": "1.0.0",
+      "mode": "dark",
+      "skin": "hacker-aura",
+      "wallpaper": "wallpapers/hacker.jpg",
+      "colors": {
+        "accent": "#00ff9c",
+        "accentFg": "#02150c",
+        "windowBg": "#071009",
+        "windowFg": "#d9ffe9",
+        "menuBg": "#04120c",
+        "menuFg": "#d9ffe9",
+        "taskbarBg": "#020806",
+        "taskbarFg": "#d9ffe9",
+        "tooltipBg": "#0a1a12"
+      },
+      "modes": {
+        "dark": {
+          "colors": {
+            "accent": "#00ff9c",
+            "windowBg": "#071009",
+            "windowFg": "#d9ffe9",
+            "menuBg": "#04120c",
+            "menuFg": "#d9ffe9",
+            "taskbarBg": "#020806",
+            "taskbarFg": "#d9ffe9",
+            "tooltipBg": "#0a1a12"
+          }
+        },
+        "light": {
+          "colors": {
+            "accent": "#009e60",
+            "windowBg": "#f2fbf6",
+            "windowFg": "#0a2417",
+            "menuBg": "#e9f7ef",
+            "menuFg": "#0a2417",
+            "taskbarBg": "#d8efe3",
+            "taskbarFg": "#0a2417",
+            "tooltipBg": "#e2f4ea"
+          }
+        }
+      },
+      "id": "pro-hacker-aura",
+      "appVersion": "1.0.0",
+      "publisher": {
+        "id": "lunos-official",
+        "name": "LunOS Official",
+        "ownerKey": "38c84a9c533ea246ace60ce2"
+      },
+      "license": {
+        "id": "MIT",
+        "name": "MIT License"
+      },
+      "sourceVisibility": "open-source",
+      "category": "themes",
+      "description": "Pro Hacker Aura turns LunOS into a terminal workstation. The dark mode is built around a phosphor-green accent (#00FF9C) on near-black glass: translucent windows, a flashing-cursor launcher, a glowing dock and monospaced taskbar and menu type. A matching light mode is included, using a deeper green (#009E60) on soft mint panels so the theme stays readable in bright rooms.\n\nThe theme skins the parts of the shell you actually live in: taskbar and tray, the LunOS menu, window frames and title bars, the quick-tools panel, tooltips and the lock and login screens. The bundled wallpaper is a green glass-ribbon composition that matches the accent exactly, so the desktop reads as one piece rather than a wallpaper with a theme on top.\n\nIt is a pure surface pack. No scripts are included and nothing about your data, apps or settings is changed beyond the visual surface. Dark and light modes are both defined in the pack, so you can switch between them from Personalization at any time and the whole desktop follows.",
+      "shortDescription": "A neon-green hacker theme for LunOS with a terminal launcher, glass windows and a glowing dock. Ships dark and light modes.",
+      "settings": {
+        "taskbarPosition": "bottom",
+        "taskbarWidth": 97,
+        "taskbarHeight": 44,
+        "taskbarMargin": 6,
+        "taskbarPadding": 6,
+        "taskbarRadius": 20,
+        "taskbarTransparency": 22,
+        "taskbarBorder": true,
+        "taskbarClock": true,
+        "taskbarTray": true,
+        "taskbarFont": "mono",
+        "taskbarFontSize": 11,
+        "taskbarItemDisplay": "icons",
+        "taskbarCompact": false,
+        "menuWidth": 360,
+        "menuHeight": 420,
+        "menuRadius": 18,
+        "menuTransparency": 38,
+        "menuFont": "mono",
+        "menuFontSize": 12,
+        "menuItemDisplay": "icons",
+        "windowTransparency": 92,
+        "transparencyTitle": 92,
+        "transparencyBody": 92,
+        "transparencyMenu": 92,
+        "windowShadow": true,
+        "windowAnimation": true,
+        "animationSpeed": "normal",
+        "borderTheme": "Glass",
+        "titleBarStyle": "dark",
+        "backgroundType": "image",
+        "wallpaperMode": "stretch",
+        "taskbarForegroundColor": "#d9ffe9",
+        "taskbarBackgroundColor": "#040a07"
+      },
+      "iconUrl": "store/icon.png",
+      "featureGraphic": "store/feature.jpg",
+      "screenshots": [
+        "store/screenshots/01-launcher.jpg",
+        "store/screenshots/02-light-mode.jpg",
+        "store/screenshots/03-gallery.jpg",
+        "store/screenshots/04-terminal.jpg"
+      ],
+      "features": [
+        "Dark mode: phosphor green #00FF9C on near-black glass surfaces",
+        "Light mode: deep green #009E60 on mint panels, switched from Personalization",
+        "Terminal-style launcher with a monospaced search field",
+        "Glowing dock with enlarged tray buttons and matching quick-tools panel",
+        "Glass window frames, title bars and menu with themed tooltips",
+        "Bundled matching wallpaper included in the pack",
+        "No scripts, no network access, no data collection",
+        "Applies only when you choose it; installing does not change your theme automatically"
+      ],
+      "permissions": [],
+      "networkRequirements": {
+        "mode": "offline",
+        "firstRun": "none"
+      },
+      "languages": [
+        "en"
+      ],
+      "minLunOSVersion": "1.0.0",
+      "releaseDate": "2026-12-06",
+      "keywords": [
+        "dark",
+        "light",
+        "neon",
+        "green",
+        "hacker",
+        "terminal",
+        "glass",
+        "monospace",
+        "wallpaper",
+        "minimal"
+      ],
+      "iconFile": "icon.png",
+      "dependencies": [],
+      "targets": [],
+      "sizeBytes": 681810,
+      "sha256": "9b6784001d393643b9952ee14407eadbe4dc3a1da187891986354f5dc000ff3a",
+      "storage": "hf",
+      "package": "https://huggingface.co/buckets/lunos-official/lun-store/resolve/themes/lunos-official/pro-hacker-aura/1.0.0/9b6784001d393643b9952ee14407eadbe4dc3a1da187891986354f5dc000ff3a.zip",
+      "url": "https://huggingface.co/buckets/lunos-official/lun-store/resolve/themes/lunos-official/pro-hacker-aura/1.0.0/9b6784001d393643b9952ee14407eadbe4dc3a1da187891986354f5dc000ff3a.zip",
+      "downloadUrl": "https://huggingface.co/buckets/lunos-official/lun-store/resolve/themes/lunos-official/pro-hacker-aura/1.0.0/9b6784001d393643b9952ee14407eadbe4dc3a1da187891986354f5dc000ff3a.zip",
+      "hfPath": "themes/lunos-official/pro-hacker-aura/1.0.0/9b6784001d393643b9952ee14407eadbe4dc3a1da187891986354f5dc000ff3a.zip",
+      "hfBucket": "lunos-official/lun-store",
+      "hfBaseUrl": "https://huggingface.co/buckets/lunos-official/lun-store/resolve/",
+      "hfAssets": [],
+      "manifestVersion": "theme",
+      "firstPublishedAt": "2026-12-11T23:45:35.585Z",
+      "publishedAt": "2026-12-11T23:45:35.585Z",
+      "versionReleaseDate": "2026-12-06",
+      "uploadedAt": "2026-12-11T23:45:35.585Z",
+      "versions": [
+        {
+          "name": "Pro Hacker Aura",
+          "type": "theme",
+          "version": "1.0.0",
+          "mode": "dark",
+          "skin": "hacker-aura",
+          "wallpaper": "wallpapers/hacker.jpg",
+          "colors": {
+            "accent": "#00ff9c",
+            "accentFg": "#02150c",
+            "windowBg": "#071009",
+            "windowFg": "#d9ffe9",
+            "menuBg": "#04120c",
+            "menuFg": "#d9ffe9",
+            "taskbarBg": "#020806",
+            "taskbarFg": "#d9ffe9",
+            "tooltipBg": "#0a1a12"
+          },
+          "modes": {
+            "dark": {
+              "colors": {
+                "accent": "#00ff9c",
+                "windowBg": "#071009",
+                "windowFg": "#d9ffe9",
+                "menuBg": "#04120c",
+                "menuFg": "#d9ffe9",
+                "taskbarBg": "#020806",
+                "taskbarFg": "#d9ffe9",
+                "tooltipBg": "#0a1a12"
+              }
+            },
+            "light": {
+              "colors": {
+                "accent": "#009e60",
+                "windowBg": "#f2fbf6",
+                "windowFg": "#0a2417",
+                "menuBg": "#e9f7ef",
+                "menuFg": "#0a2417",
+                "taskbarBg": "#d8efe3",
+                "taskbarFg": "#0a2417",
+                "tooltipBg": "#e2f4ea"
+              }
+            }
+          },
+          "id": "pro-hacker-aura",
+          "appVersion": "1.0.0",
+          "publisher": {
+            "id": "lunos-official",
+            "name": "LunOS Official",
+            "ownerKey": "38c84a9c533ea246ace60ce2"
+          },
+          "license": {
+            "id": "MIT",
+            "name": "MIT License"
+          },
+          "sourceVisibility": "open-source",
+          "category": "themes",
+          "description": "Pro Hacker Aura turns LunOS into a terminal workstation. The dark mode is built around a phosphor-green accent (#00FF9C) on near-black glass: translucent windows, a flashing-cursor launcher, a glowing dock and monospaced taskbar and menu type. A matching light mode is included, using a deeper green (#009E60) on soft mint panels so the theme stays readable in bright rooms.\n\nThe theme skins the parts of the shell you actually live in: taskbar and tray, the LunOS menu, window frames and title bars, the quick-tools panel, tooltips and the lock and login screens. The bundled wallpaper is a green glass-ribbon composition that matches the accent exactly, so the desktop reads as one piece rather than a wallpaper with a theme on top.\n\nIt is a pure surface pack. No scripts are included and nothing about your data, apps or settings is changed beyond the visual surface. Dark and light modes are both defined in the pack, so you can switch between them from Personalization at any time and the whole desktop follows.",
+          "shortDescription": "A neon-green hacker theme for LunOS with a terminal launcher, glass windows and a glowing dock. Ships dark and light modes.",
+          "settings": {
+            "taskbarPosition": "bottom",
+            "taskbarWidth": 97,
+            "taskbarHeight": 44,
+            "taskbarMargin": 6,
+            "taskbarPadding": 6,
+            "taskbarRadius": 20,
+            "taskbarTransparency": 22,
+            "taskbarBorder": true,
+            "taskbarClock": true,
+            "taskbarTray": true,
+            "taskbarFont": "mono",
+            "taskbarFontSize": 11,
+            "taskbarItemDisplay": "icons",
+            "taskbarCompact": false,
+            "menuWidth": 360,
+            "menuHeight": 420,
+            "menuRadius": 18,
+            "menuTransparency": 38,
+            "menuFont": "mono",
+            "menuFontSize": 12,
+            "menuItemDisplay": "icons",
+            "windowTransparency": 92,
+            "transparencyTitle": 92,
+            "transparencyBody": 92,
+            "transparencyMenu": 92,
+            "windowShadow": true,
+            "windowAnimation": true,
+            "animationSpeed": "normal",
+            "borderTheme": "Glass",
+            "titleBarStyle": "dark",
+            "backgroundType": "image",
+            "wallpaperMode": "stretch",
+            "taskbarForegroundColor": "#d9ffe9",
+            "taskbarBackgroundColor": "#040a07"
+          },
+          "iconUrl": "store/icon.png",
+          "featureGraphic": "store/feature.jpg",
+          "screenshots": [
+            "store/screenshots/01-launcher.jpg",
+            "store/screenshots/02-light-mode.jpg",
+            "store/screenshots/03-gallery.jpg",
+            "store/screenshots/04-terminal.jpg"
+          ],
+          "features": [
+            "Dark mode: phosphor green #00FF9C on near-black glass surfaces",
+            "Light mode: deep green #009E60 on mint panels, switched from Personalization",
+            "Terminal-style launcher with a monospaced search field",
+            "Glowing dock with enlarged tray buttons and matching quick-tools panel",
+            "Glass window frames, title bars and menu with themed tooltips",
+            "Bundled matching wallpaper included in the pack",
+            "No scripts, no network access, no data collection",
+            "Applies only when you choose it; installing does not change your theme automatically"
+          ],
+          "permissions": [],
+          "networkRequirements": {
+            "mode": "offline",
+            "firstRun": "none"
+          },
+          "languages": [
+            "en"
+          ],
+          "minLunOSVersion": "1.0.0",
+          "releaseDate": "2026-12-06",
+          "keywords": [
+            "dark",
+            "light",
+            "neon",
+            "green",
+            "hacker",
+            "terminal",
+            "glass",
+            "monospace",
+            "wallpaper",
+            "minimal"
+          ],
+          "iconFile": "icon.png",
+          "dependencies": [],
+          "targets": [],
+          "sizeBytes": 681810,
+          "sha256": "9b6784001d393643b9952ee14407eadbe4dc3a1da187891986354f5dc000ff3a",
+          "storage": "hf",
+          "package": "https://huggingface.co/buckets/lunos-official/lun-store/resolve/themes/lunos-official/pro-hacker-aura/1.0.0/9b6784001d393643b9952ee14407eadbe4dc3a1da187891986354f5dc000ff3a.zip",
+          "url": "https://huggingface.co/buckets/lunos-official/lun-store/resolve/themes/lunos-official/pro-hacker-aura/1.0.0/9b6784001d393643b9952ee14407eadbe4dc3a1da187891986354f5dc000ff3a.zip",
+          "downloadUrl": "https://huggingface.co/buckets/lunos-official/lun-store/resolve/themes/lunos-official/pro-hacker-aura/1.0.0/9b6784001d393643b9952ee14407eadbe4dc3a1da187891986354f5dc000ff3a.zip",
+          "hfPath": "themes/lunos-official/pro-hacker-aura/1.0.0/9b6784001d393643b9952ee14407eadbe4dc3a1da187891986354f5dc000ff3a.zip",
+          "hfBucket": "lunos-official/lun-store",
+          "hfBaseUrl": "https://huggingface.co/buckets/lunos-official/lun-store/resolve/",
+          "hfAssets": [],
+          "manifestVersion": "theme",
+          "firstPublishedAt": "2026-12-11T23:45:35.585Z",
+          "publishedAt": "2026-12-11T23:45:35.585Z",
+          "versionReleaseDate": "2026-12-06",
+          "uploadedAt": "2026-12-11T23:45:35.585Z"
+        }
+      ]
+    },
+    {
       "id": "pulse-monitor",
       "name": "Pulse Monitor",
       "version": "1.0.0",
