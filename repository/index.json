@@ -9556,6 +9556,220 @@
       ]
     },
     {
+      "format": "LNPK",
+      "version": "1.3.8",
+      "id": "org.lunos.api-showcase",
+      "name": "LunOS API Showcase",
+      "appVersion": "1.3.8",
+      "category": "development",
+      "compression": "store",
+      "blockMode": "entry",
+      "entry": "index.html",
+      "description": "Interactive reference for the LunOS Developer API SDK: every API group, practical examples, sandbox-safe checks and permission notes.",
+      "shortDescription": "Interactive reference for the LunOS Developer API SDK: every API group, practical examples, sandbox-safe checks and permission notes.",
+      "publisher": {
+        "id": "lunos-official",
+        "name": "LunOS Official",
+        "ownerKey": "38c84a9c533ea246ace60ce2"
+      },
+      "license": {
+        "id": "MIT",
+        "name": "MIT License",
+        "url": "https://opensource.org/license/mit/"
+      },
+      "sourceVisibility": "open-source",
+      "homepage": null,
+      "repository": null,
+      "supportUrl": null,
+      "privacyPolicy": null,
+      "keywords": [
+        "developer",
+        "api",
+        "sdk",
+        "sandbox",
+        "examples"
+      ],
+      "languages": [
+        "CSS",
+        "HTML",
+        "JavaScript"
+      ],
+      "languageDetection": {
+        "method": "known-file-extension-map",
+        "unrecognizedExtensions": [],
+        "manualLanguages": []
+      },
+      "targets": [
+        "mobile",
+        "tablet",
+        "desktop"
+      ],
+      "permissions": [
+        "filesystem",
+        "storage",
+        "network"
+      ],
+      "dependencies": [],
+      "runtimeDependencies": [],
+      "features": [],
+      "networkRequirements": {
+        "mode": "offline",
+        "firstRun": "none",
+        "reason": ""
+      },
+      "resources": {
+        "estimatedRamMB": null,
+        "estimateMethod": "not-measured",
+        "confidence": "unknown",
+        "capturedAt": null
+      },
+      "sandbox": "worker-assisted-ui",
+      "minApiLevel": 195,
+      "orientation": "auto",
+      "theme": "system",
+      "updateChannel": "stable",
+      "files": [
+        {
+          "path": "index.html",
+          "type": "html"
+        },
+        {
+          "path": "style.css",
+          "type": "css"
+        },
+        {
+          "path": "app.js",
+          "type": "js"
+        }
+      ],
+      "screenshots": [],
+      "iconUrl": null,
+      "featureGraphic": null,
+      "type": "gui",
+      "iconFile": null,
+      "sizeBytes": 18055,
+      "sha256": "33c10ccd055dad1157a0b7fd3e26c6d5b1589af883bee4e9454ff81d04a29f2d",
+      "storage": "github",
+      "package": "packages/lunos-official/org.lunos.api-showcase/1.3.8.ln",
+      "url": "packages/lunos-official/org.lunos.api-showcase/1.3.8.ln",
+      "hfAssets": [],
+      "manifestFormat": "LNPK",
+      "manifestVersion": "",
+      "firstPublishedAt": "2026-12-13T18:48:48.986Z",
+      "publishedAt": "2026-12-13T18:48:48.986Z",
+      "versionReleaseDate": "2026-12-13T18:48:48.986Z",
+      "releaseDate": "2026-12-13T18:48:48.986Z",
+      "uploadedAt": "2026-12-13T18:48:48.986Z",
+      "versions": [
+        {
+          "format": "LNPK",
+          "version": "1.3.8",
+          "id": "org.lunos.api-showcase",
+          "name": "LunOS API Showcase",
+          "appVersion": "1.3.8",
+          "category": "development",
+          "compression": "store",
+          "blockMode": "entry",
+          "entry": "index.html",
+          "description": "Interactive reference for the LunOS Developer API SDK: every API group, practical examples, sandbox-safe checks and permission notes.",
+          "shortDescription": "Interactive reference for the LunOS Developer API SDK: every API group, practical examples, sandbox-safe checks and permission notes.",
+          "publisher": {
+            "id": "lunos-official",
+            "name": "LunOS Official",
+            "ownerKey": "38c84a9c533ea246ace60ce2"
+          },
+          "license": {
+            "id": "MIT",
+            "name": "MIT License",
+            "url": "https://opensource.org/license/mit/"
+          },
+          "sourceVisibility": "open-source",
+          "homepage": null,
+          "repository": null,
+          "supportUrl": null,
+          "privacyPolicy": null,
+          "keywords": [
+            "developer",
+            "api",
+            "sdk",
+            "sandbox",
+            "examples"
+          ],
+          "languages": [
+            "CSS",
+            "HTML",
+            "JavaScript"
+          ],
+          "languageDetection": {
+            "method": "known-file-extension-map",
+            "unrecognizedExtensions": [],
+            "manualLanguages": []
+          },
+          "targets": [
+            "mobile",
+            "tablet",
+            "desktop"
+          ],
+          "permissions": [
+            "filesystem",
+            "storage",
+            "network"
+          ],
+          "dependencies": [],
+          "runtimeDependencies": [],
+          "features": [],
+          "networkRequirements": {
+            "mode": "offline",
+            "firstRun": "none",
+            "reason": ""
+          },
+          "resources": {
+            "estimatedRamMB": null,
+            "estimateMethod": "not-measured",
+            "confidence": "unknown",
+            "capturedAt": null
+          },
+          "sandbox": "worker-assisted-ui",
+          "minApiLevel": 195,
+          "orientation": "auto",
+          "theme": "system",
+          "updateChannel": "stable",
+          "files": [
+            {
+              "path": "index.html",
+              "type": "html"
+            },
+            {
+              "path": "style.css",
+              "type": "css"
+            },
+            {
+              "path": "app.js",
+              "type": "js"
+            }
+          ],
+          "screenshots": [],
+          "iconUrl": null,
+          "featureGraphic": null,
+          "type": "gui",
+          "iconFile": null,
+          "sizeBytes": 18055,
+          "sha256": "33c10ccd055dad1157a0b7fd3e26c6d5b1589af883bee4e9454ff81d04a29f2d",
+          "storage": "github",
+          "package": "packages/lunos-official/org.lunos.api-showcase/1.3.8.ln",
+          "url": "packages/lunos-official/org.lunos.api-showcase/1.3.8.ln",
+          "hfAssets": [],
+          "manifestFormat": "LNPK",
+          "manifestVersion": "",
+          "firstPublishedAt": "2026-12-13T18:48:48.986Z",
+          "publishedAt": "2026-12-13T18:48:48.986Z",
+          "versionReleaseDate": "2026-12-13T18:48:48.986Z",
+          "releaseDate": "2026-12-13T18:48:48.986Z",
+          "uploadedAt": "2026-12-13T18:48:48.986Z"
+        }
+      ]
+    },
+    {
       "format": "LUNOS-RESOURCE",
       "version": "1.0.0",
       "id": "palm-sunset-lagoon",
