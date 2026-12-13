@@ -9465,8 +9465,7 @@
       "shortDescription": "Interactive reference for the LunOS Developer API SDK: every API group, practical examples, sandbox-safe checks and permission notes.",
       "publisher": {
         "id": "lunos-official",
-        "name": "LunOS Official",
-        "ownerKey": "38c84a9c533ea246ace60ce2"
+        "name": "LunOS Official"
       },
       "license": {
         "id": "MIT",
@@ -9474,10 +9473,6 @@
         "url": "https://opensource.org/license/mit/"
       },
       "sourceVisibility": "open-source",
-      "homepage": null,
-      "repository": null,
-      "supportUrl": null,
-      "privacyPolicy": null,
       "keywords": [
         "developer",
         "api",
@@ -9505,9 +9500,6 @@
         "storage",
         "network"
       ],
-      "dependencies": [],
-      "runtimeDependencies": [],
-      "features": [],
       "networkRequirements": {
         "mode": "offline",
         "firstRun": "none",
@@ -9538,19 +9530,14 @@
           "type": "js"
         }
       ],
-      "screenshots": [],
-      "iconUrl": null,
-      "featureGraphic": null,
       "type": "gui",
-      "iconFile": null,
       "sizeBytes": 18055,
       "sha256": "33c10ccd055dad1157a0b7fd3e26c6d5b1589af883bee4e9454ff81d04a29f2d",
       "storage": "github",
       "package": "packages/lunos-official/org.lunos.api-showcase/1.3.8.ln",
       "url": "packages/lunos-official/org.lunos.api-showcase/1.3.8.ln",
-      "hfAssets": [],
       "manifestFormat": "LNPK",
-      "manifestVersion": "",
+      "manifestVersion": 1,
       "firstPublishedAt": "2026-12-13T20:24:47.564Z",
       "publishedAt": "2026-12-13T20:24:47.564Z",
       "versionReleaseDate": "2026-12-13T20:24:47.564Z",
@@ -9571,8 +9558,7 @@
           "shortDescription": "Interactive reference for the LunOS Developer API SDK: every API group, practical examples, sandbox-safe checks and permission notes.",
           "publisher": {
             "id": "lunos-official",
-            "name": "LunOS Official",
-            "ownerKey": "38c84a9c533ea246ace60ce2"
+            "name": "LunOS Official"
           },
           "license": {
             "id": "MIT",
@@ -9580,10 +9566,6 @@
             "url": "https://opensource.org/license/mit/"
           },
           "sourceVisibility": "open-source",
-          "homepage": null,
-          "repository": null,
-          "supportUrl": null,
-          "privacyPolicy": null,
           "keywords": [
             "developer",
             "api",
@@ -9611,9 +9593,6 @@
             "storage",
             "network"
           ],
-          "dependencies": [],
-          "runtimeDependencies": [],
-          "features": [],
           "networkRequirements": {
             "mode": "offline",
             "firstRun": "none",
@@ -9644,19 +9623,14 @@
               "type": "js"
             }
           ],
-          "screenshots": [],
-          "iconUrl": null,
-          "featureGraphic": null,
           "type": "gui",
-          "iconFile": null,
           "sizeBytes": 18055,
           "sha256": "33c10ccd055dad1157a0b7fd3e26c6d5b1589af883bee4e9454ff81d04a29f2d",
           "storage": "github",
           "package": "packages/lunos-official/org.lunos.api-showcase/1.3.8.ln",
           "url": "packages/lunos-official/org.lunos.api-showcase/1.3.8.ln",
-          "hfAssets": [],
           "manifestFormat": "LNPK",
-          "manifestVersion": "",
+          "manifestVersion": 1,
           "firstPublishedAt": "2026-12-13T20:24:47.564Z",
           "publishedAt": "2026-12-13T20:24:47.564Z",
           "versionReleaseDate": "2026-12-13T20:24:47.564Z",
