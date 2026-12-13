@@ -387,6 +387,16 @@ async function upload(req,env){
  if(submitted!==null&&typeof submitted!=="string")return J({error:"Invalid SHA-256"},400,env,req);
  let m;try{m=JSON.parse(raw)}catch{return J({error:"Invalid manifest JSON"},400,env,req)}
  if(!m||typeof m!=="object"||Array.isArray(m))return J({error:"Manifest must be a JSON object"},400,env,req);
+ if(Object.hasOwn(m,"ageRange")&&m.ageRange!==null){
+  const range=m.ageRange;
+  if(!range||typeof range!=="object"||Array.isArray(range)||Object.keys(range).some(k=>!['min','max'].includes(k)))return J({error:"ageRange must contain only optional min and max ages"},400,env,req);
+  const validAge=x=>x===undefined||x===null||Number.isInteger(x)&&x>=0&&x<=100;
+  if(!validAge(range.min)||!validAge(range.max))return J({error:"Age range values must be whole years from 0 to 100"},400,env,req);
+  const min=range.min==null?null:range.min,max=range.max==null?null:range.max;
+  if(min===null&&max===null)delete m.ageRange;
+  else if(min!==null&&max!==null&&min>max)return J({error:"Age range minimum cannot exceed maximum"},400,env,req);
+  else m.ageRange={...(min!==null?{min}:{}),...(max!==null?{max}:{})};
+ }else if(m.ageRange===null)delete m.ageRange;
  if(kind&&m.type&&m.type!==kind)return J({error:"Pack type does not match kind"},400,env,req);
  if(kind==="font"&&m.studio?.blendPercent!=null){const n=Number(m.studio.blendPercent);if(!Number.isFinite(n)||n<0||n>100)return J({error:"Font blend must be between 0 and 100 percent"},400,env,req)}
  if(kind==="font"&&m.studio?.colorFont!=null&&!['monochrome','color','fixed'].includes(m.studio.colorFont))return J({error:"Unsupported Lunite font color mode"},400,env,req);
