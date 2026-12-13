@@ -3,6 +3,7 @@ import { requireHfSecret, uploadHfFile } from "./storage/hf-bucket.js";
 import { catalogMedia } from "./storage/catalog-media.js";
 import { downloadStoredPackage } from "./storage/download.js";
 import { manageStoredApp } from "./storage/manage.js";
+import { commitCatalogTree } from "./storage/github-tree.js";
 
 const O="LunOS-Official",R="lunos-apps",MAX=25*1024*1024;
 // The browser builds/saves locally; this worker handles Store publication only.
@@ -407,7 +408,7 @@ async function upload(req,env){
   if(usesHf(kind,m,file.size))requireHfSecret(env);
   let bytes=await file.arrayBuffer();const sha=hex(await crypto.subtle.digest("SHA-256",bytes)),now=new Date().toISOString();
   if(submitted&&submitted.toLowerCase()!==sha)return J({error:"SHA-256 mismatch"},400,env,req);
-  const {base,cf,cat}=await getCatalog(env);if(!Array.isArray(cat.packages))cat.packages=[];
+  const {base,cat}=await getCatalog(env);if(!Array.isArray(cat.packages))cat.packages=[];
   const canonicalizePackage=x=>{if(x&&typeof x.package==="string"&&x.package.startsWith("lunos-apps/"))x.package=x.package.slice(10);if(Array.isArray(x?.versions))x.versions.forEach(canonicalizePackage);return x};
   cat.packages.forEach(canonicalizePackage);
   const dev=developerId(u,env),oKey=await ownerKeyOf(u,env),profile=await sbEnsureProfile(env,u),meta=await sbAccountMeta(env,u);
@@ -426,7 +427,6 @@ async function upload(req,env){
   if(plan.storage==="hf"){bytes=null;await uploadHfFile(env,plan.path,file)}
   const ref=await gh(env.GITHUB_TOKEN,`/repos/${O}/${R}/git/ref/heads/${base}`),branch=`lunos-publish/${dev}-${m.id}-${Date.now()}`;
   await gh(env.GITHUB_TOKEN,`/repos/${O}/${R}/git/refs`,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({ref:`refs/heads/${branch}`,sha:ref.object.sha})});
-  if(plan.storage==="github")await gh(env.GITHUB_TOKEN,`/repos/${O}/${R}/contents/${plan.path}`,{method:"PUT",headers:{"Content-Type":"application/json"},body:JSON.stringify({message:`publish ${m.id} ${m.appVersion}`,content:b64(bytes),branch})});
   const existingVersions=owner?versionsOf(owner):[],firstPublishedAt=existingVersions.find(x=>x.firstPublishedAt)?.firstPublishedAt||existingVersions[0]?.publishedAt||now;
   const entry={
    ...m,id:m.id,name:m.name,version:m.appVersion,appVersion:m.appVersion,
@@ -445,7 +445,8 @@ async function upload(req,env){
   const i=cat.packages.findIndex(x=>x.id===m.id);if(i<0)cat.packages.push({...entry,versions:[entry]});else cat.packages[i]=mergePackage(cat.packages[i],entry);
   cat.packages.sort((a,b)=>a.id.localeCompare(b.id));
   if(plan.storage==="hf"||media.assets.length)cat.hfBaseUrl=HF_BASE_URL;
-  await gh(env.GITHUB_TOKEN,`/repos/${O}/${R}/contents/repository/index.json`,{method:"PUT",headers:{"Content-Type":"application/json"},body:JSON.stringify({message:`catalog ${m.id} ${m.appVersion}`,content:b64(new TextEncoder().encode(JSON.stringify(cat,null,2)+"\n")),branch,sha:cf.sha})});
+  const gitWrite=(path,body,method="POST")=>gh(env.GITHUB_TOKEN,`/repos/${O}/${R}`+path,{method,headers:{"Content-Type":"application/json"},body:JSON.stringify(body)});
+  await commitCatalogTree(gitWrite,{head:ref.object.sha,branch,message:`catalog ${m.id} ${m.appVersion}`,catalog:JSON.stringify(cat,null,2)+"\n",files:plan.storage==="github"?[{path:plan.path,content:b64(bytes),encoding:"base64"}]:[]});
   const pr=await gh(env.GITHUB_TOKEN,`/repos/${O}/${R}/pulls`,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({title:`Publish ${m.name} ${m.appVersion}`,head:branch,base,body:`Automated LunOS package submission.\nDeveloper: ${dev}\nPublisher: ${publisherName}\nPackage SHA-256: ${sha}\nPackage type: ${kind?`${kind} ZIP pack`:"LNPK application package"}.`})});
   let mr;try{mr=await gh(env.GITHUB_TOKEN,`/repos/${O}/${R}/pulls/${pr.number}/merge`,{method:"PUT",headers:{"Content-Type":"application/json"},body:JSON.stringify({merge_method:"squash"})})}catch(e){return J({accepted:true,stage:"awaiting-merge",published:false,pullRequest:pr.html_url,mergeError:e.message,packagePath:plan.package,storage:plan.storage,downloadUrl:plan.downloadUrl},202,env,req)}
   return J({accepted:true,stage:mr.merged?"published":"awaiting-merge",published:!!mr.merged,pullRequest:pr.html_url,packagePath:plan.package,storage:plan.storage,downloadUrl:plan.downloadUrl,version:m.appVersion,developer:dev,publishedAt:now},mr.merged?201:202,env,req)
@@ -814,7 +815,7 @@ async function storeApi(req,env,u,ctx){
 export default{async fetch(req,env,ctx){
  const u=new URL(req.url);
  if(req.method==="OPTIONS")return new Response(null,{status:204,headers:C(env,req)});
- if(req.method==="GET"&&u.pathname==="/")return J({service:"LunOS Publisher",purpose:"Official server-side developer authentication and LNPK package publishing service for the LunOS App Repository",status:"online",version:"0.29.0",capabilities:"/api/capabilities",repository:`https://github.com/${O}/${R}`,auth:"Google",upload:"/api/upload",catalog:"/api/catalog",search:"/api/search",developerApps:"/api/developer",download:"/api/download",reviews:"/api/reviews"},200,env,req);
+ if(req.method==="GET"&&u.pathname==="/")return J({service:"LunOS Publisher",purpose:"Official server-side developer authentication and LNPK package publishing service for the LunOS App Repository",status:"online",version:"0.29.1",capabilities:"/api/capabilities",repository:`https://github.com/${O}/${R}`,auth:"Google",upload:"/api/upload",catalog:"/api/catalog",search:"/api/search",developerApps:"/api/developer",download:"/api/download",reviews:"/api/reviews"},200,env,req);
  if(req.method==="GET"&&u.pathname==="/api/capabilities")return J(LUNITE_CAPABILITIES,200,env,req);
  if(req.method==="GET"&&u.pathname==="/api/status")return J({service:"LunOS Publisher",status:"ready",githubConfigured:!!env.GITHUB_TOKEN,hfConfigured:!!(typeof env.HF_VAULT_SECRET==="string"&&env.HF_VAULT_SECRET.trim()),hfBucket:HF_BUCKET,googleConfigured:!!(env.GOOGLE_CLIENT_ID&&env.GOOGLE_CLIENT_SECRET&&env.SESSION_SECRET),reviewsConfigured:!!env.LUNOS_DB,turnstileEnabled:!!env.TURNSTILE_SECRET,emailBridgeConfigured:!!(env.EMAIL_WEBHOOK_URL&&env.EMAIL_WEBHOOK_SECRET)},200,env,req);
 if(u.pathname==="/privacy"&&req.method==="GET")return new Response(`<!doctype html><meta charset="utf-8"><title>LunOS Privacy Policy</title><body style="font-family:system-ui;max-width:720px;margin:40px auto;padding:0 16px"><h1>Privacy Policy</h1><p>LunOS only accesses the Google Drive files you explicitly create or open with LunOS (drive.file scope) and your basic profile for authentication. Your data is never sold or shared with third parties.</p></body>`,{headers:{"Content-Type":"text/html;charset=utf-8"}});
