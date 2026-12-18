@@ -1,8 +1,9 @@
 import { hfPath, ownedHfPath } from "./policy.js";
-import { deleteHfFiles, requireHfSecret } from "./hf-bucket.js";
+import { deleteHfFiles, listOwnedHfFiles, requireHfSecret } from "./hf-bucket.js";
+import { commitCatalogTree } from "./github-tree.js";
 
 export async function manageStoredApp(req, env, appId, action, api) {
-  const { J, user, id, developerId, ownerKeyOf, getCatalog, isOwnedEntry, versionsOf, isOfficialAccount, gh, b64 } = api;
+  const { J, user, id, developerId, ownerKeyOf, getCatalog, getDeletedApps, DELETED_APPS_PATH, isOwnedEntry, versionsOf, isOfficialAccount, gh } = api;
   const account = await user(req, env);
   if (!account) return J({ error: "Sign in first." }, 401, env, req);
   if (!id(appId) || !["unpublish", "delete"].includes(action)) return J({ error: "Invalid app action" }, 400, env, req);
@@ -16,7 +17,7 @@ export async function manageStoredApp(req, env, appId, action, api) {
     method, headers: { "Content-Type": "application/json" }, body: JSON.stringify(body)
   });
   try {
-    const { base, cf, cat } = await getCatalog(env);
+    const { base, cat } = await getCatalog(env);
     if (!Array.isArray(cat.packages)) cat.packages = [];
     const index = cat.packages.findIndex(item => item.id === appId);
     if (index < 0) return J({ error: "Published app not found" }, 404, env, req);
@@ -24,35 +25,51 @@ export async function manageStoredApp(req, env, appId, action, api) {
     if (!isOwnedEntry(app, account, developer, ownerKey, env)) return J({ error: "This app does not belong to the signed-in developer" }, 403, env, req);
     const paths = new Set(), bucketPaths = new Set();
     for (const version of [app, ...versionsOf(app)]) {
-      for (const value of [version.package, version.url, version.file, version.downloadUrl, ...(Array.isArray(version.hfAssets) ? version.hfAssets : [])]) {
+      const refs = ["package", "url", "file", "downloadUrl", "hfPath"].map(field => [field, version[field]]);
+      for (const asset of Array.isArray(version.hfAssets) ? version.hfAssets : []) refs.push(["hfAssets", asset]);
+      for (const [field, value] of refs) {
         const path = String(value || "").replace(/^lunos-apps\//, "").replace(/^\/+/, "");
         if (ownedPackage(path)) paths.add(path);
-        const remote = hfPath(value);
+        const declaredHfPath = field === "hfPath" || field === "hfAssets" || version.storage === "hf";
+        const remote = hfPath(value) || (declaredHfPath && typeof value === "string" && ownedHfPath(value, developer, appId) ? value : null);
         if (remote && (ownedHfPath(remote, developer, appId) || isOfficialAccount(account, env))) bucketPaths.add(remote);
       }
     }
     const ref = await gh(env.GITHUB_TOKEN, `${repository}/git/ref/heads/${base}`), head = ref.object.sha;
+    let deletionRegistry, closedPublishPullRequests = 0;
     if (action === "delete") {
+      // Catalog metadata can be stale or omit older package URLs. Enumerate the
+      // authoritative Bucket tree and delete every file under this publisher/app.
+      requireHfSecret(env);
+      for (const path of await listOwnedHfFiles(env, developer, appId)) bucketPaths.add(path);
       let tree;
       try { tree = await gh(env.GITHUB_TOKEN, `${repository}/git/trees/${head}?recursive=1`); } catch {}
       if (tree && !tree.truncated) for (const item of tree.tree || []) if (item.type === "blob" && ownedPackage(item.path)) paths.add(item.path);
       if (!paths.size && !bucketPaths.size) return J({ error: "No owned package files were found; nothing was changed" }, 409, env, req);
       if (bucketPaths.size) requireHfSecret(env);
+
+      // A previously-open Publish PR can be merged after Delete and recreate the
+      // package. Close every matching publisher branch before committing deletion.
+      const openPulls = await gh(env.GITHUB_TOKEN, `${repository}/pulls?state=open&base=${encodeURIComponent(base)}&per_page=100`);
+      const publishPrefix = `lunos-publish/${developer}-${appId}-`;
+      for (const pending of Array.isArray(openPulls) ? openPulls : []) {
+        if (!String(pending?.head?.ref || "").startsWith(publishPrefix)) continue;
+        await write(`/pulls/${pending.number}`, { state: "closed" }, "PATCH");
+        closedPublishPullRequests++;
+      }
+      deletionRegistry = await getDeletedApps(env, head);
+      deletionRegistry.deleted = deletionRegistry.deleted.filter(item => item?.id !== appId);
+      deletionRegistry.deleted.push({ id: appId, developer, deletedAt: new Date().toISOString() });
     }
     cat.packages.splice(index, 1);
     const branch = `lunos-${action}-${developer}-${Date.now()}`;
     await write("/git/refs", { ref: `refs/heads/${branch}`, sha: head });
-    const content = b64(new TextEncoder().encode(JSON.stringify(cat, null, 2) + "\n"));
-    if (action === "delete" && paths.size) {
-      const blob = await write("/git/blobs", { content, encoding: "base64" });
-      const changes = [{ path: "repository/index.json", mode: "100644", type: "blob", sha: blob.sha },
-        ...[...paths].map(path => ({ path, mode: "100644", type: "blob", sha: null }))];
-      const tree = await write("/git/trees", { base_tree: head, tree: changes });
-      const commit = await write("/git/commits", { message: `delete ${appId} by ${developer}`, tree: tree.sha, parents: [head] });
-      await write(`/git/refs/heads/${branch}`, { sha: commit.sha, force: true }, "PATCH");
-    } else {
-      await write("/contents/repository/index.json", { message: `${action} ${appId} by ${developer}`, content, branch, sha: cf.sha }, "PUT");
-    }
+    await commitCatalogTree(write, {
+      head, branch, message: `${action} ${appId} by ${developer}`,
+      catalog: JSON.stringify(cat, null, 2) + "\n",
+      files: action === "delete" ? [{ path: DELETED_APPS_PATH, content: JSON.stringify(deletionRegistry, null, 2) + "\n" }] : [],
+      deletePaths: action === "delete" ? [...paths] : []
+    });
     const pull = await write("/pulls", {
       title: `${action === "delete" ? "Delete" : "Unpublish"} ${app.name || appId}`, head: branch, base,
       body: `Developer-requested ${action}.\nDeveloper: ${developer}\nApp ID: ${appId}\nGit history may retain previous versions.`
@@ -71,6 +88,7 @@ export async function manageStoredApp(req, env, appId, action, api) {
     }
     return J({ accepted: true, published: false, stage: action, action, pullRequest: pull.html_url,
       removedPackages: action === "delete" ? paths.size + bucketPaths.size : 0,
+      ...(action === "delete" ? { closedPublishPullRequests } : {}),
       historyRetained: true, storageRetained: action === "unpublish" }, 200, env, req);
   } catch (error) {
     return J({ error: error.message || "Could not update the app listing", ...(error.code ? { code: error.code } : {}) }, error.status || 502, env, req);
