@@ -1,5 +1,5 @@
 import { HF_BUCKET, HF_BASE_URL, GITHUB_PACKAGE_LIMIT, usesHf, storagePlan, catalogStorage } from "./storage/policy.js";
-import { requireHfSecret, uploadHfFile } from "./storage/hf-bucket.js";
+import { deleteHfFiles, requireHfSecret, uploadHfFile } from "./storage/hf-bucket.js";
 import { catalogMedia } from "./storage/catalog-media.js";
 import { downloadStoredPackage } from "./storage/download.js";
 import { manageStoredApp } from "./storage/manage.js";
@@ -368,12 +368,18 @@ function mergePackage(old,entry){const vs=versionsOf(old);vs.push(entry);const m
 function safeText(x){return typeof x==="string"?x.toLowerCase():""}
 function catalogMatches(p,q){if(!q)return true;const hay=[p.id,p.name,p.description,p.shortDescription,p.category,p.publisher?.id,p.publisher?.name,...(p.keywords||[]),...(p.features||[]),...(p.targets||[])].map(safeText).join(" ");return hay.includes(q)}
 async function getCatalog(env){if(!env.GITHUB_TOKEN)throw Error("Publisher service is not configured");const repo=await gh(env.GITHUB_TOKEN,`/repos/${O}/${R}`),base=repo.default_branch||"main",cf=await gh(env.GITHUB_TOKEN,`/repos/${O}/${R}/contents/repository/index.json?ref=${base}`);return {base,cf,cat:JSON.parse(new TextDecoder().decode(new Uint8Array(u64(cf.content))))}}
+const DELETED_APPS_PATH="repository/deleted-apps.json";
+async function getDeletedApps(env,ref){
+ try{const file=await gh(env.GITHUB_TOKEN,`/repos/${O}/${R}/contents/${DELETED_APPS_PATH}?ref=${encodeURIComponent(ref)}`);const data=JSON.parse(new TextDecoder().decode(new Uint8Array(u64(file.content))));return{version:1,deleted:Array.isArray(data.deleted)?data.deleted:[]}}
+ catch(error){if(/HTTP 404/.test(String(error?.message||"")))return{version:1,deleted:[]};throw error}
+}
+function deletedApp(registry,appId){return registry.deleted.find(item=>item?.id===appId)||null}
 function entryOwners(x){const s=new Set();const push=v=>{v=String(v||"").toLowerCase().replace(/^lunos-apps\//,"").replace(/^packages\//,"").replace(/^packs\//,"").split("/")[0];if(v&&v!=="packages"&&v!=="packs")s.add(v)};if(x){push(x.publisher?.id);push(x.developer?.id);push(x.developerId);push(x.publisherId);push(x.package);if(Array.isArray(x.versions))x.versions.forEach(v=>{push(v.publisher?.id);push(v.package||v.url)})}return s}
 function isOwnedEntry(x,u,dev,ownerKey,env){const s=entryOwners(x);if(!s.size||s.has("lunos-official"))return isOfficialAccount(u,env);if(!s.has(String(dev).toLowerCase()))return false;if(x?.publisher?.ownerKey&&ownerKey&&x.publisher.ownerKey!==ownerKey)return false;return true}
 
 async function updateCatalogPublisherName(u,env,companyName){const dev=developerId(u,env),oKey=await ownerKeyOf(u,env);if(!env.GITHUB_TOKEN)throw Error("Publisher service is not configured");const {base,cf,cat}=await getCatalog(env);if(!Array.isArray(cat.packages))cat.packages=[];let changed=0;for(const p of cat.packages){if(!isOwnedEntry(p,u,dev,oKey,env))continue;const pub=typeof p.publisher==="object"&&p.publisher?{...p.publisher}:{id:dev};delete pub.email;p.publisher={...pub,id:pub.id||dev,name:companyName,...(oKey?{ownerKey:pub.ownerKey||oKey}:{})};if(p.developer&&typeof p.developer==="object")p.developer={...p.developer,name:companyName};if(Object.prototype.hasOwnProperty.call(p,"publisherName"))p.publisherName=companyName;if(Object.prototype.hasOwnProperty.call(p,"developerName"))p.developerName=companyName;if(Array.isArray(p.versions))p.versions=p.versions.map(v=>{const old=typeof v.publisher==="object"&&v.publisher?{...v.publisher}:{...p.publisher};delete old.email;return{...v,publisher:{...old,id:old.id||dev,name:companyName,...(oKey?{ownerKey:old.ownerKey||oKey}:{})}}});changed++}if(!changed)return 0;const ref=await gh(env.GITHUB_TOKEN,`/repos/${O}/${R}/git/ref/heads/${base}`),branch=`lunos-profile/${dev}-${Date.now()}`;await gh(env.GITHUB_TOKEN,`/repos/${O}/${R}/git/refs`,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({ref:`refs/heads/${branch}`,sha:ref.object.sha})});await gh(env.GITHUB_TOKEN,`/repos/${O}/${R}/contents/repository/index.json`,{method:"PUT",headers:{"Content-Type":"application/json"},body:JSON.stringify({message:`update publisher name ${dev}`,content:b64(new TextEncoder().encode(JSON.stringify(cat,null,2)+"\n")),branch,sha:cf.sha})});const pr=await gh(env.GITHUB_TOKEN,`/repos/${O}/${R}/pulls`,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({title:`Update publisher name · ${dev}`,head:branch,base,body:`Account profile update.\nDeveloper: ${dev}\nPublisher name refreshed in ${changed} existing catalog app(s).`})});const merged=await gh(env.GITHUB_TOKEN,`/repos/${O}/${R}/pulls/${pr.number}/merge`,{method:"PUT",headers:{"Content-Type":"application/json"},body:JSON.stringify({merge_method:"squash"})});if(!merged.merged)throw Error("Existing listing-name update was not merged.");return changed}
 async function developerApps(req,env){const u=await user(req,env);if(!u)return J({error:"Sign-in required"},401,env,req);const dev=developerId(u,env),oKey=await ownerKeyOf(u,env);try{const {cat}=await getCatalog(env),apps=(cat.packages||[]).filter(x=>isOwnedEntry(x,u,dev,oKey,env)).map(p=>{const vs=versionsOf(p),latest=vs[vs.length-1]||p;return{id:p.id,name:p.name,type:p.type||latest.type||"gui",description:p.description||"",publisher:p.publisher||{},version:latest.version||latest.appVersion||p.version||p.appVersion||"",publishedAt:latest.publishedAt||p.publishedAt||null,packagePath:latest.downloadUrl||latest.package||latest.url||latest.file||p.downloadUrl||p.package||p.url||"",versions:vs.map(v=>({version:v.version||v.appVersion,publishedAt:v.publishedAt||null,packagePath:v.downloadUrl||v.package||v.url||v.file||""}))}});return J({developer:dev,count:apps.length,apps},200,env,req)}catch(e){return J({error:e.message||"Could not load developer apps"},502,env,req)}}
-async function manageDeveloperApp(req,env,appId,action){return manageStoredApp(req,env,appId,action,{J,user,id,developerId,ownerKeyOf,getCatalog,isOwnedEntry,versionsOf,isOfficialAccount,gh,b64})}
+async function manageDeveloperApp(req,env,appId,action){return manageStoredApp(req,env,appId,action,{J,user,id,developerId,ownerKeyOf,getCatalog,getDeletedApps,DELETED_APPS_PATH,isOwnedEntry,versionsOf,isOfficialAccount,gh,b64})}
 
 async function upload(req,env){
  const u=await user(req,env);if(!u)return J({error:"Google sign-in required",login:"/auth/google"},401,env,req);
@@ -409,9 +415,14 @@ async function upload(req,env){
   let bytes=await file.arrayBuffer();const sha=hex(await crypto.subtle.digest("SHA-256",bytes)),now=new Date().toISOString();
   if(submitted&&submitted.toLowerCase()!==sha)return J({error:"SHA-256 mismatch"},400,env,req);
   const {base,cat}=await getCatalog(env);if(!Array.isArray(cat.packages))cat.packages=[];
+  const restoreId=String(f.get("restoreDeletedAppId")||"");
+  if(restoreId&&restoreId!==m.id)return J({error:"Restore request does not match this package ID."},400,env,req);
+  const devId=developerId(u,env),deletionRegistry=await getDeletedApps(env,base),initialTombstone=deletedApp(deletionRegistry,m.id);
+  if(initialTombstone&&restoreId!==m.id)return J({error:"This app ID was deleted. Use Lunite's explicit Republish action to restore it.",code:"APP_DELETED"},409,env,req);
+  if(initialTombstone&&initialTombstone.developer!==devId&&!isOfficialAccount(u,env))return J({error:"This deleted app belongs to another developer."},403,env,req);
   const canonicalizePackage=x=>{if(x&&typeof x.package==="string"&&x.package.startsWith("lunos-apps/"))x.package=x.package.slice(10);if(Array.isArray(x?.versions))x.versions.forEach(canonicalizePackage);return x};
   cat.packages.forEach(canonicalizePackage);
-  const dev=developerId(u,env),oKey=await ownerKeyOf(u,env),profile=await sbEnsureProfile(env,u),meta=await sbAccountMeta(env,u);
+  const dev=devId,oKey=await ownerKeyOf(u,env),profile=await sbEnsureProfile(env,u),meta=await sbAccountMeta(env,u);
   if(!profile||isAccountSuspended({...profile,...meta}))return J({error:"Suspended or banned accounts cannot publish packages.",canAppeal:true},403,env,req);
   const profileData=await readDeveloperProfile(u,env),publisherName=await verifiedPublisherName(u,env,profileData),plan=storagePlan(kind,m,file.size,dev,sha),owner=cat.packages.find(x=>x.id===m.id);
   if(owner&&!isOwnedEntry(owner,u,dev,oKey,env))return J({error:"App ID belongs to another developer",owner:owner.publisher?.id||"lunos-official"},403,env,req);
@@ -424,8 +435,14 @@ async function upload(req,env){
     }
   }
   const media=await catalogMedia(env,m,dev);m=media.manifest;
+  const ref=await gh(env.GITHUB_TOKEN,`/repos/${O}/${R}/git/ref/heads/${base}`);
+  const latestRegistry=await getDeletedApps(env,ref.object.sha),latestTombstone=deletedApp(latestRegistry,m.id);
+  const approvedDeleteAt=initialTombstone?.deletedAt||"";
+  if(latestTombstone&&(!restoreId||!approvedDeleteAt||latestTombstone.deletedAt!==approvedDeleteAt))return J({error:"This app was deleted while publishing. Refresh Lunite and explicitly republish if you intend to restore it.",code:"APP_DELETED"},409,env,req);
+  if(latestTombstone&&latestTombstone.developer!==dev&&!isOfficialAccount(u,env))return J({error:"This deleted app belongs to another developer."},403,env,req);
+  const restoreRegistry=latestTombstone?{version:1,deleted:latestRegistry.deleted.filter(item=>item?.id!==m.id)}:null;
   if(plan.storage==="hf"){bytes=null;await uploadHfFile(env,plan.path,file)}
-  const ref=await gh(env.GITHUB_TOKEN,`/repos/${O}/${R}/git/ref/heads/${base}`),branch=`lunos-publish/${dev}-${m.id}-${Date.now()}`;
+  const branch=`lunos-publish/${dev}-${m.id}-${Date.now()}`;
   await gh(env.GITHUB_TOKEN,`/repos/${O}/${R}/git/refs`,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({ref:`refs/heads/${branch}`,sha:ref.object.sha})});
   const existingVersions=owner?versionsOf(owner):[],firstPublishedAt=existingVersions.find(x=>x.firstPublishedAt)?.firstPublishedAt||existingVersions[0]?.publishedAt||now;
   const entry={
@@ -446,8 +463,19 @@ async function upload(req,env){
   cat.packages.sort((a,b)=>a.id.localeCompare(b.id));
   if(plan.storage==="hf"||media.assets.length)cat.hfBaseUrl=HF_BASE_URL;
   const gitWrite=(path,body,method="POST")=>gh(env.GITHUB_TOKEN,`/repos/${O}/${R}`+path,{method,headers:{"Content-Type":"application/json"},body:JSON.stringify(body)});
-  await commitCatalogTree(gitWrite,{head:ref.object.sha,branch,message:`catalog ${m.id} ${m.appVersion}`,catalog:JSON.stringify(cat,null,2)+"\n",files:plan.storage==="github"?[{path:plan.path,content:b64(bytes),encoding:"base64"}]:[]});
+  const publishFiles=[];
+  if(plan.storage==="github")publishFiles.push({path:plan.path,content:b64(bytes),encoding:"base64"});
+  if(restoreRegistry)publishFiles.push({path:DELETED_APPS_PATH,content:JSON.stringify(restoreRegistry,null,2)+"\n"});
+  await commitCatalogTree(gitWrite,{head:ref.object.sha,branch,message:`catalog ${m.id} ${m.appVersion}`,catalog:JSON.stringify(cat,null,2)+"\n",files:publishFiles});
   const pr=await gh(env.GITHUB_TOKEN,`/repos/${O}/${R}/pulls`,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({title:`Publish ${m.name} ${m.appVersion}`,head:branch,base,body:`Automated LunOS package submission.\nDeveloper: ${dev}\nPublisher: ${publisherName}\nPackage SHA-256: ${sha}\nPackage type: ${kind?`${kind} ZIP pack`:"LNPK application package"}.`})});
+  // Recheck the default branch immediately before merge. A Delete that landed
+  // while this request was building must win over this stale publish request.
+  const guardRef=await gh(env.GITHUB_TOKEN,`/repos/${O}/${R}/git/ref/heads/${base}`),guardRegistry=await getDeletedApps(env,guardRef.object.sha),guardTombstone=deletedApp(guardRegistry,m.id);
+  if(guardTombstone&&(!restoreId||!approvedDeleteAt||guardTombstone.deletedAt!==approvedDeleteAt)){
+   await gh(env.GITHUB_TOKEN,`/repos/${O}/${R}/pulls/${pr.number}`,{method:"PATCH",headers:{"Content-Type":"application/json"},body:JSON.stringify({state:"closed"})});
+   if(plan.storage==="hf")await deleteHfFiles(env,[plan.path]).catch(()=>{});
+   return J({error:"This app was deleted while publishing. The pending publish was cancelled.",code:"APP_DELETED"},409,env,req)
+  }
   let mr;try{mr=await gh(env.GITHUB_TOKEN,`/repos/${O}/${R}/pulls/${pr.number}/merge`,{method:"PUT",headers:{"Content-Type":"application/json"},body:JSON.stringify({merge_method:"squash"})})}catch(e){return J({accepted:true,stage:"awaiting-merge",published:false,pullRequest:pr.html_url,mergeError:e.message,packagePath:plan.package,storage:plan.storage,downloadUrl:plan.downloadUrl},202,env,req)}
   return J({accepted:true,stage:mr.merged?"published":"awaiting-merge",published:!!mr.merged,pullRequest:pr.html_url,packagePath:plan.package,storage:plan.storage,downloadUrl:plan.downloadUrl,version:m.appVersion,developer:dev,publishedAt:now},mr.merged?201:202,env,req)
  }catch(e){return J({accepted:false,error:e.message||String(e),...(e.code?{code:e.code}:{})},e.status||400,env,req)}
